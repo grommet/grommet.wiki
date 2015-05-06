@@ -54,7 +54,7 @@
 
     At this point, any modification in the website will trigger automatic reload in the browser so that you can easily validate your changes. This is very handy, isn't it?
 
-4. Build the website:
+  4. Build the website:
 
     ```
     $ gulp dist
