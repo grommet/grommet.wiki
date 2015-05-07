@@ -7,7 +7,6 @@
 </p>
 
 
-
 Welcome to the Grommet wiki page!
 
-Use the navigation on the right to find references about a specific subject.
+Check out the [Building Grommet](https://github.com/HewlettPackard/grommet/wiki/Building-Grommet) page for instructions on building and contributing to Grommet.
