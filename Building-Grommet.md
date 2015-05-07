@@ -74,4 +74,5 @@
 
   This step will create a code coverage report under **test/coverage.html**.
 
-  Grommet team is looking forward to your contributions. If you are interested in contributing while getting comfortable with the platform, consider adding to the unit test library.  We believe a good way to learn a new framework is by writing tests for it.
+### Contributing
+  The Grommet team is looking forward to your contributions. If you are interested in contributing while getting comfortable with the platform, consider adding to the unit test library.  We believe a good way to learn a new framework is by writing tests for it.
