@@ -14,7 +14,7 @@
     $ git clone https://github.com/HewlettPackard/grommet.git
     ```
 
-   1. Install NPM packages:
+  1. Install NPM packages:
 
     ```
     $ cd grommet
