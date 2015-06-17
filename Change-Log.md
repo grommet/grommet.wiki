@@ -1,3 +1,19 @@
+# v0.2.3
+* **New components**: Button, Distribution
+* **Enhanced components**: Meter, Legend, Chart, Menu
+* Added todo-app-modular as an example app
+* Added README.md for example apps
+* Improvements for examples apps
+* Performance Optimization for the Server (added gzip compression)
+* Performance Optimization for Images (via ImageOptim)
+* Fixed some reports for static code analysis in Code Climate
+* Added Code Climate support
+* Added new Grommet logo
+* Added more tests for existing components
+* Enhancements for mobile experience
+* Added more examples to the grommet server
+* Enhancements in documentation
+
 # v0.2.2
  * **New components**: IndexList, RestWatch, Meter (now Donut has been deprecated)
  * **Added documentation for**: Split, Sidebar, Status, Map
