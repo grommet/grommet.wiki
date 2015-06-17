@@ -1,3 +1,12 @@
+# v0.2.4
+* **Enhanced components**: FormField, RadioButton
+* **IMPORTANT**: Fixing blocking issue after Webpack released version 1.9.11.
+* Added Slackin integration
+* Added version check from Grommet as in `grommet --version`
+* Enhanced documentation
+* Added `--skipMinify` option to `gulp dist` to avoid minifying Javascript files.
+* Enhanced design assets
+
 # v0.2.3
 * **New components**: Button, Distribution
 * **Enhanced components**: Meter, Legend, Chart, Menu
