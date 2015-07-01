@@ -33,7 +33,7 @@ Before serving these applications you need to prepare them for production (`gulp
   
     ```
     $ cd grommet/examples/server
-    $ node server
+    $ gulp dev
     ```
 
   4. Test the apps:
