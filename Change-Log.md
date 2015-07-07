@@ -1,3 +1,23 @@
+# v0.3.0
+* **New components**: ConfirmationForm, Calendar, 
+* **Enhanced components**: RadioButton, CheckBox, input, Button, FormField, Menu, Table, Status, Layer, Meter, Form, Chart, Header, Split
+* New sample applications: todo-app-modular, people-finder
+* Added the fonts as CDN
+* Added lang attribute to Grommet for better Accessibility support
+* Added accessibility navigation to the Calendar
+* Added accessibility to icon
+* New website published
+* Integrated with Sauce Labs
+* Added Integration Tests for Grommet
+* Better compatibility with Node 0.10
+* Moved from `jsdom` to` jsdom-no-contextify`
+* Moved from `blanket` to `instabul` from code coverage
+* Added `devServerHost` key to gulpfile.js options to allow remote development
+* Added HP Software showcase examples
+* Added tests for Calendar
+* Enhanced Documentation
+* Enhanced design assets
+
 # v0.2.4
 * **Enhanced components**: FormField, RadioButton
 * **IMPORTANT**: Fixing blocking issue after Webpack released version 1.9.11.
