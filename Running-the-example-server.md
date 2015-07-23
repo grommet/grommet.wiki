@@ -24,14 +24,14 @@ Before serving these applications you need to prepare them for production (`gulp
   2. Start the `medium-app` server:
 
     ```
-    $ cd grommet/examples/medium-app/server
+    $ cd examples/medium-app/server
     $ npm install
     $ node server.js
     ```
   3. Start the `Grommet` server:
 
     ```
-    $ cd grommet/server
+    $ cd server
     $ npm install
     $ node server.js
     ```
