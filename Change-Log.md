@@ -1,3 +1,17 @@
+# v0.3.1
+* **New example app**: cabler
+* **New components**: Distribution, Carousel, Topology
+* **Enhanced components**: Split, Header, Box, Chart, Menu, Tiles, Table, List, Meter, DropCaret
+* Added PDF version of Grommet for Adobe Illustrator 
+* Added better support for server-side rendering and isomorphic react 
+* Added Skip-To link
+* Optimized images for Grommet using TinyPNG
+* Refactored Grommet source code for better separation of responsibilities
+* Better accessibility support
+* Enhanced all sample apps
+* Enhanced Documentation
+* Enhanced design assets
+
 # v0.3.0
 * **New components**: ConfirmationForm, Calendar, 
 * **Enhanced components**: RadioButton, CheckBox, input, Button, FormField, Menu, Table, Status, Layer, Meter, Form, Chart, Header, Split
