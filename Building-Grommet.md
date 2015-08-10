@@ -46,8 +46,12 @@
     ```
     $ cd docs
     ```
+  2. Install NPM:
 
-  2. Run the website using [Hot Module Replacement](http://webpack.github.io/docs/hot-module-replacement.html):
+    ```
+    $ npm install
+    ```
+  3. Run the website using [Hot Module Replacement](http://webpack.github.io/docs/hot-module-replacement.html):
 
     ```
     $ gulp dev
@@ -59,11 +63,11 @@
     $ gulp dev-hpe
     ```
 
-  3. Open [Grommet Website](http://localhost:8002/webpack-dev-server/)
+  4. Open [Grommet Website](http://localhost:8002/webpack-dev-server/)
 
     At this point, any modification in the website will trigger automatic reload in the browser so that you can easily validate your changes. This is very handy, isn't it?
 
-  4. Build the website for distribution:
+  5. Build the website for distribution:
 
     ```
     $ gulp dist
