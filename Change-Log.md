@@ -1,3 +1,13 @@
+# v0.3.2
+* **Enhanced examples apps**: Cabler, People Finder,
+* **Enhanced components**: SkipLink, Distribution, Menu, Box, Topology, Meter, Tile, Footer, Split, Chart, SearchInput, Calendar, List, ListItem, FormField, Anchor, Button
+* Fixed version of Grommet for `grommet init` task
+* Added float support for the Footer
+* Updated NPM dependencies and added integration with [David](https://david-dm.org/hewlettpackard/grommet)
+* Refactored the design assets structure (separate files for icons, general, and templates)
+* Enhanced documentation
+* Added Accessibility Documentation
+
 # v0.3.1
 * **New example app**: cabler
 * **New components**: Distribution, Carousel, Topology
