@@ -1,3 +1,21 @@
+# v0.3.6
+* **Enhanced examples apps**: cabler, medium-app
+* **Enhanced components**: Topology, Textarea, Button, FormField, Split, Layer, Meter, CheckBox, RadioButton, Chart, Box, Distribution, Table
+* Added `node-clean` to remove node_modules
+* Removed deprecated react-tools (using Babel now)
+* Added version check for Node and NPM.
+* Added multi-select support for Table
+* Enhanced overall experience for grommet.io
+* Add error logs for Grommet NODE_PATH issues
+* Added the ability to add extra eslint rules
+* Added theme for Aruba
+* Enhanced experience for Firefox, Internet Explorer
+* Added better theme detection using IP range
+* Added id to button for better automation support
+* Updated HPE theme
+* Enhanced documentation
+* Better accessibility support for SkipLinks
+
 # v0.3.2
 * **Enhanced examples apps**: Cabler, People Finder,
 * **Enhanced components**: SkipLink, Distribution, Menu, Box, Topology, Meter, Tile, Footer, Split, Chart, SearchInput, Calendar, List, ListItem, FormField, Anchor, Button
