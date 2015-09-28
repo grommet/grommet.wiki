@@ -1,3 +1,18 @@
+# v0.3.7
+* **New components**: [tab bar](http://grommet.io/docs/develop/tabs)
+* **Enhanced components**: Title, Menu, Table, Header, Article, Anchor, Meter, Login, Clear
+* **Enhanced examples apps**: medium-app, people-finder, sample-app, todo-app-modular
+* Added more unite tests to Grommet
+* Added server-side rendering to http://grommet.io
+* Removed node-uuid from Grommet to better support server-side rendering
+* Better path resolving for Grommet global installation
+* Removed react-time dependency in favor of Grommet i18n formatted date
+* Fixed outdated eslint rules that prevented errors to show up
+* Better a11y support for Meter, Clear Icon, and Layer
+* Better accessibility support for SkipLinks
+* Enhanced documentation
+* Refactored sticker sheet for HPE
+
 # v0.3.6
 * **Enhanced examples apps**: cabler, medium-app
 * **Enhanced components**: Topology, Textarea, Button, FormField, Split, Layer, Meter, CheckBox, RadioButton, Chart, Box, Distribution, Table
