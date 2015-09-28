@@ -2,7 +2,7 @@
 * **New components**: [tab bar](http://grommet.io/docs/develop/tabs)
 * **Enhanced components**: Title, Menu, Table, Header, Article, Anchor, Meter, Login, Clear
 * **Enhanced examples apps**: medium-app, people-finder, sample-app, todo-app-modular
-* Added more unite tests to Grommet
+* Added more unit tests to Grommet
 * Added server-side rendering to http://grommet.io
 * Removed node-uuid from Grommet to better support server-side rendering
 * Better path resolving for Grommet global installation
