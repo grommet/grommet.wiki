@@ -1,5 +1,3 @@
-Grommet will soon be updated from 0.3.8 to 0.4.0. We would like your feedback before we proceed with these changes.
-
 ## Background 
 
 The key change here is that we've upgraded Grommet to use React 0.14. You can read more about the changes in React 0.14 here: http://facebook.github.io/react/blog/2015/10/07/react-v0.14.html
@@ -26,18 +24,3 @@ Remove the mixin entry: `mixins: [IntlMixin],`
 Replace the mixin functions calls by `ReactIntl.FormattedMessage`:
 
 For example: `this.getGrommetIntlMessage('Locations Finder’)` should be replaced by `<FormattedMessage id="Locations Finder" defaultMessage="Locations Finder" />`
-
-## Using Grommet Next
-
-* Update your `package.json` Grommet entry to the following:
-
-```
-...
-dependencies: {
-  ...
-  "grommet": "https://github.com/grommet/grommet/tarball/next"
-}
-...
-```
-
-* Delete your node_modules and run npm install again.
