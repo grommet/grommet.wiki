@@ -1,3 +1,6 @@
+# v0.4.0
+Follow instructions [here](https://github.com/grommet/grommet/wiki/Grommet-0.4.0-and-React-0.14) to update your project to Grommet 0.4.0
+
 # v0.3.8
 * **Enhanced components**: Box, List, Sidebar, Menu, Anchor, Layer, LoginForm, Tiles, 
 * Added Icons as React components: see [Icons Documentation](http://grommet.io/docs/develop/icon)
