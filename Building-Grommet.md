@@ -37,44 +37,6 @@
 
     This step will create the **dist-bower** folder with content ready to be used or deployed in Bower. 
 
-### Running Grommet Website
-
-  To run the Grommet website locally, execute the following commands:
-
-  1. Inside your local Grommet directory, access the **docs** folder:
-
-    ```
-    $ cd docs
-    ```
-  2. Install NPM:
-
-    ```
-    $ npm install
-    ```
-  3. Run the website using [Hot Module Replacement](http://webpack.github.io/docs/hot-module-replacement.html):
-
-    ```
-    $ gulp dev
-    ```
-
-    This will start a development server with generic Grommet styling, if you want to use the HPE style, run the following command instead:
-
-    ```
-    $ gulp dev-hpe
-    ```
-
-  4. Open [Grommet Website](http://localhost:8002/webpack-dev-server/)
-
-    At this point, any modification in the website will trigger automatic reload in the browser so that you can easily validate your changes. This is very handy, isn't it?
-
-  5. Build the website for distribution:
-
-    ```
-    $ gulp dist
-    ```
-
-    This step will create a **docs/dist** folder with the content ready to be deployed in an application server of your choice.
-
 ### Running Grommet Tests
 
   Tests are located in the **test** folder.  You can execute them by running the following command:
