@@ -1,3 +1,11 @@
+# v0.4.1
+* **Enhanced components**: LoginForm, Meter, Legend, Icons, Anchor, Box, Menu, Calendar, Gravatar, Carousel, Split, Layer, Form, Table, Nav, Search, Layer, Button, Article, Footer, Notification, Chart
+* **New components**: Video and CarouselControls
+* Added a11y support for Chart and MenuDrop
+* Enhanced styling for different themes
+* Improved Infinite Scroll behavior for mobile
+* Fixed blocking issue with Tabs in 0.4.0 (see https://github.com/grommet/grommet/issues/253)
+
 # v0.4.0
 Follow instructions [here](https://github.com/grommet/grommet/wiki/Grommet-0.4.0-and-React-0.14) to update your project to Grommet 0.4.0
 
