@@ -1,3 +1,5 @@
+  This Wiki page assumes you have Node installed in your local environment. See (Get Started)[http://www.grommet.io/docs/develop/get-started] page if you need help installing required dependencies.
+ 
   To build Grommet in your local environment, execute the following commands:
 
   1. Install [Ruby](https://www.ruby-lang.org/en/documentation/installation/).  _(version 1.9.3+ required)_
