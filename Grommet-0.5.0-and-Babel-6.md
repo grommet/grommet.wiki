@@ -1,6 +1,6 @@
-Babel is a Javascript compiler and we are using it to transform our JSX code into something the browser will understand. Recently, we are also using Babel to take advantage of ES2015 features. In Babel 5, React and ES2015 were included in the default package. Starting from Babel 6, the core library has been reduced and you can augment it with your specific configuration (modularization). Grommet 0.5.0 will introduce an upgrade from Babel 5 to 6. You can read more about Babel changes here: http://babeljs.io/blog/2015/10/29/6.0.0/. 
+Babel is the JavaScript compiler used by Grommet applications to transform your JSX code into JavaScript code the browser understands. Recently, we also started using Babel to take advantage of ES2015 features.  In the previous version of Babel, version 5, React and ES2015 were included in the default package. Starting with the latest release of Babel, version 6, the core library has been modularized and enhanced to allow users to augment it with your specific configuration. Grommet 0.5.0 introduces the upgrade from Babel 5 to 6. You can read more about Babel changes here: http://babeljs.io/blog/2015/10/29/6.0.0/. 
 
-Luckily, the migration for existing Grommet applications is easy. All you need to do is to create a new `.babelrc` file in the root of your project with the following content:
+The migration for existing Grommet applications requires changes, but thankfully the changes are easy. All you need to do is to create a new `.babelrc` file in the root of your project with the following content:
 
 ```json
 {
