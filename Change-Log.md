@@ -1,3 +1,11 @@
+# v0.4.2
+* **Enhanced components**: Anchor, Article, Box, Button, Chart, Distribution, FormFields, Icons, Layer, List, Locale, Meter, Search, SearchInput, Status, Table, Tiles, Menu
+* **New components**: Image, NumberInput, 
+* [DEPRECATED] ListItem component
+* Fixed issue with Hot Reload
+* Updated Grommet code base to ES6
+* Added more tests
+
 # v0.4.1
 * **Enhanced components**: LoginForm, Meter, Legend, Icons, Anchor, Box, Menu, Calendar, Gravatar, Carousel, Split, Layer, Form, Table, Nav, Search, Layer, Button, Article, Footer, Notification, Chart
 * **New components**: Video and CarouselControls
