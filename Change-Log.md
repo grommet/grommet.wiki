@@ -1,3 +1,6 @@
+# v0.5.0
+Welcome Babel 6! Follow these [instructions](https://github.com/grommet/grommet/wiki/Grommet-0.5.0-and-Babel-6) to update your project to Grommet 0.5.0.
+
 # v0.4.2
 * **Enhanced components**: Anchor, Article, Box, Button, Chart, Distribution, FormFields, Icons, Layer, List, Locale, Meter, Search, SearchInput, Status, Table, Tiles, Menu
 * **New components**: Image, NumberInput, 
