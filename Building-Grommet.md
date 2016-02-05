@@ -44,29 +44,24 @@
   This step will also create the code coverage report under **coverage/lcov-report/index.html**.
 
 ### Using local grommet build in your project
-  To link your locally build grommet in your development application project do the following:
-
-  ```
-  $ cd ./grommet/dist
-  $ npm link
-  ```
-
-  In your application where you want to use grommet:
-
-  ```
-  $ cd YourApplication
-  $ npm link grommet
-  ```
-
-  If you build your application now, you might get to the problem that you have loaded two instances of react. To solve this, set resolve alias in your application webpack setting.
-
-  ```
+To link your locally build grommet in your development application project do the following:
+```
+$ cd ./grommet/dist
+$ npm link
+```
+In your application where you want to use grommet:
+```
+$ cd YourApplication
+$ npm link grommet
+```
+If you build your application now, you might get to the problem that you have loaded two instances of react. To solve this, set resolve alias in your application webpack setting.
+```
   resolve: {
     alias: {
       react: path.resolve('./node_modules/react')
     }
   },
-  ```
+```
 
 ### Contributing
   The Grommet team is looking forward to your contributions. If you are interested in contributing while getting comfortable with the platform, consider adding to the unit test library.  We believe a good way to learn a new framework is by writing tests for it.
