@@ -1,3 +1,25 @@
+# v0.5.5
+Fixed issues with missing icons for NPM release.
+
+# v0.5.4
+* **Enhanced Components**: Anchor, Attribute, Box, Brick, Button, Calendar, Carousel, Drop, Footer, Heading, Headline, Image, Label, Layer, ListItem, Locale, LoginForm, Menu, Notification, Paragraph, RadioButton, Search, SearchInput, Section, Sidebar, SkipLinkAnchor, Table, TableRow, Tag, Video
+* **New Components**: Columns
+* Added support for huge icons
+* Updated Metric font
+* Performance improvements: Removal of lodash, optimized Uglify code.
+
+# v0.5.3
+* **Enhanced Components**: Button, Chart, CheckBox, Distribution, Label, Legend, LoginForm, Menu, Meter, NumberInput, Tile, Tiles 
+* **New Component**: Article, Brick, Tag/Tags, 
+* Initial Right to Left (RTL) support
+
+# v0.5.2
+* **Enhanced Components**: Box, Distribution, ListItem, Meter, Notification,  SkipLinkAnchor, SkipLinks, StatusIcon
+
+# v0.5.1
+* Added padding to SkipLink container
+* Fixed a11y issues with Chart and Meter
+
 # v0.5.0
 Welcome Babel 6! Follow these [instructions](https://github.com/grommet/grommet/wiki/Grommet-0.5.0-and-Babel-6) to update your project to Grommet 0.5.0.
 
