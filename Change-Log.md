@@ -1,3 +1,16 @@
+# v0.6.2
+
+* **Enhanced Components**: Article, Box, Button, Chart, CheckBox, Distribution, FormField, Header, Image, Label, Layer, Menu, Meter, Paragraph, SkipLinks, Tags, Tile, Video
+* **New Components**: Markdown, WorldMap, SocialShare, Quote, Value
+* New set of icons
+* Removed deprecated features
+* Added support for `grommet-toolbox`
+* Accessibility improvements to Icons
+* Added tint (t) option to colored box
+
+
+See [grommet-toolbox](https://github.com/grommet/grommet-toolbox) documentation for reference on how to migrate.
+
 # v0.5.5
 Fixed issues with missing icons for NPM release.
 
