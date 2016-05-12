@@ -1,3 +1,9 @@
+# v0.6.5
+
+* **Enhanced Components**: Article, Box, Chart, Distribution, Footer, Header, Image, Layer, List, Markdown, Menu, Meter, Selection, Status, Table, Tile, Video
+* Important IE11 and Edge fixes
+* Welcome React 15!
+
 # v0.6.2
 
 * **Enhanced Components**: Article, Box, Button, Chart, CheckBox, Distribution, FormField, Header, Image, Label, Layer, Menu, Meter, Paragraph, SkipLinks, Tags, Tile, Video
