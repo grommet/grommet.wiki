@@ -1,3 +1,7 @@
+# v0.6.6
+
+* Fixed blocking issue with `grommet init` command
+
 # v0.6.5
 
 * **Enhanced Components**: Article, Box, Chart, Distribution, Footer, Header, Image, Layer, List, Markdown, Menu, Meter, Selection, Status, Table, Tile, Video
