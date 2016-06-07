@@ -1,3 +1,12 @@
+# v0.6.7
+
+* **Enhanced Components**: Anchor, Article, Box, Button, Chart, DOMUtils, Footer, Header, KeyboardAccelerator, Layer, Meter, SearchInput, Tile
+* **New Component**: ImageField
+* Important IE11 and Edge fixes
+* Proper use of console.warn
+* Deprecated superagent in favor of fetch api
+* Added Brick and Bricks to Bower
+
 # v0.6.6
 
 * Fixed blocking issue with `grommet init` command
