@@ -1,5 +1,5 @@
 # v0.6.8
-* **Enhanced Components**: Box, Button, Columns, Date, DateTime, Footer, Header, Menu, Meters, NumberInput, SearchInput, Table, Title, Value, 
+* **Enhanced Components**: Box, Button, Columns, Date, DateTime, Footer, Header, Menu, Meters, NumberInput, SearchInput, Table, Title, Value
 * **New Component**: SVGIcon
 * Important IE11 and Edge fixes
 * Added `grommetux-` css namespace to avoid conflict with existing styles
