@@ -2,14 +2,6 @@
  
   To build Grommet in your local environment, execute the following commands:
 
-  1. Install [Ruby](https://www.ruby-lang.org/en/documentation/installation/).  _(version 1.9.3+ required)_
-
-  1. Install the Ruby scss-lint package:
-
-    ```
-    $ gem install scss_lint
-    ```
-
   1. Install NPM packages and Gulp:
 
     ```
