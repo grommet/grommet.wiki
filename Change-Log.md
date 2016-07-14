@@ -1,4 +1,11 @@
-# v0.6.8
+# v0.6.10
+* **Enhanced Components**: Article, Anchor, Box, Checkbox, Header, InfinityScroll, Layer, Notification, Search, Split, StatusIcon, Tile, Tiles,
+* IE Fixes
+* Added babel-runtime
+* Accessibility Enhancements
+* Added Stop icon
+
+# v0.6.9
 * **Enhanced Components**: Box, Button, Columns, Date, DateTime, Footer, Header, Menu, Meters, NumberInput, SearchInput, Table, Title, Value
 * **New Component**: SVGIcon
 * Important IE11 and Edge fixes
