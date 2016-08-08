@@ -1,4 +1,4 @@
-  This Wiki page assumes you have Node installed in your local environment. See [Get Started](http://www.grommet.io/docs/develop/get-started) page if you need help installing required dependencies.
+  This Wiki page assumes you have Node installed in your local environment. See [Get Started](http://grommet.github.io/docs/get-started) page if you need help installing required dependencies.
  
   To build Grommet in your local environment, execute the following commands:
 
