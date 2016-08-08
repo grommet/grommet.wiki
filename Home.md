@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img height="160" src="http://alansouzati.github.io/artic/img/grommet-logo.png">
+  <img height="152" src="https://github.com/grommet/grommet/blob/master/src/img/mobile-app-icon.png">
 </p>
 <p align="center">
   <b>Grommet</b>
