@@ -1,3 +1,14 @@
+# v0.6.11
+* **Enhanced components**: Anchor, App, Article, Box, Calendar, Carousel, CheckBox, DateTime, Drop, FormField, Hero, Label, Layer, Legend, List, Map, Menu, Meter, Notification, NumberInput, Search, Tabs, Tiles, Topology, Value, Video
+* **New Components**: Accordion, Animate, Announcer, Chart, Card, Range, SunBurst, Tip
+* IE fixes
+* Improved Accessibility
+* Deprecated init command. Use [grommet-cli](https://github.com/grommet/grommet-cli) to create new projects.
+* New site live using github.io pages
+* Updated Aruba theme
+* Propagate props and context for existing constructors
+* Added more tests to existing components
+
 # v0.6.10
 * **Enhanced Components**: Article, Anchor, Box, Checkbox, Header, InfinityScroll, Layer, Notification, Search, Split, StatusIcon, Tile, Tiles,
 * IE Fixes
