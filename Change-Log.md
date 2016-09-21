@@ -1,3 +1,15 @@
+# v0.6.12
+* **Enhanced components**: Accordion, AccordionPanel, Animate, App, Box, Card, Carousel, Chart, CheckBox, Columns, DateTime, Distribution, Footer, Header, Headline, Image, Layer, Legend, List, ListItem, Markdown, Menu, Meter, Notification, Quote, SocialShare, Split, Table, Tabs, Tile, Tiles, Timestamp, Tip, Title, Value, Video
+* **New Components**: Pulse, Toast
+* Enhanced Box, Tiles, and Columns layout capabilities
+* Aligned sizing across Box, Tile, Columns, Image, Video, Quote, Chart, Meter, Distribution
+* Added support for markdown in Card
+* Added many tests
+* Fixed some Meter drawing issues
+* Fixed some infinite scroll issues
+* IE 11 fixes
+* Added deprecation warnings in preparation for release 1.0
+
 # v0.6.11
 * **Enhanced components**: Anchor, App, Article, Box, Calendar, Carousel, CheckBox, DateTime, Drop, FormField, Hero, Label, Layer, Legend, List, Map, Menu, Meter, Notification, NumberInput, Search, Tabs, Tiles, Topology, Value, Video
 * **New Components**: Accordion, Animate, Announcer, Chart, Card, Range, SunBurst, Tip
