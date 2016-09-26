@@ -1,6 +1,7 @@
 # v0.6.12
 * **Enhanced components**: Accordion, AccordionPanel, Animate, App, Box, Card, Carousel, Chart, CheckBox, Columns, DateTime, Distribution, Footer, Header, Headline, Image, Layer, Legend, List, ListItem, Markdown, Menu, Meter, Notification, Quote, SocialShare, Split, Table, Tabs, Tile, Tiles, Timestamp, Tip, Title, Value, Video
 * **New Components**: Pulse, Toast
+* **Deprecated Components**: Attribute, Brick, Bricks, Calendar, Chart (v1)
 * Enhanced Box, Tiles, and Columns layout capabilities
 * Aligned sizing across Box, Tile, Columns, Image, Video, Quote, Chart, Meter, Distribution
 * Added support for markdown in Card
