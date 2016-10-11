@@ -1,3 +1,11 @@
+# v1.0.0
+* **New Components**: Select, TextInput
+* **Deprecated Components**: SearchInput
+* Refactored all components to be accessible
+* Removed deprecated code
+* Refactored all components to work well in dark mode
+* Include new icon set that are pixel perfect
+
 # v0.6.12
 * **Enhanced components**: Accordion, AccordionPanel, Animate, App, Box, Card, Carousel, Chart, CheckBox, Columns, DateTime, Distribution, Footer, Header, Headline, Image, Layer, Legend, List, ListItem, Markdown, Menu, Meter, Notification, Quote, SocialShare, Split, Table, Tabs, Tile, Tiles, Timestamp, Tip, Title, Value, Video
 * **New Components**: Pulse, Toast
