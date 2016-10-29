@@ -1,3 +1,9 @@
+#v1.0.1
+* **Enhanced components**: Anchor, Box, Button, Card, Chart, CheckBox, DateTime,  Drop, Footer, Heading, Hero, HotSpots, Label, Layer, List, Map, MarkerLabel, Menu, Meter, Notification,  Pulse, Quote, RadioButton, Select, SunBurst, Table, Tiles, Toast
+* Added few missing components to the main index.js file
+* Few new icons added to the set
+* Added more locales to the i18n set
+
 # v1.0.0
 * **New Components**: Select, TextInput
 * **Deprecated Components**: SearchInput
