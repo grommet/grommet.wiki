@@ -1,6 +1,6 @@
 [DEPRECATED] - Right now working on moving all examples apps to a separate repository
 
-The [examples](https://github.com/HewlettPackard/grommet/tree/master/examples) folder inside Grommet contains a set of useful apps that illustrate real-life usage of Grommet. It could work as an extension of the [Grommet Component Docs](http://grommet.io/docs/documentation/app) with more concrete examples.
+The [examples](https://github.com/HewlettPackard/grommet/tree/master/examples) folder inside Grommet contains a set of useful apps that illustrate real-life usage of Grommet. It could work as an extension of the [Grommet Component Docs](https://grommet.github.io/docs/) with more concrete examples.
 
 While copy-and-paste the sample application folder to an external location is an optimal scenario, this is not possible because we have links to Grommet source files inside these examples that help with development and hot-reloading.
 
