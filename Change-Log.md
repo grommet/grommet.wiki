@@ -3,6 +3,7 @@
 * Added few missing components to the main index.js file
 * Few new icons added to the set
 * Added more locales to the i18n set
+* Updated Table minimum cell width from 96px to 120px
 
 # v1.0.0
 * **New Components**: Select, TextInput
