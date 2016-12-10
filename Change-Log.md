@@ -1,3 +1,33 @@
+#v1.1.0
+**New components**: TableHeader
+**Enhanced Components**: Accordion, Anchor, Box, Button, Chart, Checkbox, Columns, Distribution, Drop, Footer, Form,  Header, Layer, LoginForm, Menu, Notification, Search, Select, Split, Tabs, TextInput, Tiles, Timestamp, Tip, Topology
+
+* Added xxsmall size for Chart
+* Changed the small padding breakpoint for Graph in Chart
+* Added xsmall size to Sidebar
+* IE11 Fixes
+* Added a delay on Box background color check to avoid issues with color index
+* Removed deprecated icons from 1.0.0 release
+* Fixed Drop position issues in Firefox
+* Added truncate property to Title, Heading, and Label
+* Switch Vanilla theme to use Work Sans font
+* Improved algorithm for checking dark background context
+* Fixed race condition issue with Drop component
+* Fixed width issues with Forms inside Layer in IE11
+* Updated original colors for social and brand icons
+* Better support for dark context
+* Added fill option to Menu
+* **Removed Header and Footer dependency from Sidebar (Use Menu fill)**
+* Added align option to Anchor
+* Removed 'max' size option for Box
+* Fixed Button border color on dark and light context
+* Added Black as a dark color for all themes
+* Enhanced accessibility for Layer
+* Changed default size of Hero to medium
+* **Deprecated Hero properties**: backgroundImage, backgroundPosition,  backgroundVideo, colorIndex, flush, image, justify, responsiveBackgroundPosition, separator
+* Added fit option to Video
+* Added align option to Image and Video
+
 #v1.0.1
 * **Enhanced components**: Anchor, Box, Button, Card, Chart, CheckBox, DateTime,  Drop, Footer, Heading, Hero, HotSpots, Label, Layer, List, Map, MarkerLabel, Menu, Meter, Notification,  Pulse, Quote, RadioButton, Select, SunBurst, Table, Tiles, Toast
 * Added few missing components to the main index.js file
