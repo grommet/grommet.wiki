@@ -1,3 +1,10 @@
+#v1.2.0
+* **Enhanced Components**: Anchor, Animate, Article, Box, DateTime, Drop, Header, Hero, Legend, Menu, Meter, Notification, Search, SearchInput, Select, TextInput, Tiles, 
+* Added 'jiggle' animation
+* Using Vanilla theme for bower distribution
+* Moved Gulp to devDependencies so that people not using it don't have to install
+* Anchor and Button now pass onClick arguments
+
 #v1.1.0
 **New components**: TableHeader
 **Enhanced Components**: Accordion, Anchor, Box, Button, Chart, Checkbox, Columns, Distribution, Drop, Footer, Form,  Header, Layer, LoginForm, Menu, Notification, Search, Select, Split, Tabs, TextInput, Tiles, Timestamp, Tip, Topology
