@@ -1,3 +1,14 @@
+#1.2.1
+* Updated Aruba brand colors
+* TextInput: fixed focus jump between multiple elements.
+* Changed Layer to not close when the user clicks outside it
+* Changed Meter and Bar to not have a minimum bar thickness
+* Refactored Drop to handle better initial focus
+* Sidebar: fixed IE11 problem with fill option
+* Added `plain` prop to Form component
+* Updated en-US icon keys
+* Table: fixed IE11 problem where onMore is not invoked
+
 #v1.2.0
 * **Enhanced Components**: Anchor, Animate, Article, Box, DateTime, Drop, Header, Hero, Legend, Menu, Meter, Notification, Search, SearchInput, Select, TextInput, Tiles, 
 * Added 'jiggle' animation
