@@ -1,4 +1,19 @@
-#1.2.1
+# v1.3.0
+- **Enhanced Components**: Anchor, Box, Button, Calendar, Carousel, Chart, CheckBox, Columns, Distribution, Drop, Image, Grid, Label, Legend, Menu, Meter, Notification, RadioButton, Search, Select,  Spinning, Status, Tab, Table, Tiles, Timestamp, Tip, Toast, Topology
+- Added !default to a number of SCSS variables
+- Added responsive flag to Table and Legend
+- Added size support to Spinning and Toast
+- Added new style for Spinning icon
+- Added align support to Label
+- Added id support to CheckBox
+- Added Dutch translation for messages and icons
+- Added onActive support to Carousel
+- Added xsmall and medium size to Grommet icons
+- Improved the way we identify scroll parents
+- Better word wrapping for CheckBox and RadioButton
+- Better scroll support for Select
+
+# v1.2.1
 * Updated Aruba brand colors
 * TextInput: fixed focus jump between multiple elements.
 * Changed Layer to not close when the user clicks outside it
@@ -9,14 +24,14 @@
 * Updated en-US icon keys
 * Table: fixed IE11 problem where onMore is not invoked
 
-#v1.2.0
+# v1.2.0
 * **Enhanced Components**: Anchor, Animate, Article, Box, DateTime, Drop, Header, Hero, Legend, Menu, Meter, Notification, Search, SearchInput, Select, TextInput, Tiles, 
 * Added 'jiggle' animation
 * Using Vanilla theme for bower distribution
 * Moved Gulp to devDependencies so that people not using it don't have to install
 * Anchor and Button now pass onClick arguments
 
-#v1.1.0
+# v1.1.0
 **New components**: TableHeader
 **Enhanced Components**: Accordion, Anchor, Box, Button, Chart, Checkbox, Columns, Distribution, Drop, Footer, Form,  Header, Layer, LoginForm, Menu, Notification, Search, Select, Split, Tabs, TextInput, Tiles, Timestamp, Tip, Topology
 
@@ -46,7 +61,7 @@
 * Added fit option to Video
 * Added align option to Image and Video
 
-#v1.0.1
+# v1.0.1
 * **Enhanced components**: Anchor, Box, Button, Card, Chart, CheckBox, DateTime,  Drop, Footer, Heading, Hero, HotSpots, Label, Layer, List, Map, MarkerLabel, Menu, Meter, Notification,  Pulse, Quote, RadioButton, Select, SunBurst, Table, Tiles, Toast
 * Added few missing components to the main index.js file
 * Few new icons added to the set
