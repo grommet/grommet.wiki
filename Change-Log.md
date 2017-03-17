@@ -1,3 +1,10 @@
+#v1.3.1
+* Better localization support
+* Fixed icon warning for xsmall size
+* Fixed Grommet import to be backwards compatible
+* Fixed issue with dark color context on Menu drop
+* Added support for colSpan on Tables
+
 # v1.3.0
 - **Enhanced Components**: Anchor, Box, Button, Calendar, Carousel, Chart, CheckBox, Columns, Distribution, Drop, Image, Grid, Label, Legend, Menu, Meter, Notification, RadioButton, Search, Select,  Spinning, Status, Tab, Table, Tiles, Timestamp, Tip, Toast, Topology
 - Added !default to a number of SCSS variables
