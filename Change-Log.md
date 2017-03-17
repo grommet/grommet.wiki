@@ -1,4 +1,4 @@
-#v1.3.1
+# v1.3.1
 * Better localization support
 * Fixed icon warning for xsmall size
 * Fixed Grommet import to be backwards compatible
