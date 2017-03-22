@@ -1,3 +1,8 @@
+# v1.3.4
+* Fixed ES6 imports
+* Fixed TextInput with empty suggestions (thanks @monte-hayward for the contribution)
+* Search now correctly invokes onSelect callback when pressing enter (thanks @raphi011 for the contribution)
+
 # v1.3.3
 * Added support for React Router 4
 * Removed Icon suffix from Icons for backward compatibility
