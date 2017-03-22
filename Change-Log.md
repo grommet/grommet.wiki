@@ -1,3 +1,14 @@
+# v1.3.3
+* Added support for React Router 4
+* Removed Icon suffix from Icons for backward compatibility
+* Updated markdown-to-jsx to version 5
+* Fixed animationIcon inconsistencies with Anchor
+* Fixed scroll to top problem on Article
+
+# v1.3.2
+* Fixed problem with Table where multiple rows does not render
+* Added the right support for `import Grommet from 'grommet'` and `import { Icon } from 'grommet'` 
+
 # v1.3.1
 * Better localization support
 * Fixed icon warning for xsmall size
