@@ -1,3 +1,17 @@
+# v1.4.0
+* **Enhanced Components**: Anchor, Box, Button, DateTime, Distribution, Menu, Meter, Search, Select, Split, SunBurst, Toast.
+* Make Button compatible with React Router v4
+* Enable reset/submit Button even without onClick
+* Added hover support for Button
+* Added support for Critical status Button
+* Added support for `box` prop on Button
+* Search now allows to override autoComplete option
+* Allow custom icon with label inside Menu
+* Removed double margin inside CheckBox and Radio buttons
+* Fix DateTime format issue
+* Migrated to React 15.5 with support for prop-types as a separate module
+* Updated react-intl to latest version
+
 # v1.3.4
 * Fixed ES6 imports
 * Fixed TextInput with empty suggestions (thanks @monte-hayward for the contribution)
