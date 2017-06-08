@@ -1,3 +1,10 @@
+# v.1.4.1
+* Table: Added error message for cell header mismatch
+* Added localization keys for Form
+* Timestamp: added IE 11 support
+* Box: added responsive flag for full option
+* Fix backward compatibility issues with Chart import statements
+
 # v1.4.0
 * **Enhanced Components**: Anchor, Box, Button, DateTime, Distribution, Menu, Meter, Search, Select, Split, SunBurst, Toast.
 * Make Button compatible with React Router v4
