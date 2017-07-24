@@ -155,6 +155,13 @@ Apart from that we don't foresee any more breaking changes. We are expecting the
 
 ## When?
 
-Good news! The work is already started we have around 60 cards published in our [Waffle board](https://waffle.io/grommet/grommet?label=2.0). You can track progress of what is missing. We don't have a fixed date yet, but we are expecting to have an alpha version out in the next month or so.
+Good news! The work is already started, we have around 60 cards published in our [Waffle board](https://waffle.io/grommet/grommet?label=2.0). You can track progress of what is missing. We don't have a fixed date yet, but we are expecting to have an alpha version out in the next month or so.
 
+You can use Grommet NEXT today if you want, but the component set is very limited and we are still testing things out. To use it change your package.json to point to the [`NEXT-stable` branch](https://github.com/grommet/next-sample/blob/master/package.json#L20):
+
+```
+{
+   "grommet": "https://github.com/grommet/grommet/tarball/NEXT-stable",
+}
+```
 
