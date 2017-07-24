@@ -149,7 +149,7 @@ import { Button } from 'grommet';
 import Button from 'grommet/components/button';
 ```
 
-FYI, our new build and package.json has support for `module` entry where we don't convert `es6` to commonjs modules. This is supposed to have a better support for tree shaking feature in module bundlers. You don't have to bother about it because it is good to know that Grommet 2.0 will be ready for tree shaking.
+FYI, our new build and package.json has support for `module` entry where we don't convert `es6` to commonjs modules. This is supposed to have a better support for tree shaking feature in module bundlers. You don't have to bother about it but it is good to know that Grommet 2.0 will be ready for tree shaking.
 
 Apart from that we don't foresee any more breaking changes. We are expecting the transition to be very smooth. And to fix pain point number 8 we will be using codepen even more in the new documentation for Grommet 2.0, stay tuned 😄. 
 
