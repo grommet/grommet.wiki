@@ -1,3 +1,14 @@
+# v1.6.0
+* **New Components:** PasswordInput
+* **Enhanced Components**: Anchor, Animate, CheckBox, Chart, Distribution, Layer, Menu, RadioButton, Range, Select, Table, TextInput, Toast
+* Added Russian translation
+* Added Accessibility and touch events to Chart Range
+* Enhanced Accessibility for both RadionButton and CheckBox
+* Fixed erroneous warning on Table regarding mismatch cells
+* Added `searchPlaceholder` prop to Select that allows to change the default search placeholder
+* Added `onAppear` and `onLeave` for Animate component
+* Anchor now does invoke `onClick` if disabled is passed
+
 # v1.5.0
 * **Enhanced Components**: Anchor, Box, Button, Carousel, CheckBox, DateTime, Distribution, Header, Image, LoginForm, Menu, Notification, Search, Select, SVGIcon, Table, TextInput, Timestamp, WorldMap, Value
 * Allow Anchor and Button links to be opened in a new tab with CMD + Click
