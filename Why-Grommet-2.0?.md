@@ -1,4 +1,4 @@
-As you may know, Grommet core team is already working on the next major release, we are calling it `NEXT.` So you might be asking questions like: Why the change? What is going to break? When is it going to be released?
+As you may know, Grommet core team is already working on the next major release, we are calling it `NEXT`. So you might be asking questions like: Why the change? What is going to break? When is it going to be released?
 
 Well this wiki page aims to answer all these questions 😄 
 
@@ -34,7 +34,7 @@ Distribution, for example, has the `onClick` prop where the click handler is add
 
 ### 7. Lack of tree-shaking support
 
-Grommet 1.X does not provide the ability to easily remove components that are not being used. Our current recommendation is to import components using its full path `import Button from 'grommet/components/Button';`. Our community wants to import components using member styled imports `import { Anchor, Button} from 'grommet';`. Although this is supported today, it is not recommended since it will include everything inside `grommet` in your final build. The bundle size will be significantly bigger with this styled import.
+Grommet 1.X does not provide the ability to easily remove components that are not being used. Our current recommendation is to import components using its full path `import Button from 'grommet/components/Button';`. Our community wants to import components using member styled imports `import { Anchor, Button } from 'grommet';`. Although this is supported today, it is not recommended since it will include everything inside `grommet` in your final build. The bundle size will be significantly bigger with this styled import.
 
 ### 8. Need for more sample applications and reference on how to properly use the components
 
@@ -121,7 +121,7 @@ $border-radius: 0px;
 
 You can see that there are a lot of conventions here to work around the global aspects of SASS. For example, we add `grommetux-` as a prefix to all our components. Similarly `$button` prefix for all the variables that are used inside Button styles.
 
-Using styled-component just felt right.
+Using styled-components just felt right.
 
 You can see this code in action inside the `NEXT` [branch](https://github.com/grommet/grommet/tree/NEXT). Also, [next-sample](http://github.com/grommet/next-sample) is a sample app using this new architecture. We don't have a lot of components but it helps you to see what is coming.
 
