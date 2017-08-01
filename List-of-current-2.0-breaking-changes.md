@@ -37,3 +37,7 @@
         <Button label='Box' href='/box' plain={true} />
         <RoutedButton label='Box' path='/box' plain={true} />
       ```
+
+## Text Input
+
+  * `placeHolder` has been replaced with `placeholder`
