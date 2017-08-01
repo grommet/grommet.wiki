@@ -17,6 +17,16 @@
   * App component has been renamed to Grommet
   * `inline` prop has been removed
 
+## Box
+
+  * `appCentered` has been removed
+  * `colorIndex` has been replaced with `background`
+  * `focusable` has been removed
+  * `onClick` has been removed. Use Button instead.
+  * `separator` has been replaced with `border`
+  * `size` has been removed. Use `basis`.
+  * `texture` has been replaced with `background`
+
 ## Button
 
   * The default button now does not include react-router capabilities, you need to use RoutedButton if you were using `Button` with path prop.
@@ -27,5 +37,3 @@
         <Button label='Box' href='/box' plain={true} />
         <RoutedButton label='Box' path='/box' plain={true} />
       ```
-
-
