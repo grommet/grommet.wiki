@@ -41,3 +41,11 @@
 ## Text Input
 
   * `placeHolder` has been replaced with `placeholder`
+
+# Removed components
+
+ * Header -> Box
+ * Footer -> Box
+ * Sidebar -> Box
+ * Section -> Box
+ * Article -> Box
