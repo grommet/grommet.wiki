@@ -44,8 +44,8 @@
 
 # Removed components
 
- * Header -> Box
- * Footer -> Box
- * Sidebar -> Box
- * Section -> Box
- * Article -> Box
+ * Header -> `<Box tag='header' direction='row' />`
+ * Footer -> `<Box tag='footer' direction='row' />`
+ * Sidebar -> `<Box full='grow' basis='medium' />`
+ * Section -> `<Box tag='section' />`
+ * Article -> `<Box tag='article' />`
