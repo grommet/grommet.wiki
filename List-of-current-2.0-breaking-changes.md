@@ -46,6 +46,6 @@
 
  * Header -> `<Box tag='header' direction='row' />`
  * Footer -> `<Box tag='footer' direction='row' />`
- * Sidebar -> `<Box full='grow' basis='medium' />`
+ * Sidebar -> `<Box tag='aside' full='grow' basis='medium' />`
  * Section -> `<Box tag='section' />`
  * Article -> `<Box tag='article' />`
