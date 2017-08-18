@@ -8,25 +8,25 @@ The primary goal of Grommet 2.0 is to **improve the Developer Experience** (DX).
 
 ### 1. Need special config to include style
 
-One of the most common requests we receive is to help folks that are having a hard time including the SASS config for Webpack, especially because we currently use [inuitcss](https://github.com/inuitcss) and you need to configure webpack SASS loader to look inside `node_modules` for our style dependencies. This also make it harder to integrate with existing dev environments for React applications, for example: [react-boilerplate](https://github.com/react-boilerplate/react-boilerplate), [create-react-app](https://github.com/facebookincubator/create-react-app). They often don't come with SASS support, and you need to customize them to make Grommet work. We created separate repos with reference implementations which helped but did not actually solve the problem (e.g. [grommet-react-app](https://github.com/grommet/grommet-react-app), [grommet-react-boilerplate](https://github.com/grommet/grommet-react-boilerplate)).
+One of the most frequent requests we receive is to help folks that are having a hard time including the SASS config for Webpack, especially because we currently use [inuitcss](https://github.com/inuitcss) and you need to configure webpack SASS loader to look inside `node_modules` for our style dependencies. This also makes it harder to integrate with existing dev environments for React applications, for example [react-boilerplate](https://github.com/react-boilerplate/react-boilerplate), [create-react-app](https://github.com/facebookincubator/create-react-app). They often don't come with SASS support, and you need to customize them to make Grommet work. We created separate repos with reference implementations which helped but did not solve the problem (e.g., [grommet-react-app](https://github.com/grommet/grommet-react-app), [grommet-react-boilerplate](https://github.com/grommet/grommet-react-boilerplate)).
 
 Given that, developers usually end up using the minified CSS which is difficult to customize (not to mention the developers that gave up on even trying Grommet because they couldn't get it to work with their favorite dev environment 🙊).
 
 ### 2. Customizing styles for existing components requires SASS knowledge
 
-After spending some time figuring out how to create a basic Grommet app, developers now need to know SASS in order to customize Grommet to match their brand. All the SASS variables are global and can be used pretty much anywhere in any component. This makes it really difficult to even add documentation for it. Another common request from the community is a reference on ["How to customize Grommet?"](https://github.com/grommet/grommet/issues/704).
+After spending some time figuring out how to create a basic Grommet app, developers now need to know SASS in order to customize Grommet to match their brand. All the SASS variables are global and can be used virtually anywhere in any component. This makes it difficult to even add documentation for it. Another common request from the community is a reference on ["How to customize Grommet?"](https://github.com/grommet/grommet/issues/704).
 
 ### 3. Styles for existing components are global
 
-Currently all styles are imported in Grommet even if you are just using a handful set of components. There is a way that you can only import what you need but the Global nature of SASS makes it difficult to keep things self-contained.
+Currently, all styles are imported in Grommet even if you are just using a handful set of components. There is a way that you can only import what you need, but the Global nature of SASS makes it difficult to keep things self-contained.
 
 ### 4. Theming is done during build time
 
-Customizing Grommet often means that you want to create a theme where you would replace the SASS variables to match your brand. If you want to run an application that has two themes running concurrently, you would have to basically create two different react apps. This limitation exists because the styles need to be compiled to CSS before it is used in the browser. Although uncommon, it is a possible use case that we don't easily support.
+Customizing Grommet often means that you want to create a theme where you would replace the SASS variables to match your brand. If you want to run an application that has two themes running concurrently, you would have to create two different react apps. This limitation exists because the styles need to be compiled to CSS before it is used in the browser. Although uncommon, it is a possible use case that we don't easily support.
 
-### 5. Some components have too much abstraction (e.g. Card, LoginForm) which makes customization even harder
+### 5. Some components have too much abstraction (e.g., Card, LoginForm) which makes customization even harder
 
-LoginForm, for example, is definitely a useful component, but it quite opinionated. This leads to the desire to customize things. Currently, the way we can customize it is through props, but doing so can lead to an overly complicated `propTypes` which will be hard to maintain and use.
+LoginForm, for example, is a useful component, but it quite opinionated. This leads to the desire to customize things. Currently, the way we can customize it is through props, but doing so can lead to an overly complicated `propTypes` which will be hard to maintain and use.
 
 ### 6. Click handlers don't use Button or Anchor
 
@@ -123,7 +123,7 @@ You can see that there are a lot of conventions here to work around the global a
 
 Using styled-components just felt right.
 
-You can see this code in action inside the `NEXT` [branch](https://github.com/grommet/grommet/tree/NEXT). Also, [next-sample](http://github.com/grommet/next-sample) is a sample app using this new architecture. We don't have a lot of components but it helps you to see what is coming.
+You can see this code in action inside the `NEXT` [branch](https://github.com/grommet/grommet/tree/NEXT). Also, [next-sample](http://github.com/grommet/next-sample) is a sample app using this new architecture. We don't yet have a lot of components, but it helps you to see what is coming.
 
 ## What is going to break?
 
@@ -131,9 +131,9 @@ We will be removing components that have too much abstraction; the list currentl
 
 These components will either move to [grommet-addons](https://github.com/grommet/grommet-addons) or be available as a codepen template. This will fix the pain point number 5.
 
-We will also remove all deprecated props if you are already using 1.5.0 and you don't see any deprecated warning you are in good shape. There will be more deprecated props coming soon. For example, we will deprecate `onClick` for most of our components. The recommendation is to wrap the clickable element in a Grommet Button or Anchor. We will add documentation about that when we release 2.0.
+We will also remove all deprecated props. If you are already using 1.5.0 and you don't see any deprecation warnings you are in good shape. There will be more deprecated props coming soon. For example, we will deprecate `onClick` for most of our components. The recommendation is to wrap the clickable element in a Grommet Button or Anchor. We will document this in release 2.0.
 
-To have better support for tree-shaking we will refactor the exports. Now every component has its folder, and we support styled-import without impacting the bundle size. You just need to use the [babel-plugin-grommet](https://github.com/grommet/babel-plugin-grommet). This fixes pain point number 7.
+To have better support for tree-shaking, we will refactor the exports. Now every component has its folder, and we support styled-import without impacting the bundle size. You just need to use the [babel-plugin-grommet](https://github.com/grommet/babel-plugin-grommet). This fixes pain point number 7.
 
 From 
 
@@ -149,15 +149,15 @@ import { Button } from 'grommet';
 import Button from 'grommet/components/button';
 ```
 
-FYI, our new build and package.json have support for `module` entry where we don't convert `es6` to commonjs modules. This is supposed to have better support for tree shaking feature in module bundlers. You don't have to bother about it, but it is good to know that Grommet 2.0 will be ready for tree shaking.
+FYI, our new build and package.json have support for `module` entry where we don't convert `es6` to `commonjs` modules. This is supposed to have better support for tree shaking feature in module bundlers. Grommet 2.0 will support tree-shaking.
 
-Apart from that, we don't foresee any more breaking changes. We are expecting the transition to be very smooth. And to fix pain point number 8 we will be using codepen even more in the new documentation for Grommet 2.0, stay tuned 😄. 
+Apart from that, we don't foresee anymore breaking changes. We are expecting the transition to be very smooth. And to fix pain point number 8, we will be using `codepen` (or an equivalent) even more in the new documentation for Grommet 2.0, stay tuned 😄. 
 
 ## When?
 
-Good news! The work is already started, we have around 60 cards published in our [Waffle board](https://waffle.io/grommet/grommet?label=2.0). You can the track progress of what is missing. We don't have a fixed date yet, but we are expecting to have an alpha version out in the next month or so.
+Good news! The work has already started, we have around 60 cards published in our [Waffle board](https://waffle.io/grommet/grommet?label=2.0). You can track progress on what is added and what is missing. We don't have a projected date yet, but we are hoping to have an alpha version out in the next month or so.
 
-You can use Grommet NEXT today if you want, but the component set is very limited, and we are still testing things out. To use it change your package.json to point to the [`NEXT-stable` branch](https://github.com/grommet/next-sample/blob/master/package.json#L20):
+You can use Grommet NEXT today if you want, but the component set is limited, and we are still testing things out. To use it change your package.json to point to the [`NEXT-stable` branch](https://github.com/grommet/next-sample/blob/master/package.json#L20):
 
 ```
 {
