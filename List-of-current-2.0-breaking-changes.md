@@ -49,3 +49,6 @@
  * Sidebar -> `<Box tag='aside' full='grow' basis='medium' />`
  * Section -> `<Box tag='section' />`
  * Article -> `<Box tag='article' />`
+ * Label -> `<Text />`
+ * Value -> `<Text><strong /></Text>` with Box for layout
+
