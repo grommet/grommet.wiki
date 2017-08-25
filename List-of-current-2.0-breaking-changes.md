@@ -45,8 +45,10 @@
 # Removed components
 
  * Article -> `<Box tag='article' />`
- * Header -> `<Box tag='header' direction='row' />`
+ * Card -> `<Box><img /><Heading /><Paragraph></Box>`
  * Footer -> `<Box tag='footer' direction='row' />`
+ * Header -> `<Box tag='header' direction='row' />`
+ * Hero -> `<Stack><Box><img /></Box><Box><Heading /></Box></Stack>`
  * Section -> `<Box tag='section' />`
  * Sidebar -> `<Box tag='aside' full='grow' basis='medium' />`
  * Value -> `<Text><strong /></Text>` with Box for layout
