@@ -44,11 +44,15 @@
 
 # Removed components
 
+ * Article -> `<Box tag='article' />`
  * Header -> `<Box tag='header' direction='row' />`
  * Footer -> `<Box tag='footer' direction='row' />`
- * Sidebar -> `<Box tag='aside' full='grow' basis='medium' />`
  * Section -> `<Box tag='section' />`
- * Article -> `<Box tag='article' />`
- * Label -> `<Text />`
+ * Sidebar -> `<Box tag='aside' full='grow' basis='medium' />`
  * Value -> `<Text><strong /></Text>` with Box for layout
+ * Headline -> `<Heading size='large' />`
+ * Label -> `<Text />`
+ * Quote -> `<Box><Text size='large' /></Box>`
+ * Timestamp -> `<Text><FormattedTime /></Text>` using react-intl
+ * Title -> `<Text size='large'><strong /></Text>`
 
