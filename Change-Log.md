@@ -1,3 +1,11 @@
+# v1.7.0
+* **Enhanced Components**: Animate, Box, Button, TableHeader, TextInput, Tiles, Toast, WorldMap
+* Fixed animation inside Split
+* Added `justify=around` for Box
+* Changed TableHeader to allow columns to be individually sorted
+* Added `type=text` to TextInput
+* Fixed input border
+
 # v1.6.0
 * **New Components:** PasswordInput
 * **Enhanced Components**: Anchor, Animate, CheckBox, Chart, Distribution, Layer, Menu, RadioButton, Range, Select, Table, TextInput, Toast
