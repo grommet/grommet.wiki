@@ -10,6 +10,10 @@
 
      `import Button from 'grommet/components/button';`
 
+* Dependencies
+
+  If you are using `react-intl`, you will need to add a dependency for it. Grommet 2.0 does not include `react-intl`.
+
 # Component-level changes
 
 ## App
