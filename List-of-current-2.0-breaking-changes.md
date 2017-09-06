@@ -42,6 +42,14 @@
         <RoutedButton label='Box' path='/box' plain={true} />
       ```
 
+## Layer
+
+  * `closer` has been removed. Now you should add your own close control in the body of the Layer.
+  * `flush` has been removed. Layer now is always flushed.
+  * `hidden` has been removed. Do not include Layer in your virtual DOM if you don't want it to show.
+  * `peek` has been removed.
+  * `onClose` has been renamed to `onEsc`. This callback will only be invoked if the user presses the escape key.
+
 ## Text Input
 
   * `placeHolder` has been replaced with `placeholder`
