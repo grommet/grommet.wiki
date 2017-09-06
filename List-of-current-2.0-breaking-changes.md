@@ -62,3 +62,6 @@
  * Timestamp -> `<Text><FormattedTime /></Text>` using react-intl
  * Title -> `<Text size='large'><strong /></Text>`
 
+# Removed utilities
+
+ * Rest -> use fetch() directly
