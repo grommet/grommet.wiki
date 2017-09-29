@@ -1,3 +1,15 @@
+# v1.8.0
+* **Enhanced Components**: Anchor, Animate, Carousel, FormField, LoginForm, Markdown, Menu, Meter, Select, Spinning, Table, TextInput, Tile
+* Welcome React 16 (now as a peerDependency) 🎉 
+* Fixed double border issue with text input
+* Fixed problem with Meter cropping
+* IE11 Spinning fix
+* Carousel fixed autoplay
+* Fixed suggestions for TextInput when array is empty
+* Deprecate Card description with Markdown support
+* Fixed accessibility issue with LoginForm
+* Fixed mirror click for Table
+
 # v1.7.0
 * **Enhanced Components**: Animate, Box, Button, TableHeader, TextInput, Tiles, Toast, WorldMap
 * Fixed animation inside Split
