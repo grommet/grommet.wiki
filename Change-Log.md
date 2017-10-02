@@ -1,3 +1,6 @@
+# v1.8.1
+* Hot fix for drop what would not render in the right location
+
 # v1.8.0
 * **Enhanced Components**: Anchor, Animate, Carousel, FormField, LoginForm, Markdown, Menu, Meter, Select, Spinning, Table, TextInput, Tile
 * Welcome React 16 (now as a peerDependency) 🎉 
