@@ -1,3 +1,6 @@
+# v1.8.2
+* Removing react-dom from dependencies to avoid duplicate react copies
+
 # v1.8.1
 * Hot fix for drop what would not render in the right location
 
