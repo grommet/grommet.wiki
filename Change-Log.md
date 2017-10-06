@@ -1,3 +1,6 @@
+# v1.8.3
+- Allow Tiles to be used conditionally
+
 # v1.8.2
 * Removing react-dom from dependencies to avoid duplicate react copies
 
