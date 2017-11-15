@@ -1,3 +1,15 @@
+# v1.9.0
+* **Enhanced Components**: Card, FormField, Form, Layer, Search, Select, Toast
+* Added `duration` prop to Toast
+* Fixed font issue inside Toast content
+* Added hebrew language support
+* Removed Card markdown dependency
+* Added initial DXC theme
+* Fix status icons in dark context
+* Skipped processing tab if Layer is hidden
+* Fixed `inline` Select height problem inside FormField
+* Fixed Search console warning in mobile
+
 # v1.8.3
 - Allow Tiles to be used conditionally
 
