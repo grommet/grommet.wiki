@@ -1,3 +1,13 @@
+# v1.10.0
+* **Enhanced Components**: Chart, DateTime, FormField, Layer, Menu, Toast, WorldMap
+* Added `overlayClose` to Layer
+* Fixed WorldMap IE11 styling issues
+* Fixed Chart single value rendering issue
+* Restyled FormField input elements to simplify
+* Improved Menu drop layout when not overlapping control
+* Fixed a Toast status styling issue
+* Localized DateTimeDrop
+
 # v1.9.0
 * **Enhanced Components**: Card, FormField, Form, Layer, Search, Select, Toast
 * Added `duration` prop to Toast
