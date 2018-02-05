@@ -1,3 +1,10 @@
+# v1.10.1
+* **Enhanced Components**: Select, Toast, Video
+* Fixed Select drop placement and styling issues
+* Fixed Toast console warning and improved test coverage
+* Fixed an issue with Video event property propagation
+* Fixed an SCSS selector issue related to animation
+
 # v1.10.0
 * **Enhanced Components**: Chart, DateTime, FormField, Layer, Menu, Toast, WorldMap
 * Added `overlayClose` to Layer
