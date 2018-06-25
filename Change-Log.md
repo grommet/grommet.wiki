@@ -1,3 +1,10 @@
+# v1.11.0
+* **Enhanced Components**: Accordion, Layer, Header
+* Header: fixed z-index to make sure body goes behind float
+* Accordion: fix conditionally render of AccordionPanels
+    * Layer: fix bug where keyboard events would not be triggered
+* Added DXC minified to Grommet bundle
+
 # v1.10.1
 * **Enhanced Components**: Select, Toast, Video
 * Fixed Select drop placement and styling issues
