@@ -4,7 +4,7 @@ A big part of Grommet v2 is its theming framework. There are a lot of things you
 
 To start creating a new theme, the recommended path is to pass it to the Grommet component.
 
-```
+```javascript
 import { Grommet } from 'grommet';
 
 const myTheme = {
@@ -25,4 +25,59 @@ This is just an example of using the theme to replace the app font family. There
 1) There is a [base](https://github.com/grommet/grommet/blob/NEXT/src/js/themes/base.js) theme and the customizations you add will merge with it. As a result, you only need to pass what you need to change, not the entire theme object.
 2) These changes will only affect the `children` of that Grommet component.
 
-## More to come ....
+## Structure
+
+The structure of the JSON object is divided into two parts: `global` and each component entry, for example:
+
+```javascript
+const myTheme = {
+  global: {
+    // changes here will affect more than one component at a time
+  },
+  anchor: {
+    // changes here will affect Anchor component only
+  },
+  ...
+};
+```
+
+## API
+
+This section documents each of the theme entries so that you know what is possible to customize in each component. For simplicity sake, we will reduce the JSON notation to dot signs, so `global.animation.duration` will translate to:
+
+```javascript
+const myTheme = {
+  global: {
+    animation: {
+      duration: '10s',
+    },
+  },
+};
+```
+
+| Entry | Purpose | Type | Default Value | Affected Components
+| :---  | :---  | :---  | :---  | :---  |
+| `global.animation.duration` | Set duration for built-in animations | string | "1s" | [Box](https://v2.grommet.io/box)
+| `global.animation.jiggle.duration` | A specific duration for the Jiggle animation | string | "0.1s" | [Box](https://v2.grommet.io/box)
+| `global.borderSize.xsmall` | xsmall size of border | string | "1px" | [Box](https://v2.grommet.io/box), [FormField](https://v2.grommet.io/formfield)
+| `global.borderSize.small` | small size of border | string | "2px" | [Box](https://v2.grommet.io/box), [FormField](https://v2.grommet.io/formfield)
+| `global.borderSize.medium` | medium size of border | string | "4px" | [Box](https://v2.grommet.io/box), [FormField](https://v2.grommet.io/formfield)
+| `global.borderSize.large` | large size of border | string | "12px" | [Box](https://v2.grommet.io/box), [FormField](https://v2.grommet.io/formfield)
+| `global.borderSize.xlarge` | xlarge size of border | string | "24px" | [Box](https://v2.grommet.io/box), [FormField](https://v2.grommet.io/formfield)
+| `global.borderSize.narrow.xsmall` | xsmall size of narrow border | string | "1px" | [Box](https://v2.grommet.io/box), [FormField](https://v2.grommet.io/formfield)
+| `global.borderSize.narrow.small` | small size of narrow border | string | "2px" | [Box](https://v2.grommet.io/box), [FormField](https://v2.grommet.io/formfield)
+| `global.borderSize.narrow.medium` | medium size of narrow border | string | "4px" | [Box](https://v2.grommet.io/box), [FormField](https://v2.grommet.io/formfield)
+| `global.borderSize.narrow.large` | large size of narrow border | string | "6px" | [Box](https://v2.grommet.io/box), [FormField](https://v2.grommet.io/formfield)
+| `global.borderSize.narrow.xlarge` | xlarge size of narrow border | string | "12px" | [Box](https://v2.grommet.io/box), [FormField](https://v2.grommet.io/formfield)
+| `global.breakpoints.narrow` | the breakpoint size to mark a window as narrow vs wide | number | 699 | [Box](https://v2.grommet.io/box), [Button](https://v2.grommet.io/button), [Heading](https://v2.grommet.io/heading), [Grommet](https://v2.grommet.io/grommet), [Layer](https://v2.grommet.io/layer)
+| `global.colors.black` | shade of black | string | "#000000" | [RadioButton](https://v2.grommet.io/radiobutton)
+
+
+
+
+
+
+
+
+
+
