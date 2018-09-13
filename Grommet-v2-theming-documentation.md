@@ -71,6 +71,8 @@ const myTheme = {
 | `global.borderSize.narrow.xlarge` | xlarge size of narrow border | string | "12px" | [Box](https://v2.grommet.io/box), [FormField](https://v2.grommet.io/formfield)
 | `global.breakpoints.narrow` | the breakpoint size to mark a window as narrow vs wide | number | 699 | [Box](https://v2.grommet.io/box), [Button](https://v2.grommet.io/button), [Heading](https://v2.grommet.io/heading), [Grommet](https://v2.grommet.io/grommet), [Layer](https://v2.grommet.io/layer)
 | `global.colors.black` | shade of black | string | "#000000" | [RadioButton](https://v2.grommet.io/radiobutton)
+| `global.colors['border-light']` | default border color for light mode | string | "rgba(0, 0, 0, 0.33)" | [Accordion](https://v2.grommet.io/accordion), [Box](https://v2.grommet.io/box), [DataTable](https://v2.grommet.io/datatable), [FormField](https://v2.grommet.io/formfield)
+| `global.colors.brand` | the main brand color | string | "#7D4CDB" | [Button](https://v2.grommet.io/button), [Calendar](https://v2.grommet.io/calendar), [DataTable](https://v2.grommet.io/datatable), [Menu](https://v2.grommet.io/menu), [RangeSelector](https://v2.grommet.io/rangeselector)
 
 More to come...
 
