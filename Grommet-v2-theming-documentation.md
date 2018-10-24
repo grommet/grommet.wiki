@@ -77,7 +77,7 @@ const myTheme = {
 | `global.breakpoints.large.edgeSize` | a possible override for `edgeSize` in the large breakpoint | object | N/A | See `global.edgeSize`
 | `global.breakpoints.large.size` | a possible override for `size` in the large breakpoint | object | N/A | See `global.size`
 | `global.colors.active` | color used on active hover state | string | "rgba(221, 221, 221, 0.5)" | [Button](https://v2.grommet.io/button), [Calendar](https://v2.grommet.io/calendar), [Carousel](https://v2.grommet.io/carousel), [Video](https://v2.grommet.io/video)
-| `global.colors.black` | shade of black | string | "#000000" | [RadioButton](https://v2.grommet.io/radiobutton)
+| `global.colors.black` | shade of black | string | "#000000" | [Anchor](https://v2.grommet.io/anchor), [Button](https://v2.grommet.io/button), [CheckBox](https://v2.grommet.io/checkbox), [RadioButton](https://v2.grommet.io/radiobutton), [Tab](https://v2.grommet.io/tabs)
 | `global.colors.border.light` | default border color for light mode | string | "rgba(0, 0, 0, 0.33)" | [Accordion](https://v2.grommet.io/accordion), [Box](https://v2.grommet.io/box), [DataTable](https://v2.grommet.io/datatable), [FormField](https://v2.grommet.io/formfield)
 | `global.colors.border.dark` | default border color for dark mode | string | "rgba(255, 255, 255, 0.33)" | [Accordion](https://v2.grommet.io/accordion), [Box](https://v2.grommet.io/box), [DataTable](https://v2.grommet.io/datatable), [FormField](https://v2.grommet.io/formfield)
 | `global.colors.brand` | the main brand color | string | "#7D4CDB" | [Button](https://v2.grommet.io/button), [Calendar](https://v2.grommet.io/calendar), [DataTable](https://v2.grommet.io/datatable), [Menu](https://v2.grommet.io/menu), [RangeSelector](https://v2.grommet.io/rangeselector)
@@ -85,8 +85,9 @@ const myTheme = {
 | `global.colors.control.dark` | default control color for dark mode | string | "brand" | [AccordionPanel](https://v2.grommet.io/accordion), [Button](https://v2.grommet.io/button), [Calendar](https://v2.grommet.io/calendar), [Carousel](https://v2.grommet.io/carousel), [CheckBox](https://v2.grommet.io/checkbox), [Menu](https://v2.grommet.io/menu), [RadioButton](https://v2.grommet.io/radiobutton), [RangeInput](https://v2.grommet.io/rangeinput), [RangeSelector](https://v2.grommet.io/rangeselector), [Select](https://v2.grommet.io/select)
 | `global.colors.focus` | the color to be used when element is in focus | string | "#FD6FFF" | [Anchor](https://v2.grommet.io/anchor), [Box](https://v2.grommet.io/box), [Button](https://v2.grommet.io/button), [CheckBox](https://v2.grommet.io/checkbox), [RadioButton](https://v2.grommet.io/radiobutton), [RangeInput](https://v2.grommet.io/rangeinput), [TextArea](https://v2.grommet.io/textarea), [TextInput](https://v2.grommet.io/textinput)
 | `global.colors.placeholder` | the text color of the input placeholder | string | "#AAAAAA" | [TextArea](https://v2.grommet.io/textarea), [TextInput](https://v2.grommet.io/textinput)
-| `global.colors.text` | the default application text color | string | "#444444" | [Anchor](https://v2.grommet.io/anchor), [Drop](https://v2.grommet.io/drop), [Grommet](https://v2.grommet.io/grommet), [Layer](https://v2.grommet.io/layer)
-
+| `global.colors.text.light` | the default application text color for light mode | string | "#444444" | [Anchor](https://v2.grommet.io/anchor), [Drop](https://v2.grommet.io/drop), [Grommet](https://v2.grommet.io/grommet), [Layer](https://v2.grommet.io/layer)
+| `global.colors.text.dark` | the default application text color for dark mode | string | "#f8f8f8" | [Anchor](https://v2.grommet.io/anchor), [Drop](https://v2.grommet.io/drop), [Grommet](https://v2.grommet.io/grommet), [Layer](https://v2.grommet.io/layer)
+| `global.colors.white` | shade of white | string | "#FFFFFF" | [Anchor](https://v2.grommet.io/anchor), [Button](https://v2.grommet.io/button), [CheckBox](https://v2.grommet.io/checkbox), [RadioButton](https://v2.grommet.io/radiobutton), [Tab](https://v2.grommet.io/tabs)
 
 More to come...
 
