@@ -64,12 +64,10 @@ const myTheme = {
 | `global.borderSize.medium` | medium size of border | string | "4px" | [Box](https://v2.grommet.io/box), [FormField](https://v2.grommet.io/formfield)
 | `global.borderSize.large` | large size of border | string | "12px" | [Box](https://v2.grommet.io/box), [FormField](https://v2.grommet.io/formfield)
 | `global.borderSize.xlarge` | xlarge size of border | string | "24px" | [Box](https://v2.grommet.io/box), [FormField](https://v2.grommet.io/formfield)
-| `global.borderSize.narrow.xsmall` | xsmall size of narrow border | string | "1px" | [Box](https://v2.grommet.io/box), [FormField](https://v2.grommet.io/formfield)
-| `global.borderSize.narrow.small` | small size of narrow border | string | "2px" | [Box](https://v2.grommet.io/box), [FormField](https://v2.grommet.io/formfield)
-| `global.borderSize.narrow.medium` | medium size of narrow border | string | "4px" | [Box](https://v2.grommet.io/box), [FormField](https://v2.grommet.io/formfield)
-| `global.borderSize.narrow.large` | large size of narrow border | string | "6px" | [Box](https://v2.grommet.io/box), [FormField](https://v2.grommet.io/formfield)
-| `global.borderSize.narrow.xlarge` | xlarge size of narrow border | string | "12px" | [Box](https://v2.grommet.io/box), [FormField](https://v2.grommet.io/formfield)
-| `global.breakpoints.narrow` | the breakpoint size to mark a window as narrow vs wide | number | 699 | [Box](https://v2.grommet.io/box), [Button](https://v2.grommet.io/button), [Heading](https://v2.grommet.io/heading), [Grommet](https://v2.grommet.io/grommet), [Layer](https://v2.grommet.io/layer)
+| `global.breakpoints.small.value` | the breakpoint number to start treating the window as small | number | 768 | [Box](https://v2.grommet.io/box), [Button](https://v2.grommet.io/button), [Heading](https://v2.grommet.io/heading), [Grommet](https://v2.grommet.io/grommet), [Layer](https://v2.grommet.io/layer)
+| `global.breakpoints.small.borderSize` | a possible override for `borderSize` in the small breakpoint | object | N/A | See `global.borderSize`
+| `global.breakpoints.small.edgeSize` | a possible override for `edgeSize` in the small breakpoint | object | N/A | See `global.edgeSize`
+| `global.breakpoints.small.size` | a possible override for `size` in the small breakpoint | object | N/A | See `global.size`
 | `global.colors.active` | color used on active hover state | string | "rgba(221, 221, 221, 0.4)" | [Button](https://v2.grommet.io/button), [Calendar](https://v2.grommet.io/calendar), [Carousel](https://v2.grommet.io/carousel), [Video](https://v2.grommet.io/video)
 | `global.colors.black` | shade of black | string | "#000000" | [RadioButton](https://v2.grommet.io/radiobutton)
 | `global.colors['border-light']` | default border color for light mode | string | "rgba(0, 0, 0, 0.33)" | [Accordion](https://v2.grommet.io/accordion), [Box](https://v2.grommet.io/box), [DataTable](https://v2.grommet.io/datatable), [FormField](https://v2.grommet.io/formfield)
