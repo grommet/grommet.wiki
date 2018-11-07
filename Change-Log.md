@@ -1,3 +1,10 @@
+# v1.13.0
+* remove keyboard handlers when unmounting
+* Allow default messages for Intl util
+* Menu allow a custom DOM element to be the parent
+* Infinite scrolling with support for moreAbove
+* Allow a custom message to be passed to Notification
+
 # v1.11.0
 * **Enhanced Components**: Accordion, Layer, Header
 * Header: fixed z-index to make sure body goes behind float
