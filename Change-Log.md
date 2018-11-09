@@ -1,3 +1,18 @@
+# v2.0.0
+* Allowing pixel value padding on margins
+* Added xlarge size to Paragraph and Heading
+* Updated to use system-ui font in the Grommet theme
+* Added size prop to Anchor
+* Added fill to TextArea
+* Changed base theme elevation values
+* Fixed daylight savings in Calendar
+* Fixed RangeSelect to fix an issue with step
+* Add plain prop to Grommet
+* Fixed Layer on mobile
+* Changed base theming for Tabs
+* Fixed TextInput and TextArea to not close the Layer on pressing esc
+* Fixed performance on Select and preventing scrolling to the top when selecting an option
+
 # v1.13.0
 * remove keyboard handlers when unmounting
 * Allow default messages for Intl util
