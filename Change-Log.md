@@ -1,3 +1,7 @@
+# v2.1.1
+* Fix regression with Layer margin with centered position
+* Fix Typescript support to allow for intrinsic elements
+
 # v2.1.0
 * DataTable now allows falsey values
 * Select now allows ‘extend’ for container
