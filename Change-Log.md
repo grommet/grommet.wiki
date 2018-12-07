@@ -1,3 +1,15 @@
+# v2.2.0
+* Fix Anchor style inside markdown
+* Added dropHeight, emptySearchMessage props to Select
+* Fix target object inside Select onChange
+* Fixed accessibility and keyboard operability for Select
+* Fixed accessibility for CheckBox
+* Updated base theme colors
+* Integration with grommet-icons v4
+* Moved grommet-icons and grommet-styles from peerDependency to dependency
+* Added MaskedInput
+* Fixed SkipLinks not showing when pressing tabs
+
 # v2.1.1
 * Fix regression with Layer margin with centered position
 * Fix Typescript support to allow for intrinsic elements
