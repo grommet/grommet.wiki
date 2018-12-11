@@ -1,3 +1,8 @@
+# v2.2.1
+* Fixed Select onChange not triggering for multiple with custom options
+* Fixed Select dropHeight to use max-height instead of height
+* Added withTheme proxy inside grommet to avoid libraries breaking after remove withTheme in Grommet
+
 # v2.2.0
 * Fix Anchor style inside markdown
 * Added dropHeight, emptySearchMessage props to Select
