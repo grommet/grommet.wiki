@@ -1,3 +1,20 @@
+# v2.3.0
+* Fixed accessibility for Select
+* Increased TypeScript support
+* Added `dropHeight` prop to TextInput
+* Updated Grommet component to remove browser default margin when `full` is true
+* Added pixel size support for the Box `round` prop
+* Added style support to for the Box `border` prop
+* Added grow and shrink support to Box `flex` prop
+* Allowing `thickness` size in Meter
+* Added custom font weight for each level support to Heading
+* Added levels 5 and 6 to Heading
+* Added `animate` prop and corner options to `position` prop on Layer
+* Added Form component
+* Added extend support for Calendar day
+* Added `primaryKey`, `resize`, `sortable` props to DataTable
+* Added HTML tags support to Markdown
+
 # v2.2.1
 * Fixed Select onChange not triggering for multiple with custom options
 * Fixed Select dropHeight to use max-height instead of height
