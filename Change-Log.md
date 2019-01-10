@@ -1,3 +1,6 @@
+# v2.3.1
+* Fixed typescript definitions for Form
+
 # v2.3.0
 * Fixed accessibility for Select
 * Increased TypeScript support
