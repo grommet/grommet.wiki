@@ -89,10 +89,11 @@ const myTheme = {
 | `global.colors.text.dark` | the default application text color for dark mode | string | "#f8f8f8" | [Anchor](https://v2.grommet.io/anchor), [Drop](https://v2.grommet.io/drop), [Grommet](https://v2.grommet.io/grommet), [Layer](https://v2.grommet.io/layer)
 | `global.colors.white` | shade of white | string | "#FFFFFF" | [Anchor](https://v2.grommet.io/anchor), [Button](https://v2.grommet.io/button), [CheckBox](https://v2.grommet.io/checkbox), [RadioButton](https://v2.grommet.io/radiobutton), [Tab](https://v2.grommet.io/tabs)
 
-More to come...
+## Accessing theme data outside Grommet components
 
+You can access theme object outside of Grommet components with `import { defaultProps } from 'grommet'` and accessing defaultProps.theme
 
-
+## More to come...
 
 
 
