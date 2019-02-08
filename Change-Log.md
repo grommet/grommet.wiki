@@ -1,3 +1,22 @@
+# v2.4.0
+* Increased TypeScript support
+* Added RadioButtonGroup component
+* Added extend support for TextInput
+* Added around and evenly support for the Box `justify` prop
+* Added style support for the Box `gap` prop
+* Added `colspan` support for TableCell
+* Added `justifyContent` prop to 	
+* Added `onBlur` prop to MaskedInput
+* Added `interactiveChild` prop to Stack
+* Added `id` prop to Select
+* Added real-time support for Diagram updates
+* Improved accessibility for TextInput, FormField, MaskedInput, TextArea
+* Improved responsive for Grid columns 
+* Added non-shaking-tree support
+* Fixed Form validation for values
+* Fixed Extend on ThemeContext  
+* Fixed scrubber for Video
+
 # v2.3.1
 * Fixed typescript definitions for Form
 
