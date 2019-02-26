@@ -1,3 +1,23 @@
+# v2.5.0
+* Increased TypeScript support
+* Improved scrolling of Accordion
+* Improved `elevation`  of Box
+* Added extend support for RangeInput
+* Added extend support for FormField
+* Added theme support for Select
+* Added size and repeat support for Box `background`
+* Added child render function to Menu
+* Added disabled option to Menu `items` prop
+* Added `size` support for Chart
+* Added InfinteScroll handling for multi-column Grid 
+* Fixed onMore with InfinteScroll of Grid
+* Fixed initial load of InfinteScroll 
+* Changed Button to pass interactive state to children render function
+* Fixed CheckBox toggling and shrinking.
+* Fixed Select hover Button
+* Fixed alignment of an icon within Button
+* Fixed propagation of events with Drop
+
 # v2.4.0
 * Increased TypeScript support
 * Added RadioButtonGroup component
