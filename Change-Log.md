@@ -1,3 +1,24 @@
+# v2.6.2
+* Bundle size improvements.
+* Enabled ParcelJS.
+* Improved Calendar daylight saving calculations.
+* Added `daysOfWeek` prop to Calendar.
+* Added `fallback` prop to Image.
+* Added `opacity` prop to Image.
+* Added `cssVars` prop to Grommet component.
+* Added `onReset` prop to Form.
+* Added disable styling for TextArea & TextInput.
+* Added theme Heading customization to Accordion.
+* Added support for custom drop overflow.
+* Added `open` prop for Select.
+* Added `icon` prop for Select.
+* Removed padding of Button icon on `plain`.
+* Improved CheckBox styling.
+* Improved TypeScript support.
+* Changed Chart to add pad to calcs.
+* Fixed overflow issue on Accordion.
+* Fixed dark theme issues.
+
 # v2.5.0
 * Increased TypeScript support
 * Improved scrolling of Accordion
