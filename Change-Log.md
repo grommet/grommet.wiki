@@ -1,4 +1,14 @@
-# v2.6.2
+# v2.6.6
+* Increased TypeScript support
+* Added deprecation warnings on the usage of Routed components
+* Fixed  theme issue on grommet button
+* Fixed DataTable overflow issue
+* Improved Search functionality for multi options Select
+* Improved `active` support on the theme
+* Added `wrap-reverse` flex support for Box
+* Fixed FormContext update on FormField onChange 
+
+# v2.6.5
 * Bundle size improvements.
 * Enabled ParcelJS.
 * Improved Calendar daylight saving calculations.
