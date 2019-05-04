@@ -1,3 +1,19 @@
+# v2.7.0
+* Increased TypeScript support
+* Improved accessibility of TextInput
+* Allowed Select `icon` prop to accept a node 
+* Improved Drop and Table `height` calculations
+* Added `gap` customization for Button
+* Fixed styling of font-family on inputs
+* Added support for hsl() background color
+* Added customization for Button `color` on plain
+* Added `open` support in Menu
+* Added edge-control customization for RangeSelector
+* Fixed InfiniteScroll behavior on IE
+* Added `wordBreak` support for Text
+* Improved `fill` support for Button
+* Changed FormField to handle required with an initial value
+
 # v2.6.6
 * Increased TypeScript support
 * Added deprecation warnings on the usage of Routed components
