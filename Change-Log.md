@@ -1,3 +1,12 @@
+# v2.7.1
+* Increased TypeScript support
+* Added `step` prop support to DataTable
+* Improved `extend` support for input components
+* Fixed arbitrary `size` support for Meter, Heading
+* Fixed `onChange` issue on Form
+* Fixed controlled `open` state on Select
+* Fixed Form race condition issue
+
 # v2.7.0
 * Increased TypeScript support
 * Improved accessibility of TextInput
