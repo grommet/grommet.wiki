@@ -1,5 +1,3 @@
-# Applying Your Grommet Development Branch to Your Local Project
-
 Would you like to reference your local Grommet repository as a module in another local project? This is useful when developing an enhancement to submit as a pull request, or when trying to debug an issue that manifests in another project.
 
 The following setup will allow you to test your changes' behaviors in a project by referencing your local Grommet instance instead of the published version on the registry.
