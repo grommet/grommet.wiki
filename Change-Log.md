@@ -1,3 +1,16 @@
+# v2.7.2
+* Improved TypeScript support.
+* Fixed MaskedInput theme support.
+* Fixed MaskedInput event.target props to be available.
+* Added `size` prop to TextArea.
+* Added `onMore` and `replace` props to Select.
+* Enhanced Carousel behavior to support icon colors and animation.
+* Changed DropButton to allow the caller to pass `onClick`.
+* Changed Menu to pass more items properties through to Button.
+* Changed color parsing to be more resilient.
+* Improved DataTable groupby and search functionality.
+* Improved Layer support on Gatsby.js.
+
 # v2.7.1
 * Increased TypeScript support
 * Added `step` prop support to DataTable
