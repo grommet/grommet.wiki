@@ -1,3 +1,6 @@
+# v2.7.3
+* Fixed focus behavior on Layer
+
 # v2.7.2
 * Improved TypeScript support.
 * Fixed MaskedInput theme support.
