@@ -1,3 +1,12 @@
+# v2.7.4
+* Improved TypeScript support.
+* Improved focus on DataTable search.
+* Added theme customization for Select on `open`.
+* Improved Esc handling for TextInput.
+* Improved blur and focus handling for MaskedInput.
+* Added animation property to Layer.
+* Changed Select to allow more types of options.
+
 # v2.7.3
 * Fixed focus behavior on Layer
 
