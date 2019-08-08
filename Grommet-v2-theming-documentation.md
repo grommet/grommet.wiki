@@ -22,7 +22,7 @@ const myTheme = {
 
 This is just an example of using the theme to replace the app font family. There are couple of things you should know:
 
-1) There is a [base](https://github.com/grommet/grommet/blob/master/src/js/themes/base.js) theme and the customizations you add will merge with it. As a result, you only need to pass what you need to change, not the entire theme object.
+1) There is a [base](https://github.com/grommet/grommet/blob/master/src/js/themes/base.js) theme and the customizations you add will merge with it if you use the `deepMerge` function. As a result, you only need to pass what you need to change, not the entire theme object.
 2) These changes will only affect the `children` of that Grommet component.
 
 ## Structure
