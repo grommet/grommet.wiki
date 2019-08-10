@@ -1,4 +1,4 @@
-# v2.7.
+# v2.7.5
 * Improved and Refactored TypeScript support.
 * Added `initialChild` prop to Carousel.
 * Fixed `fill` on Carousel.
