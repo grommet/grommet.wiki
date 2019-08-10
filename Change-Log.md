@@ -1,3 +1,12 @@
+# v2.7.
+* Improved and Refactored TypeScript support.
+* Added `initialChild` prop to Carousel.
+* Fixed `fill` on Carousel.
+* Fixed event handler issue of RangeSelector.
+* Improved consistent `hover` functionality across the components.
+* Fixed custom style support of `gap` for Grid.
+* Improved IE support.
+
 # v2.7.4
 * Improved TypeScript support.
 * Improved focus on DataTable search.
