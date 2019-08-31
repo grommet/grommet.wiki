@@ -1,3 +1,19 @@
+# v2.7.7
+* Improved TypeScript support.
+* Fixed false responsive for Box.
+* Added ability to hide Carousel controls.
+* Improved keyboard accessibility on MaskedInput.
+* Fixed Calendar rendering when the first day of the month is Sunday and `firstDayOfWeek` is Monday.
+* Improved Grid `areas` prop to receive an array of rows.
+* Added `fill` support for Paragraph.
+* Added animation to Layer on close.
+* Added `onClickRow` to DataTable. 
+* Changed DataTable to allow columns properties to traverse data object properties.
+* Applied Button transitions to act only on Button color styling (color, background-color, border-color, box-shadow). Note that in case you have an extensive custom theme that relies on Button transitions of non-color properties, you might be required to add these extensions to your custom theme manually. For more info see issue #3145 and feel free to reach out.
+
+# v2.7.6
+* Fixed TypeScript issue.
+
 # v2.7.5
 * Improved and Refactored TypeScript support.
 * Added `initialChild` prop to Carousel.
