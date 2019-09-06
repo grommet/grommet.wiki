@@ -1,3 +1,11 @@
+# v2.7.8
+* Added min & max support for Box `height` and `width`.
+* Changed Layer to fix an issue with animating close.
+* Improved Typescript support.
+* Added `margin` prop to FormField.
+* Added expansion of group keys on DataTable.
+* Changed DataTable to add `background`, `border`, `pad`, and `rowProps`.
+
 # v2.7.7
 * Improved TypeScript support.
 * Fixed false responsive for Box.
