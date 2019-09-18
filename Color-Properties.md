@@ -134,12 +134,12 @@ const customTheme = deepMerge(grommet, {
 
 ```
 
-Once you apply our `customTheme` to your application, every button text will be blue.
+Once you apply the above `customTheme` to your application, every button text will be blue.
 
 Some of the components already have default colors for certain component attributes. For example, we can look at __Checkbox__ in the [base.js](https://github.com/grommet/grommet/blob/81be805abc8bc9f905eb82a43e069a702a17c815/src/js/themes/base.js#L362) file. By default, the border color is set to a certain color when the checkbox is unchecked. See more about that in the [Checkbox docs](https://v2.grommet.io/checkbox#checkBox.border.color). However, you could override these colors in your custom theme like this: 
 
 ```
-const customTheme = deepMerge(grommet, {
+const customTheme = {
   checkBox: {
     border: {
       color: {
@@ -148,7 +148,7 @@ const customTheme = deepMerge(grommet, {
       }
     }
   }
-});
+};
 
 ```
 
