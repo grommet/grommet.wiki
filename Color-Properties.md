@@ -154,4 +154,4 @@ const customTheme = {
 
 ## Theme advantages 
 
-All the colors defined in the base theme can be changed to fit the style or needs of your application. This document explains how colors are accepted by properties in various components and 
+All the colors defined in the base theme can be changed to fit the style or needs of your application. This document explains how colors are accepted by properties in various components and how you can use colors to enhance and customize your application.
