@@ -1,3 +1,13 @@
+# v2.7.9
+* Improved TypeScript support.
+* Added Keyboard accessibility for Menu.
+* Removed padding for a plain Menu.
+* Added custom Heading styling for Calendar.
+* Added ref support for Image.
+* Added DataTable virtualization with a `replace` prop.
+* Fixed RangeSelector mouse events on Edge.
+* Added custom individual borders for Box.
+
 # v2.7.8
 * Added min & max support for Box `height` and `width`.
 * Changed Layer to fix an issue with animating close.
