@@ -1,3 +1,9 @@
+# v2.7.10
+* Fixed RangeSelector `step` issue.
+* Improved TypeScript support for theme, props, and events.
+* Added the prop `fill` to WorldMap.
+* Fixed Menu onClick for Firefox.
+
 # v2.7.9
 * Improved TypeScript support.
 * Added Keyboard accessibility for Menu.
