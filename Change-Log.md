@@ -1,3 +1,6 @@
+# v2.7.11
+* Fixed theme typing.
+
 # v2.7.10
 * Fixed RangeSelector `step` issue.
 * Improved TypeScript support for theme, props, and events.
