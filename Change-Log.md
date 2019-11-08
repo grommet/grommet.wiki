@@ -8,8 +8,8 @@
 * Added `themeMode` prop to Grommet.
 * Changed DataTable to fix header layout.
 * Added `a11ytitle` support for Grid.
-* Note: Deployed typescript in Grommet for storybook tsx files
-* Note: More refactoring of Class components to use react hooks
+* Note: Deployed typescript in Grommet for storybook tsx files.
+* Note: More refactoring of Class components to use react hooks.
 
 # v2.7.11
 * Fixed theme typing.
