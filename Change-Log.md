@@ -1,3 +1,14 @@
+# v2.8.1
+* Fixed overflow of search on DataTable.
+* Fixed `gap` of Menu items.
+* Fixed `onClickItem` on List.
+* Added `a11yTitle` prop to Menu.
+* Added `onClick` to Box.
+* Changed DataTable to pass index to `onClickRow`.
+* Changed RadioButton to add children rendering.Changed RadioButtonGroup to support children rendering.
+* Improved TypeScript support
+* Added `fill` prop to Image
+
 # v2.8.0
 * Added new List component.
 * Improved TypeScript support.
