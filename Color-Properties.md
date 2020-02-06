@@ -12,7 +12,7 @@ Don’t worry though! All of the colors defined by the base theme can be altered
 
 The [Grommet color palette](https://v2.grommet.io/color) lists all of the default colors used in the base theme. That page lists the string names of each color as well as the hex color code. While themes come with default colors, you can alter the color values to customize your project. For example, while Grommet's brand color is purple, you can change the theme brand color to a color of your choice. For example: 
 
-`const brandColor = '#FFC0CB';`
+`const brandColor = '#FFC0CB'; // pink`
 
 This switches the brand color from the default purple to a pink. Now, when the brand color is used, it will be this pink instead of the default purple.
 
