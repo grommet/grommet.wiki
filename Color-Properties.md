@@ -18,9 +18,21 @@ This switches the brand color from the default purple to a pink. Now, when the b
 
 ## Dark and Light properties
 
-Grommet has a built-in function that checks whether or not the background of a component is light or dark. Because of this, most of our color props can accept an object containing color values for dark and light cases. For example, you might say `{{dark: ‘light-1’, light: ‘light-4’}}.` In this case, if the background is dark, the contained text or icons will be `light-1.` If the background is light, the contained text or icons elements will be `light-4`
+Grommet has a built-in function that checks whether or not the background of a component is light or dark. Hence, our color props can accept an object containing color values for dark and light cases. 
+For example, you might say `{dark: ‘light-1’, light: ‘light-4’}.` In this case, if the background is dark, the contained text or icons will be `light-1.` If the background is light, the contained text or icon elements will be `light-4`.
 
-## Color props 
+### *(NEW)*
+Semantically, the user can define her own colors to support an app toggle between dark and light mode while maintaining accessibility constraints (contrast wise). 
+For example, Let's say we are using blue color in our app, and we are adding the color `blue` to our custom theme global colors as follows: 
+`blue: { dark: '#0E5265', light: '#00C8FF'}`, blue will toggle between dark and light mode according to its background.
+But in some cases, we would like to have a dominant blue, without the dark and light toggle, in this case, we will add the color `blue!` to the theme as follows:
+`'blue!': '#00739D'` 
+We will refer to this color each time we would like the same dominant blue color, no matter if the background is dark or light.
+To summarize, using the following:
+`<Text color="blue!"> Hi </Text>` // will always show the same blue color as defined on the theme
+`<Text color="blue"> Hi </Text>` // will toggle between dark and light mode according to a given background
+
+## Background prop
 
 Some Grommet components have props that accept colors as their value. For example, __Box__ has a prop called *background* which affects the background color of the box. 
 
@@ -34,7 +46,7 @@ The background prop accepts either a string or an object. When provided with a s
 `background = "url(//my.com/assets/img.png)"`
 
 
-The background prop also accepts an object. This object can contain an image, position, opacity, and/or a color.
+The background prop also accepts an object. This object can contain an image, position, opacity, and/or color.
 
 ```
 background={{ 
@@ -46,12 +58,39 @@ background={{
 
 ```
 
+
 To help with readability, you can also designate different background colors that will render depending on if the Box is on a light or dark component.
 
 
 `background={{"dark": "light-2", "light": "dark-2"}}`
 
-Similar to the *background* prop on Box, __Button__ has a *hoverIndicator* prop that accepts the same options of string or object. In the context of a Button, these values will affect the color of the Button when it is hovered over.
+Similar to the *background* prop on Box, __Button__ has a *hoverIndicator* prop that accepts the same options of string or object. In the context of a Button, these values will affect the color of the Button when it hovers over.
+
+## *(NEW)* Background Theme Prop
+Starting from Grommet ^2.11.0, new theme colors with the prefix of background-* were added:
+```
+      'background-back': {
+        dark: '#1A1F2B',
+        light: '#EFEFEF',
+      },
+      'background-contrast': {
+        dark: '#FFFFFF08',
+        light: '#11111108',
+      },
+      'background-front': {
+        dark: '#222938',
+        light: '#FFFFFF',
+      },
+```
+What is the functional value of those colors?
+
+Let's say you are building a Landing page or any type of page in your application, the general layout background color of the application will be the `background-back` as it resides on the back of the application, and any sectional item (Tile/Card) inside of the layout may use the `background-front` color and hence will stand-out from the background-back and emphasize the contrast between the back and front elements. 
+The base-theme will calculate the contrast between the back and front on either a dark or light mode.
+
+So far we have a page with a background-back color and some Card elements that use the background-front. 
+Another valid use case is to have another level of contrast within the Card itself, but in a clean way without too much accent (for example, a footer or a header on the Card), the color to use in this case will be `background-contrast` to lightly distinguish it from its background via opacity. 
+
+Too many words? see a [LIVE Code Example](https://codesandbox.io/s/background-theme-zk0fc).
 
 ## Type Components and Color Props 
 
@@ -68,7 +107,7 @@ The color prop also accepts an object that contains light/dark color options. Se
 `color = {{light: 'pink', dark: 'brand'}}`
 
 
-There are a couple other components that also have a *color* prop:
+There are a couple of other components that also have a *color* prop:
 
 * __RangeSelector__ and __WorldMap__ have a color prop that accepts the same options explained in this section
 
