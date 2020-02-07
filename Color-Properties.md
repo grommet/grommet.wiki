@@ -23,7 +23,7 @@ For example, you might say `{dark: ‘light-1’, light: ‘light-4’}.` In thi
 
 ### *(NEW)*
 Semantically, the user can define her own colors to support an app toggle between dark and light mode while maintaining accessibility constraints (contrast wise). 
-For example, Let's say we are using blue color in our app, and we are adding the color `blue` to our custom theme global colors as follows: 
+For example, Let's say we are using blue in our app, and we are adding the color `blue` to our custom theme global colors as follows: 
 `blue: { dark: '#0E5265', light: '#00C8FF'}`, blue will toggle between dark and light mode according to its background.
 But in some cases, we would like to have a dominant blue, without the dark and light toggle, in this case, we will add the color `blue!` to the theme as follows:
 `'blue!': '#00739D'` 
@@ -84,14 +84,13 @@ Starting from Grommet ^2.11.0, new theme colors with the prefix of background-* 
 ```
 What is the functional value of those colors?
 
-Let's say you are building a Landing page or any type of page in your application, the general layout background color of the application will be the `background-back` as it resides on the back of the application, and any sectional item (Tile/Card) inside of the layout may use the `background-front` color and hence will stand-out from the background-back and emphasize the contrast between the back and front elements. 
-The base-theme will calculate the contrast between the back and front on either a dark or light mode.
+Let's say you are building a Landing page. You would then specify the general layout background color of the application as `background-back` since it resides on the back of the application.  Any sectional item (Tile/Card) inside of the layout would use the `background-front` color to stand-out from the background-back and emphasize the contrast between the back and front elements. The base-theme will calculate the contrast between the back and front on either a dark or light mode.
 
-So far we have a page with a background-back color and some Card elements that use the background-front. 
-Another valid use case is to have another level of contrast within the Card itself, but in a clean way without too much accent (for example, a footer or a header on the Card), the color to use in this case will be `background-contrast` to lightly distinguish it from its background via opacity. 
+So far, we have a page with a background-back color and some Card elements that use the background-front. 
+Another use case is to have an additional level of contrast within the Card itself to accent the content (for example, a footer or a header on the Card). The color, in this case, will be `background-contrast` to lightly distinguish it from its background using an opacity. 
 
 But wait?! what happens if you need more layers of back and front in your application? 
-You can always add more background colors to your theme `global.colors` manually and reference to these colors in a similar fashion.
+You can always add more background colors to your theme `global.colors` manually and reference these colors in a similar fashion.
 
 Too many words? see a [LIVE Code Example](https://codesandbox.io/s/background-theme-zk0fc).
 
