@@ -1,3 +1,6 @@
+#v2.11.1
+* Fixed issue with Select setValue.
+
 # v2.11.0
 General
 * Added new colors to theme: `background-contrast`, `background-front`, `background-back`, `text-weak`, `text-strong`, `text-xweak`, `active-background`, `selected-background`, `selected-text`, `graph-0`, `graph-1`, `graph-2`, `graph-3`.
