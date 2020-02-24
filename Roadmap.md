@@ -1,6 +1,6 @@
 ## 2020
 
-### Components Library
+### Components
 
 We are aware of the challenge and trade-offs of building complex semantic components that require making decisions on the default rendering and make assumptions that might not work for all users. Our inclination is to add components with fewer assumptions as possible that will be as customized as possible.
 
@@ -10,15 +10,15 @@ We are not TypeScript experts but we are comfortable with where grommet and Type
 
 ### Semantic versioning & Testing
 
-Committed to more automated and stable releases. We are looking to invest more in behavioral testing (clicks, hovers and navigation behaviors).
+More automated and stable releases. We are looking to invest more in behavioral testing (clicks, hovers and navigation behaviors).
 
 ### Tools
 
-Improving the designer tool and embed it in our work process. If you would like to provide feedback or participate in our usability testing for the tools, please reach out on Slack or GitHub and let us know.
+Improve the grommet-designer tool and embed it in our work process. If you would like to provide feedback or participate in our usability testing for the tools, please reach out on Slack or GitHub and let us know.
 
 ### Research
 
-Running usability testing on the grommet-designer and improve continuously improving. If you would like to participate in our usability testing and research effort, please reach out on Slack or GitHub and let us know.
+Run usability testing on the grommet-designer and improve continuously. If you would like to participate in our usability testing and research effort, please reach out on Slack or GitHub and let us know.
 
 ### I18N Localization
 
@@ -26,11 +26,11 @@ Create a project sample to show how localization packages could be used with gro
 
 ### Documentation
 
-Improve site usability and embedded examples. We have been learning a lot with the research efforts using the grommet-designer and are building up a list of places where we could improve our guidance on how to use grommet well.
+Improve grommet-site usability and embedded examples. We have been learning a lot with the research efforts using the grommet-designer and are building up a list of places where we could improve our guidance on how to use grommet well.
 
 ### Monorepo
 
-Move grommet-site and grommet under the same repo so site changes will take effect immediately.
+Move grommet-site and grommet under the same repo so grommet changes will also be published to v2.grommet.io immediately.
 
 ### RTL (Right to Left)
 
@@ -50,19 +50,19 @@ Continue migrating all core components and helpers to use hooks.
 
 ### Server App (Ferret) and Design-System
 
-Building Server App from the Design System core components.
+Build Server App from the Design System core components.
 
 ## 2019
 
-### Components Library
+### Components
 
-Part of extending our components library, we've added more semantic components to our portfolios such as Header, Footer, Nav, and Main.
+Part of extending our component library, we've added more semantic components to our portfolios such as Header, Footer, Nav, and Main.
 
 ### styled-components
 
 With the new styled-components 5.0 release there had been performance concerns that had been addressed as expected. We have not experienced a need to move away from styled-components, related [issue](https://github.com/grommet/grommet/issues/2641).
 
-We are curious to hear more feedbacks from users that have done the transformation and can share their pros/cons with us.
+We are curious to hear more feedback from users that have completed the migration and can share their pros/cons with us.
 
 ### Analytics and SEO
 
@@ -70,7 +70,7 @@ We have added static HTML file rendering as a secondary build step on the gromme
 
 ### TypeScript
 
-In early v2 TS was a painful spot. We have grown and come a long way from an automated type generator to a more accurate, complex and sophisticated typing. We've embedded typescript as part of our workflow and build process with corresponding storybook examples to test type changes and verify bugs and fixes immediately.
+In early v2 TypeScript was a painful spot. We have grown and come a long way from an automated type generator to a more accurate, complex and sophisticated typing. We've embedded typescript as part of our workflow and build process with corresponding storybook examples to test type changes and verify bugs and fixes immediately.
 
 ### Semantic versioning & Testing
 
