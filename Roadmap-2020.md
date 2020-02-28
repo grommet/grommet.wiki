@@ -12,7 +12,6 @@ One of our goals is to remove react-desc and explore different options of docume
 
 Until October 2019 we were relying on jest, react-testing-lib and on manual testing on +200 stories on Storybook to create snapshots for change detection, and making releases compatible with semantic versioning.
 Due to the amount of incoming PRs during Hackoberfest, we were able to make this manual process automated, more accurate, fast and determinist when we adopted Chromatic as a visual testing tool that leverages those couple of hundreds of stories for more snapshots that are compared on every PR submission for extended change detection.
-
 We also added typescript testing on storybook. 
 
 We are aspiring for more automated and stable releases and looking to invest more in behavioral testing of interactive elements, click changes, hovers and navigation behaviors.
@@ -60,7 +59,9 @@ We will build the Server App from the Design System core components.
 
 Part of extending our component library, we've added more semantic components to our portfolios such as List, Header, Footer, Nav, and Main.
 
-We are aware of the challenge and trade-offs of building complex semantic components that require making decisions on the default rendering and make assumptions that might not work for all users. Our inclination is to add components with fewer assumptions as possible that will be as customized as possible.
+We are aware of the challenge and trade-offs of building complex semantic components that require making decisions on the default rendering and make assumptions that might not work for all users. Our inclination is to add components with fewer assumptions as possible that will be as customized as possible, i.e. not all v1 components are aligned with the v2 mindset hence you may not find them all.
+
+Feel free to share with us ideas for components that would go on the core library and conclusively can fit a variety of use cases and be modular for usage.  
 
 # On-Going Roadmap
 
