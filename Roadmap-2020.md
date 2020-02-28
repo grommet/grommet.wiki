@@ -1,3 +1,8 @@
+Welcome to Grommet's Roadmap 2020.
+
+We are looking forwards to what's coming in 2020 and wanted to share our ideas and get your feedback.
+We will be targeting for the Active Roadmap bullets, but nothing is written in stone or set with commitment from our end. As technology changes rapidly, we will for sure have more to come as we go to continue 
+
 # Active Roadmap
 
 ### Documentation
