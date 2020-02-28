@@ -1,7 +1,12 @@
-Welcome to Grommet's Roadmap 2020.
+Welcome to Grommet’s Roadmap 2020.
 
-We are looking forwards to what's coming in 2020 and wanted to share our ideas and get your feedback.
-We will be targeting for the Active Roadmap bullets, but nothing is written in stone or set with commitment from our end. As technology changes rapidly, we will for sure have more to come as we go to continue 
+We are looking forwards to what’s coming in 2020 and wanted to share our general idea of a roadmap.
+
+We will be working and targeting the *Active Roadmap* bullets, but we are aware that technology changes rapidly, priority changes, and we will probably have more off-list items to keep grommet adaptive with any tech changes or ongoing requirements changes.
+
+The *On-Going Roadmap* item list needs more feedback and community engagement to make those items evolve to an *Active Roadmap* item.
+
+Feel free to join our slack and share your thoughts with us.
 
 # Active Roadmap
 
@@ -17,7 +22,7 @@ One of our goals is to remove react-desc and explore different options of docume
 
 Until October 2019 we were relying on jest, react-testing-lib and on manual testing on +200 stories on Storybook to create snapshots for change detection, and making releases compatible with semantic versioning.
 Due to the amount of incoming PRs during Hackoberfest, we were able to make this manual process automated, more accurate, fast and determinist when we adopted Chromatic as a visual testing tool that leverages those couple of hundreds of stories for more snapshots that are compared on every PR submission for extended change detection.
-We also added typescript testing on storybook. 
+We also added typescript testing on Storybook. 
 
 We are aspiring for more automated and stable releases and looking to invest more in behavioral testing of interactive elements, click changes, hovers and navigation behaviors.
 
