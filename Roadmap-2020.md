@@ -1,8 +1,8 @@
-Welcome to Grommet’s Roadmap 2020.
+Welcome to Grommet’s 2020 Roadmap.
 
-We are looking forwards to what’s coming in 2020 and wanted to share our general idea of a roadmap.
+We are looking forward to what’s coming in 2020 and wanted to share our general idea of a roadmap.
 
-We will be working and targeting the *Active Roadmap* bullets, but we are aware that technology changes rapidly, priority changes, and we will probably have more off-list items to keep grommet adaptive with any tech changes or ongoing requirements changes.
+We will be working on the *Active Roadmap* bullets, but we are aware that technology changes rapidly, priorities change, and we will probably have more off-list items to keep grommet adaptive with any tech changes or ongoing requirements changes.
 
 The *On-Going Roadmap* item list needs more feedback and community engagement to make those items evolve to an *Active Roadmap* item.
 
