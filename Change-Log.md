@@ -1,3 +1,28 @@
+# v2.11.2
+* Added `margin` prop to List.
+* Added `target` prop to Layer.
+* Added `icon` and `reverse` props to TextInput and MaskedInput.
+* Added `responsive` prop for Grid.
+* Added `sort` and `onSort` to DataTable.
+* Added `transition` styling to the Button theme.
+
+* Changed DataTable to handle an empty column definition.
+* Fixed an issue with `border=“between”`.
+* Fixed Drop issue with onSuggestionOpen/Close.
+* Fixed Layer background issue on IE11.
+* Fixed mask enforcement on MaskedInput.
+* Fixed issue with Select InfiniteScroll when reaching to the end of the container.
+
+* Changed FormField to propagate `disabled` and `required` to a created input element.
+* Changed FormField to remove validation when unmounted.
+* Changed Form to fix an issue with setting value from a component.
+* Changed FormField to allow react nodes for help, error, and info.
+
+* Refactoring Drop, Layer, Carousel class components to use React hooks.
+
+* TypeScript support:
+* Improved types for theme breakpoints.
+
 # v2.11.1
 * Fixed issue with Select setValue.
 
