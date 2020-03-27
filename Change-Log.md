@@ -1,3 +1,26 @@
+# v2.11.3
+* Added `name` prop for FormField.
+* Changed Image to allow `fill` to be horizontal or vertical.
+* Added `dash` prop to Chart.
+* Changed DataTable to add `verticalAlign` under columns.
+* Added DataTable support for `primarykey` false.
+* Changed Layer to enable the `target` to work for non-modal layers.
+* Changed Form to fix an issue with controlled components.
+* Changed Select to fix an issue with value propagation.
+* Changed Grid to fix an issue with flex columns and numeric count.
+* Fixed an issue with dark mode color of Box.
+* Fixed Form FormContext to fix an issue with caret positioning.
+* Changed TextInput to fix an issue with drop opening (fix requires TextInput suggestions to not change on every render, and should be placed on the state or useMemo instead) 
+ 
+TypeScript:
+* Fix type error in theme breakpoints.
+* Development - Fix TypeScript errors on Storybook.
+
+Hooks:
+* Refactor Class Children story to functional components.
+* Changed Accordion and AccordionPanel to use hooks.
+* Refactor DataTable Resizer to use hooks.
+
 # v2.11.2
 * Added `margin` prop to List.
 * Added `target` prop to Layer.
