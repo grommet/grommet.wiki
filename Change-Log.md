@@ -1,3 +1,10 @@
+# v2.11.4
+* New Avatar component.
+* Changed Form to fix some issues with various control patterns.
+* Changed Form to fix an issue with `required` Checkbox.
+* Changed Select to fix an issue with clearing multiple
+* Fixed Calendar issues with selecting multiple dates and selecting a date with `range`.
+
 # v2.11.3
 * Added `name` prop for FormField.
 * Changed Image to allow `fill` to be horizontal or vertical.
