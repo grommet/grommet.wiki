@@ -1,4 +1,4 @@
-# v2.11.4
+# v2.12.0
 * New Avatar component.
 * Changed Form to fix some issues with various control patterns.
 * Changed Form to fix an issue with `required` Checkbox.
