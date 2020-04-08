@@ -1,4 +1,4 @@
-Grommet stable is a Github branch that is used as a release that can be installed with NPM. It gets updated every time the [Travis](https://travis-ci.org/grommet/grommet/builds) build passes on Grommet master branch. Stable branch is a updated multiple times a day as Grommet is constantly being enhanced.
+Grommet stable is a Github branch that is used as a release that can be installed with NPM. It gets updated every time the [CircleCi](https://circleci.com/gh/grommet) builds passes on the Grommet master branch. The stable branch is updated multiple times a day as Grommet is constantly being enhanced.
 
 Using stable in production is not recommended. It is meant to be used for a short period of time while an official release is not out for a fix or a new component you might be looking for.
 
