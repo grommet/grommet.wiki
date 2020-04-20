@@ -1,3 +1,36 @@
+# v2.13.0
+* NEW Sidebar component.
+* Improved Form documentation.
+* Changed Accordion to fix an issue with wrapped children panels. 
+* Changes Select to fix an issue with `onChange` value.
+* Added `containerTarget` to Grommet, for enhanced Drop/Layer containers positioning.
+* Changed InfiniteScroll to address issues with React.StrictMode.
+* Fixed console warning of List.
+* Fixed `a11yTitle` support of Image.
+* Added `ref` support to Paragraph.
+* Added ‘size’ option to ‘columns’ prop of DataTable.
+* Fixed the sort icon switch in DataTable.
+* Enhanced global.input.padding on the theme to accept an object. 
+* Changed CheckBox `checked` to default to false as documented.
+* Changed TextInput, MaskedInput, and TextArea to work as uncontrolled components.
+* Changed Form to fire `onChange` once per change.
+* Changed Form to fix caret issue on input fields.
+* Fixed warning with FormField on react-dom 16.13.1.
+* Fixed an issue with `gap=“none”` on RadioButtonGroup.
+* Added `icon` support for Select to enable icon switches when the drop opens or closes.
+* Added extensive theme styling for `disabled` Button.
+* Changed Menu to propagate `dropProps` to DropButton.
+* Changed DropButtton to fix an issue with function refs.
+* Added theme properties for primary and active Button.
+ 
+TypeScript:
+* Fixed types For Border style.
+* Fixed types of Avatar to include IntrinsicElements.
+* Fixed theme property type for Select `control.open`.
+ 
+Hooks Refactoring:
+* WorldMap to use hooks.
+
 # v2.12.0
 * New Avatar component.
 * Changed Form to fix some issues with various control patterns.
