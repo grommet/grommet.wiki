@@ -28,6 +28,7 @@ TypeScript:
 * Fixed types of Avatar to include IntrinsicElements.
 * Fixed theme property type for Select `control.open`.
  
+
 Hooks Refactoring:
 * WorldMap to use hooks.
 
