@@ -18,3 +18,11 @@ To access the stable release you need to update your `package.json` dependency t
 After that remove grommet from node_modules: `rm -rf node_modules/grommet` and run `npm install` again.
 
 You will need to delete the `node_modules/grommet` every time you are looking for updating the stable branch. `npm update` does not work in this case as the name and version are all the same.
+
+For `yarn` users try the following script to make sure all cache is clean:
+```
+rm -rf node_modules
+rm -rf yarn.lock
+yarn cache clean
+yarn install
+```
