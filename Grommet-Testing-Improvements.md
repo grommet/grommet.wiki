@@ -15,6 +15,5 @@ Added additional testing to the Collapsible component.
 Updated build script to remove testing files from the /dist folder.   
 ## Week of 6/7. 
 Added additional testing to List and Video including accessibility tests.   
-Removed the List/buildState.js file (file was not used, decreased testing coverage unnecessarily).  
-Added testing to Video and List components.   
+Removed the List/buildState.js file (file was not used, decreased testing coverage unnecessarily).     
 
