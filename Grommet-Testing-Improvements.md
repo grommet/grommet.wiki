@@ -1,0 +1,20 @@
+## Testing Coverage as of 5/18/2020
+### Number of Tests:
+Test Suites: 57.  
+Tests: 587.  
+Snapshots: 718.  
+### Overall Coverage:
+
+78.52% Statements 4617/5880.  
+69.67% Branches 3683/5286.  
+75.61% Functions 1029/1361.  
+79.73% Lines 4453/5585. 
+## Week of 5/31
+Added jest-axe library to Grommet for accessibility testing.   
+Added additional testing to the Collapsible component.   
+Updated build script to remove testing files from the /dist folder.   
+## Week of 6/7. 
+Added additional testing to List and Video including accessibility tests.   
+Removed the List/buildState.js file (file was not used, decreased testing coverage unnecessarily).  
+Added testing to Video and List components.   
+
