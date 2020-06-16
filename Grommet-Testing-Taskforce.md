@@ -1,14 +1,17 @@
+
+***
 ## Testing Coverage as of 5/18/2020
 ### Number of Tests:
 Test Suites: 57.  
 Tests: 587.  
 Snapshots: 718.  
 ### Overall Coverage:
-
-78.52% Statements 4617/5880.  
-69.67% Branches 3683/5286.  
-75.61% Functions 1029/1361.  
-79.73% Lines 4453/5585. 
+| Type       | Fraction Covered | Percentage Covered |
+|------------|------------------|--------------------|
+| Statements | 4617/5880        | 78.52%             |
+| Branches   | 3683/5286        | 69.67%             |
+| Functions  | 1029/1361        | 75.61%             |
+| Lines      | 4453/5585        | 79.73%             |
 ## Week of 5/31/2020
 Added jest-axe library to Grommet for accessibility testing.   
 Added additional testing to the Collapsible component.   
