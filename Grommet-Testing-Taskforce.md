@@ -35,6 +35,14 @@ Updated coverage of Button-kind
 | Branches   | 0%        | 80.74%    |
 | Functions  | 0%        | 100%      |
 | Lines      | 12.77%    | 91.92%    |
+
+Updated coverage of Video component
+| Type       | Before    | After     |
+|------------|-----------|-----------|
+| Statements | 44.44%       | 60.32%    |
+| Branches   | 39.13%        | 54.35%    |
+| Functions  | 33.33%        | 56.41%      |
+| Lines      | 48.28%    | 62.64%    |
 ### Total Testing Coverage as of 6/19/2020
 | Type       | Fraction Covered | Percentage Covered |
 |------------|------------------|--------------------|
