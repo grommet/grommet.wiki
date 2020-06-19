@@ -21,9 +21,17 @@ Added additional testing to List and Video including accessibility tests.
 Removed the List/buildState.js file (file was not used, decreased testing coverage unnecessarily).
 ## Week of 6/14/2020
 Updated coverage of List component
-| | Before | After |
+| Type | Before | After |
 | --- | --- | --- |
 | Statements | 25.13% | 90.77% |
 | Branches | 39.71% | 84.06% |
 | Functions | 17.07% | 93.33% |
 | Lines | 25.97%  | 90.77% |
+
+Updated coverage of Button-kind
+| Type       | Before    | After     |
+|------------|-----------|-----------|
+| Statements | 12%       | 92.38%    |
+| Branches   | 0%        | 80.74%    |
+| Functions  | 0%        | 100%      |
+| Lines      | 12.77%    | 91.92%    |
