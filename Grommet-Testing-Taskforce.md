@@ -35,3 +35,10 @@ Updated coverage of Button-kind
 | Branches   | 0%        | 80.74%    |
 | Functions  | 0%        | 100%      |
 | Lines      | 12.77%    | 91.92%    |
+### Total Testing Coverage as of 6/19/2020
+| Type       | Fraction Covered | Percentage Covered |
+|------------|------------------|--------------------|
+| Statements | 4818/5880        | 82.97%             |
+| Branches   | 3863/5286        | 73.23%             |
+| Functions  | 10275/1361        | 80.22%             |
+| Lines      | 4633/5585        | 84.07%             |
