@@ -43,10 +43,20 @@ Updated coverage of Video component
 | Branches   | 39.13%        | 54.35%    |
 | Functions  | 33.33%        | 56.41%      |
 | Lines      | 48.28%    | 62.64%    |
+
 ### Total Testing Coverage as of 6/19/2020
 | Type       | Fraction Covered | Percentage Covered |
 |------------|------------------|--------------------|
 | Statements | 4818/5880        | 82.97%             |
 | Branches   | 3863/5286        | 73.23%             |
-| Functions  | 10275/1361        | 80.22%             |
-| Lines      | 4633/5585        | 84.07%             |
+| Functions  | 1075/1341        | 80.22%             |
+| Lines      | 4642/5518        | 84.07%             |
+
+### Total Testing Coverage as of 6/26/2020
+| Type       | Fraction Covered | Percentage Covered |
+|------------|------------------|--------------------|
+| Statements | 4829/5815        | 83.04%             |
+| Branches   | 3888/5291        | 73.48%             |
+| Functions  | 1076/1341        | 80.24%             |
+| Lines      | 4633/5585        | 84.12%             |
+
