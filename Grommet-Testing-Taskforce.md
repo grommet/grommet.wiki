@@ -74,7 +74,9 @@ Improved coverage of CheckBoxGroup component
 | Functions  | 1075/1341        | 80.22%             |
 | Lines      | 4642/5518        | 84.07%             |
 
-## Week of 6/26/2020
+## Week of 6/21/2020
+Organized Form tests by controlled and uncontrolled
+
 ### Total Testing Coverage as of 6/26/2020
 | Type       | Fraction Covered | Percentage Covered |
 |------------|------------------|--------------------|
@@ -83,3 +85,4 @@ Improved coverage of CheckBoxGroup component
 | Functions  | 1076/1341        | 80.24%             |
 | Lines      | 4633/5585        | 84.12%             |
 
+## Week of 6/29/2020
