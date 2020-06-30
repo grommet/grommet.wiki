@@ -20,7 +20,7 @@ Updated build script to remove testing files from the /dist folder.
 Added additional testing to List and Video including accessibility tests.   
 Removed the List/buildState.js file (file was not used, decreased testing coverage unnecessarily).
 ## Week of 6/14/2020
-Updated coverage of List component
+Improved coverage of List component
 | Type | Before | After |
 | --- | --- | --- |
 | Statements | 25.13% | 90.77% |
@@ -28,7 +28,7 @@ Updated coverage of List component
 | Functions | 17.07% | 93.33% |
 | Lines | 25.97%  | 90.77% |
 
-Updated coverage of Button-kind
+Improved coverage of Button-kind
 | Type       | Before    | After     |
 |------------|-----------|-----------|
 | Statements | 12%       | 92.38%    |
@@ -36,13 +36,35 @@ Updated coverage of Button-kind
 | Functions  | 0%        | 100%      |
 | Lines      | 12.77%    | 91.92%    |
 
-Updated coverage of Video component
+Improved coverage of Video component
 | Type       | Before    | After     |
 |------------|-----------|-----------|
 | Statements | 44.44%       | 60.32%    |
 | Branches   | 39.13%        | 54.35%    |
 | Functions  | 33.33%        | 56.41%      |
 | Lines      | 48.28%    | 62.64%    |
+
+## Week of 6/19/2020
+Resolved all warnings generated from running `yarn test`. Warnings were fixed on the following files:
+* Clock-test.js 
+* Carousel-test.js
+* Accordion-test.js
+* Button-test.js
+* Form-test.js
+* DataChart-test.js
+* Anchor-test.js
+* CheckBox-test.js
+* RoutedButton-test.js
+* RadioButtonGroup-test.js
+* RoutedAnchor-test.js
+
+Improved coverage of CheckBoxGroup component
+| Type | Before | After |
+| --- | --- | --- |
+| Statements | 58.82% | 100% |
+| Branches | 47.62% | 85.71% |
+| Functions | 66.67% | 100% |
+| Lines | 60.61%  | 100% |
 
 ### Total Testing Coverage as of 6/19/2020
 | Type       | Fraction Covered | Percentage Covered |
@@ -52,6 +74,7 @@ Updated coverage of Video component
 | Functions  | 1075/1341        | 80.22%             |
 | Lines      | 4642/5518        | 84.07%             |
 
+## Week of 6/26/2020
 ### Total Testing Coverage as of 6/26/2020
 | Type       | Fraction Covered | Percentage Covered |
 |------------|------------------|--------------------|
