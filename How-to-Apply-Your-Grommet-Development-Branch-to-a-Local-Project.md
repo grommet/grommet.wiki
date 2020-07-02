@@ -34,6 +34,8 @@ You will receive confirmation `success Using linked package for "grommet".` and 
 
 NOTE: You will need to repeat these steps to apply any modifications you make to your Grommet repository.
 
+NOTE: When using `yarn link`, in some cases, you will see an "Invalid Hook Call Warning". This is because when the application runs, there are 2 react packages to pick from. React documentation provides a simple solution to overcome this issue [here](https://reactjs.org/warnings/invalid-hook-call-warning.html#duplicate-react). 
+
 ## !!! Important - Remember to Unlink
 When you are done, you need to unlink the local grommet directory.
 
