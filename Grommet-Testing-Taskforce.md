@@ -88,9 +88,9 @@ Organized Form tests by controlled and uncontrolled
 ## Week of 6/29/2020
 Fixed issue of tests in `MaskedInput-Test.js` where tests were being skipped
 ### Total Testing Coverage as of 7/2/2020
-Test Suites: 60. 
-Tests: 641. 
-Snapshots: 762. 
+Test Suites: 60.  
+Tests: 641.  
+Snapshots: 762.  
 | Type       | Fraction Covered | Percentage Covered |
 |------------|------------------|--------------------|
 | Statements | 4829/5815        | 83.04%             |
