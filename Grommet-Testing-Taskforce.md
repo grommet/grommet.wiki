@@ -98,3 +98,11 @@ Snapshots: 762.
 | Functions  | 1076/1341        | 80.24%             |
 | Lines      | 4633/5585        | 84.12%             |
 
+## Week of 7/6/2020
+Improved coverage for Form component
+| Type | Before | After |
+| ----- | ------ | ------ |
+| Statements | 92.91% | 100% |
+| Branches | 87.21% | 96.51% |
+| Functions | 86.21% | 100% |
+| Lines | 95.76% | 100% |
