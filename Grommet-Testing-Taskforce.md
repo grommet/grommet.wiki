@@ -106,3 +106,19 @@ Improved coverage for Form component
 | Branches | 87.21% | 96.51% |
 | Functions | 86.21% | 100% |
 | Lines | 95.76% | 100% |
+
+Improved coverage for the Calendar component
+| Type | Before | After |
+| ----- | ------ | ------ |
+| Statements | 67.88% | 93.29% |
+| Branches | 57.45% | 86.6% |
+| Functions | 63.33% | 90% |
+| Lines | 67.8% | 93.41% |
+
+### Total Testing Coverage as of 7/10/2020
+| Type       | Fraction Covered | Percentage Covered |
+|------------|------------------|--------------------|
+| Statements | 5163/6016        | 85.82%             |
+| Branches   | 4175/5484        | 76.13%             |
+| Functions  | 1133/1368        | 82.82%             |
+| Lines      | 4948/5703        | 86.76%             |
