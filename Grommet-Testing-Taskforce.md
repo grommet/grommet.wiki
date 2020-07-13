@@ -115,6 +115,22 @@ Improved coverage for the Calendar component
 | Functions | 63.33% | 90% |
 | Lines | 67.8% | 93.41% |
 
+Improved coverage on TextArea component
+| Type       | Before | After  |
+|------------|--------|--------|
+| Statements | 73.81% | 95.24% |
+| Branches   | 66.67% | 81.82% |
+| Functions  | 71.43% | 92.86% |
+| Lines      | 79.49% | 94.87% |
+
+Improved coverage on Select component
+| Type       | Before | After  |
+|------------|--------|--------|
+| Statements | 87.04% | 99.54% |
+| Branches   | 76.59% | 88.78% |
+| Functions   | 92.86% | 100%   |
+| Lines      | 88.94% | 100%   |
+
 ### Total Testing Coverage as of 7/10/2020
 | Type       | Fraction Covered | Percentage Covered |
 |------------|------------------|--------------------|
