@@ -141,7 +141,7 @@ Improved coverage on Select component
 
 ## Week of 7/13/2020
 
-### Total Testing Coverage as of 7/10/2020
+### Total Testing Coverage as of 7/17/2020
 | Type       | Fraction Covered | Percentage Covered |
 |------------|------------------|--------------------|
 | Statements | 5191/6020        | 86.23%             |
