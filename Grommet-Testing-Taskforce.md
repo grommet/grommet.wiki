@@ -138,3 +138,13 @@ Improved coverage on Select component
 | Branches   | 4175/5484        | 76.13%             |
 | Functions  | 1133/1368        | 82.82%             |
 | Lines      | 4948/5703        | 86.76%             |
+
+## Week of 7/13/2020
+
+### Total Testing Coverage as of 7/10/2020
+| Type       | Fraction Covered | Percentage Covered |
+|------------|------------------|--------------------|
+| Statements | 5191/6020        | 86.23%             |
+| Branches   | 4199/5488        | 76.51%             |
+| Functions  | 1136/1370        | 82.92%             |
+| Lines      | 4974/5707        | 87.16%             |
