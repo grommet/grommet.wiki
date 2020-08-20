@@ -13,15 +13,15 @@ General:
 * Added theming for RadioButtonGroup container under `radioButtonGroup.container`
 
 Accessibility:
-* Added a11yTitle support to TextArea
-* Added messages prop to Video to support accessibility standards
+* Added `a11yTitle` support to TextArea
+* Added `messages` prop to Video to support accessibility standards
 * Improved List focus behavior with keyboard to align with WCAG accessibility guidelines
 * Improved SkiplLinks component
 
 SkipLinks:
 * Allows SkipLinks layer to open with a keyboard tab
 * Allows users to skip SkipLinks layer and tab to header
-* Allows users to edit SkipLinks message
+* Allows users to edit SkipLinks `messages`
 * Allows cyclic navigation of page with keyboard
 * Enables access to rest of interactive elements when the SkipLinks layer is shown
 * Changed DOM behavior to prepend Layer to DOM so tabIndex order will behave correctly
@@ -35,8 +35,8 @@ InfiniteScroll:
 * Fixed InfiniteScroll duplicate key
 
 RadioButton:
-* Added background.color option in RadioButton theme
-* Added ability to set the font-weight of the label from the theme
+* Added `background.color` option in RadioButton theme
+* Added ability to set the `font-weight` of the label from the theme
 
 Chart:
 * Updated Chart to add per-value color and thickness for bar and point types
@@ -59,7 +59,7 @@ Theming:
 TypeScript:
 * Updated RangeInput `onChange` to use intrinsic HTML input `onChange` type
 * Fixed Clock `onChange` to accept a string as an argument
-* Improved Form `onSubmi`t handling of value key of form event
+* Improved Form `onSubmit` handling of value key of form event
 * Added type definitions for `day` in Calendar
 * Defined missing `action` prop type
 * Fixed Calendar `onSelect` type
