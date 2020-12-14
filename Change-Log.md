@@ -1,3 +1,16 @@
+# v2.16.1
+* Fixed Select on lazy loading
+* Fixed `detail` alignment on DataChart.
+* Changed List to consider false `border` prop.
+* Added `textAlign` prop to TextInput.
+* Fixed uncontrolled input values to reset properly when Form is reset.
+* Aligned the `zindex` value of Layer and Drop.
+DataTable:
+* Fixed issue with `pin` on DataTable Footer showing background when it is not pinned.
+* Added `placeholder` prop to DataTable.
+* Added a units string to the `column` prop in DataTable.
+* [Typescript] Fixed type of onSelect.
+
 # v2.16.0
 General:
 * NEW Tip component.
