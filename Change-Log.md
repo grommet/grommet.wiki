@@ -1,3 +1,6 @@
+# v2.16.2
+* Fixed Select selection when using search
+
 # v2.16.1
 * Fixed Select on lazy loading
 * Fixed `detail` alignment on DataChart.
