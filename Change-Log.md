@@ -1,3 +1,45 @@
+# v2.17.1
+# v2.17.0
+General:
+* NEW FileInput component.
+* NEW Pagination component.
+* NEW Spinner component.
+* Added ability to use `theme.formField.label.requiredAsterisk` to have a * or custom element appear next to the label on required FormFields.
+* Added `defaultChecked` prop to CheckBox.
+* Changed DataChart to be more resilient to empty properties.
+* Ensured that TextInput respects the `defaultSuggestion` prop when the input's onChange is triggered.
+* Fixed Keypress functionality in Select when `labelKey` is specified.
+* Fixed ResponsiveContext device breakpoints to determine viewport size without scrollbars and borders.
+* Fixed `focusIndicator` on TextInput, TextArea, and MaskedInput to only be valid if `plain` is also set.
+* Changed Box `hoverIndicator` to accept elevation.
+* Added `theme.menu.drop` to allow theming of Menu's drop alignment.
+* Changed Tip to use explicit props setting of Drop instead of using `plain`.
+* Added additional sizes to Avatar (2xl, 3xl, 4xl, 5xl).
+* Fixed Calendar right side border to display when `fill` is set.
+* Fixed FormField to only set focus when it also has focus in the DOM.
+
+DataTable:
+* Changed DataTable to allow setting the pinned background from the background context.
+* Added `rowDetails` prop to enable expansion of DataTable rows.
+
+Drop:
+* Added Drop props and theme support for `margin`, `round`, `background` & `elevation`.
+* Fixes scroll bug where Drop would not always scroll with its target.
+
+Form:
+* Added `onChange` validation option to Form.
+* Fixed timing on Form when `validate="blur"`.
+* Added valid to `onValidate` in Form to let user know if Form is valid.
+* Changed Form to fix blur validation and dynamic fields.
+
+Layer:
+* Fixed Layer responsive positioning.
+* Enhanced Layer `target` scroll behavior to remove scroll lag.
+
+DEV:
+* Upgraded to React 17 add added peer-dependency support.
+* Typescript is now supported for component Extended props.
+
 # v2.16.3
 
 * Changed Calendar to fix an issue with disabling kind Buttons and with bounds without timezones.
