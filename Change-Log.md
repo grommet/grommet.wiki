@@ -1,4 +1,10 @@
 # v2.17.1
+* Fixed issue where Layer was not animating on exit.
+* Fixed InfiniteScroll functionality when the length of the data changes.
+* Added additional Typescript extended props interfaces to Box, Button, Calendar, DataTable, Drop, Grid, Grommet, Spinner, and 
+   MaskedInput.
+* Fixed Anchor props that are leaking to Dom when using styled-components.
+
 # v2.17.0
 General:
 * NEW FileInput component.
