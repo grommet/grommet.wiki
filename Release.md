@@ -1,6 +1,6 @@
 This wiki page is documenting the Grommet release process:
 
-##Pre-requisites:
+## Pre-requisites:
 1. Make sure you have github write permissions on the grommet repo.
 1. Make sure you have NPM permissions to officially publish the release on NPM.
 1. Know the semantic versioning rules to determine whether the release is a major/minor/hotfix releases.
@@ -8,7 +8,7 @@ This wiki page is documenting the Grommet release process:
 1. Go over all recent commits from the previous release, summerize notes from each commit that is releavnt to the production release.
 1. Write side names of all the contributors that had contributed to the release.
 
-##Let's get started:
+## Let's get started:
 1. Open your local clone of grommet - make sure it is all cleaned-up without any local changes on your master branch.
 1. `git pull` - make sure you are up to date with master branch.
 1. Deploy storybook locally to make sure things are compiling/working as expected - without any warnings and errors.
@@ -20,7 +20,7 @@ This wiki page is documenting the Grommet release process:
 1. `yarn build` to create the production files.
 1. `npm run pack` to create the license files (there should be 2 files created, a .json and .tgz files)
 
-##On Github:
+## On Github:
 Create the release https://github.com/grommet/grommet/releases) Paste release notes
 Drag in license files
 Hit publish
@@ -31,5 +31,5 @@ remove yarn.lock and upgrade so that docs are up to date
 git commit and git push
 Confirm the release was successful:
 Confirm latest version is displayed on NPM (https://www.npmjs.com/package/grommet)
-Confirm latest version is available on CodeSandbox (https://codesandbox.io/s/m7mml8l0zj) (change verison manually in package.json if it doesn’t show up in the dropdown)
+Confirm latest version is available on CodeSandbox (https://codesandbox.io/s/m7mml8l0zj) (change version manually in package.json if it doesn’t show up in the dropdown)
 Finally, post an announcement in #announcements on Grommet Slack.
