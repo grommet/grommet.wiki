@@ -40,3 +40,6 @@ Confirm the release was successful by the following:
     b. Remove yarn.lock and upgrade dependencies so that the docs on the site are up to date and aligned with the release.
     c. `git commit` and `git push`
 1. Finally, post an announcement in #announcements on Grommet Slack, while thanking the contributors of the release in the announcement.
+
+
+This release process also works for the repositories of `grommet-icons` and `grommet-theme-hpe`.
