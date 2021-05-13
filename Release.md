@@ -1,12 +1,22 @@
 This wiki page is documenting the Grommet release process:
 
 ## Pre-requisites
-1. Make sure you have github write permissions on the grommet repo.
-1. Make sure you have NPM permissions to officially publish the release on NPM.
-1. Know the [Semantic Versioning](https://semver.org/) rules to determine whether the release is a major/minor/hotfix release.
-1. Make sure you are familiar with all the background content available on [this recording](https://hpe.sharepoint.com/:v:/t/hpe-design/EVzzRw5LnctCrpmLDFTbNS4B_f6ziz5Eq8Jr0XbKZw1jYg)
+1. Make sure you have GitHub write permissions on the grommet repository.
+1. ~~Make sure you have NPM permissions to officially publish the release on NPM~~ Publishing to NPM is done via "Publish" from GitHub. Write permissions on the grommet repository are sufficient.
+1. Know the [Semantic Versioning](https://semver.org/) rules to determine whether the release is a major/minor/hotfix release. NOTE: Grommet follows an inspired flavor of Semantic Versioning where MAJOR.MINOR.PATCH are incremented:
+    * MAJOR when API is significantly changed.
+    * MINOR when adding new, notable, backwards compatible features. Communicates to users "you might be interested in checking out these new features."
+    * PATCH when changes are fixes or minor enhancements which are likely to go unnoticed by most.
+1. Make sure you are familiar with all the background content available on [this recording](https://hpe.sharepoint.com/:v:/t/hpe-design/EVzzRw5LnctCrpmLDFTbNS4B_f6ziz5Eq8Jr0XbKZw1jYg).
+    * 0:00-3:20 | Introduction + considerations for when to release and what to include.
+    * 3:20-7:00 | Release notes, introduction.
+    * 7:00-11:50 | Release notes, reviewing commits.
+    * 11:50-12:30 | Versioning releases.
+    * 13:00-14:10 | Release notes, writing conventions.
+    * 14:15-0:00 | Quality assurance checks.
 1. Go over all recent commits from the previous release, summarize notes from each commit that is relevant to production.
 1. Write the names of all the contributors that had contributed to the release on a side list - you'll need it for the announcement.
+    * Use contributor's Slack handle if available, otherwise use GitHub username.
 
 ## Let's Get Started
 1. Open your local clone of grommet - make sure it is all cleaned up without any local changes on your master branch.
@@ -25,6 +35,11 @@ By the end of this flow, there should be 2 files created on your local environme
 ## On Github
 1. Create the release https://github.com/grommet/grommet/releases) from the draft that should have been created automatically on the github releases page.
 1. Edit the draft, and paste release notes to it.
+    * Wrap `propName`s in backticks(`).
+    * Capitalize component names (e.g. MyComponent).
+    * Make a component or topic its own category/group if it has multiple contributions against it. Otherwise, place under "General".
+    * Write notes using past tense (e.g. added, fixed, enhanced, changed, improved).
+    * 4:50-7:00 | [Video discussion](https://hpe.sharepoint.com/:v:/t/hpe-design/EVzzRw5LnctCrpmLDFTbNS4B_f6ziz5Eq8Jr0XbKZw1jYg)
 1. Drag and drop the license files (.json and .tgz) to the assets of the release
 1. Hit publish (Congrats!!)
 
