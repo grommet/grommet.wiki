@@ -17,6 +17,8 @@ This wiki page is documenting the Grommet release process:
     * 16:00-21:00 + 24:40-31:25 | Incrementing version in `package.json` & committing.
     * 24:45-36:20 | Creating release tag & notes
     * 31:25-37:30 | Build production & pack assets
+    * 38:10-38:45 | Publish release 
+    * 38:45-43:53 | Confirm release successfully deploys
 1. Go over all recent commits from the previous release, summarize notes from each commit that is relevant to production.
 1. Write the names of all the contributors that had contributed to the release on a side list - you'll need it for the announcement.
     * Use contributor's Slack handle if available, otherwise use GitHub username.
