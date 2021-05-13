@@ -36,12 +36,15 @@ This wiki page is documenting the Grommet release process:
 1. Check that the push to master has passed in [CircleCI](https://app.circleci.com/pipelines/github/grommet/grommet). 
 1. After it passes, push tag using `git push origin vX.Y.Z`.
 1. Run locally `yarn build` to create the production files.
-1. Run locally `npm run pack` to create the license files. 
+    * Not relevant to releasing grommet-theme-hpe. Skip this step.
+1. Run locally `npm run pack` to create the license files.
+    * Not relevant to releasing grommet-theme-hpe. Skip this step.
 By the end of this flow, there should be 2 files created on your local environment, a .json and .tgz files for the deployment and licensing. You will use these assets when publishing the release.
 
 ## On Github
-1. Create the release https://github.com/grommet/grommet/releases) from the draft that should have been created automatically on the GitHub releases page.
+1. Create the release from the draft that should have been created automatically on the [GitHub releases page](https://github.com/grommet/grommet/releases).
 1. Edit the draft, and paste release notes to it.
+    * Release title is the same a the version tag.
     * Wrap `propName`s in backticks(`).
     * Capitalize component names (e.g. MyComponent).
     * Make a component or topic its own category/group if it has multiple contributions against it. Otherwise, place under "General".
@@ -52,8 +55,10 @@ By the end of this flow, there should be 2 files created on your local environme
 
 ## Confirmation
 Confirm the release was successful by the following:
-1. Confirm latest version is displayed on NPM (https://www.npmjs.com/package/grommet)
-1. Confirm the latest version is available on CodeSandbox (https://codesandbox.io/s/m7mml8l0zj) (change version manually in package.json if it doesn’t show up in the dropdown). The confirmation could be done by running a code that is only relevant for this release on the code sandbox and see it works as expected.
+1. Confirm latest version is [displayed on NPM](https://www.npmjs.com/package/grommet).
+1. Confirm the latest version is [available on CodeSandbox](https://codesandbox.io/s/m7mml8l0zj) 
+    * NOTE: CodeSandbox UI can take time to sync with NPM. Change version manually in package.json if it doesn’t show up in the dropdown. 
+    * Confirmation may be done by running a code that is only relevant for this release on the code sandbox and see it works as expected.
 
 ## Last Steps
 1. Update Change Log by pasting the release notes in (https://github.com/grommet/grommet/wiki/Change-Log)
