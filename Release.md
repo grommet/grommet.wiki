@@ -15,10 +15,10 @@ This wiki page is documenting the Grommet release process:
     * 13:00-14:10 + 21:00-24:40 | Release notes, writing conventions.
     * 14:15-15:45 | Quality assurance checks.
     * 16:00-21:00 + 24:40-31:25 | Incrementing version in `package.json` & committing.
-    * 24:45-36:20 | Creating release tag & notes
-    * 31:25-37:30 | Build production & pack assets
-    * 38:10-38:45 | Publish release 
-    * 38:45-43:53 | Confirm release successfully deploys
+    * 24:45-36:20 | Creating release tag & notes.
+    * 31:25-37:30 | Build production & pack assets.
+    * 38:10-38:45 | Publish release.
+    * 38:45-43:53 | Confirm release successfully deploys.
 1. Go over all recent commits from the previous release, summarize notes from each commit that is relevant to production.
 1. Write the names of all the contributors that had contributed to the release on a side list - you'll need it for the announcement.
     * Use contributor's Slack handle if available, otherwise use GitHub username.
@@ -27,18 +27,20 @@ This wiki page is documenting the Grommet release process:
 1. Open your local clone of grommet - make sure it is all cleaned up without any local changes on your master branch.
 1. `git pull` - make sure you are up to date with the master branch.
 1. Deploy storybook locally to make sure things are compiling/working as expected - without any warnings and errors.
-1. In `package.json` update the version following the [Semantic Versioning](https://semver.org/) conventions.
+    * Interact with stories for each component. Pay particular attention to components which are included in the release notes.
+    * If you encounter an issue, identify the commit causing the behavior. Depending on the issue and commit, you may need to work with the contributor, another developer, etc. to resolve the issue prior to proceeding.
+1. In `package.json` update the version following Grommet's [Semantic Versioning](https://semver.org/) conventions.
 1. Add and commit directly to master with message Updated vX.Y.Z (i.e., Updated v2.17.0) - This is the only time we directly commit to the master branch (EVER 😉).
-1. `git push` the commit of package.json - to play it safe, continue to the next step after circleci finishes without any errors/warnings.
-1. Create github tag `git tag vX.Y.Z` - One has to include the “v” on the tag, so cicrcleci/github will register it properly.
+1. `git push` the commit of package.json - to play it safe, only continue to the next step after CircleCI finishes without any errors/warnings.
+1. Create GitHub tag `git tag vX.Y.Z` - One has to include the “v” on the tag, so cicrcleci/github will register it properly.
 1. Check that the push to master has passed in [CircleCI](https://app.circleci.com/pipelines/github/grommet/grommet). 
 1. After it passes, push tag using `git push origin vX.Y.Z`.
 1. Run locally `yarn build` to create the production files.
 1. Run locally `npm run pack` to create the license files. 
-By the end of this flow, there should be 2 files created on your local environment, a .json and .tgz files for the deployment and licensing.
+By the end of this flow, there should be 2 files created on your local environment, a .json and .tgz files for the deployment and licensing. You will use these assets when publishing the release.
 
 ## On Github
-1. Create the release https://github.com/grommet/grommet/releases) from the draft that should have been created automatically on the github releases page.
+1. Create the release https://github.com/grommet/grommet/releases) from the draft that should have been created automatically on the GitHub releases page.
 1. Edit the draft, and paste release notes to it.
     * Wrap `propName`s in backticks(`).
     * Capitalize component names (e.g. MyComponent).
