@@ -2,7 +2,7 @@ This wiki page is documenting the Grommet release process:
 
 ## Pre-requisites
 1. Make sure you have GitHub write permissions on the grommet repository.
-1. ~~Make sure you have NPM permissions to officially publish the release on NPM~~ Publishing to NPM is done via "Publish" from GitHub. Write permissions on the grommet repository are sufficient.
+1. Publishing to NPM is done via "Publish" from GitHub. Write permissions on the grommet repository are sufficient.
 1. Know the [Semantic Versioning](https://semver.org/) rules to determine whether the release is a major/minor/hotfix release. NOTE: Grommet follows an inspired flavor of Semantic Versioning where MAJOR.MINOR.PATCH are incremented:
     * MAJOR when API is significantly changed.
     * MINOR when adding new, notable, backwards compatible features. Communicates to users "you might be interested in checking out these new features."
@@ -39,12 +39,12 @@ This wiki page is documenting the Grommet release process:
     * Not relevant to releasing grommet-theme-hpe. Skip this step.
 1. Run locally `npm run pack` to create the license files.
     * Not relevant to releasing grommet-theme-hpe. Skip this step.
-By the end of this flow, there should be 2 files created on your local environment, a .json and .tgz files for the deployment and licensing. You will use these assets when publishing the release.
+    * By the end of this flow, there should be 2 files created on your local environment, a .json and .tgz files for the deployment and licensing. You will use these assets when publishing the release.
 
 ## On Github
 1. Create the release from the draft that should have been created automatically on the [GitHub releases page](https://github.com/grommet/grommet/releases).
 1. Edit the draft, and paste release notes to it.
-    * Release title is the same a the version tag.
+    * Release title is the same as the version tag.
     * Wrap `propName`s in backticks(`).
     * Capitalize component names (e.g. MyComponent).
     * Make a component or topic its own category/group if it has multiple contributions against it. Otherwise, place under "General".
@@ -58,7 +58,7 @@ Confirm the release was successful by the following:
 1. Confirm latest version is [displayed on NPM](https://www.npmjs.com/package/grommet).
 1. Confirm the latest version is [available on CodeSandbox](https://codesandbox.io/s/m7mml8l0zj) 
     * NOTE: CodeSandbox UI can take time to sync with NPM. Change version manually in package.json if it doesn’t show up in the dropdown. 
-    * Confirmation may be done by running a code that is only relevant for this release on the code sandbox and see it works as expected.
+    * Confirmation may be done by testing functionality that is only relevant for this release on the code sandbox and see it works as expected.
 
 ## Last Steps
 1. Update Change Log by pasting the release notes in (https://github.com/grommet/grommet/wiki/Change-Log)
