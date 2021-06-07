@@ -1,6 +1,7 @@
 This wiki page is documenting the Grommet release process:
 
 ## Pre-requisites
+1. Find yourself a buddy to share the release process with, another per of eyes on the process could be priceless, educating for you both, and much more fun :)
 1. Make sure you have GitHub write permissions on the grommet repository.
 1. Publishing to NPM is done via "Publish" from GitHub. Write permissions on the grommet repository are sufficient.
 1. Know the [Semantic Versioning](https://semver.org/) rules to determine whether the release is a major/minor/hotfix release. NOTE: Grommet follows an inspired flavor of Semantic Versioning where MAJOR.MINOR.PATCH are incremented:
@@ -19,7 +20,7 @@ This wiki page is documenting the Grommet release process:
     * 31:25-37:30 | Build production & pack assets.
     * 38:10-38:45 | Publish release.
     * 38:45-43:53 | Confirm release successfully deploys.
-1. Go over all recent commits from the previous release, summarize notes from each commit that is relevant to production.
+1. Go over all recent commits from the previous release and summarize notes from each commit relevant to production.
 1. Write the names of all the contributors that had contributed to the release on a side list - you'll need it for the announcement.
     * Use contributor's Slack handle if available, otherwise use GitHub username.
 
@@ -64,9 +65,11 @@ Confirm the release was successful by the following:
 1. Update Change Log by pasting the release notes in (https://github.com/grommet/grommet/wiki/Change-Log)
 1. Go to the grommet-site repo
     a. `git pull`
-    b. Remove yarn.lock and upgrade dependencies so that the docs on the site are up to date and aligned with the release.
+    b. Remove `yarn.lock` and upgrade dependencies so that the docs on the site are up to date and aligned with the release.
     c. `git commit` and `git push`
 1. Finally, post an announcement in #announcements on Grommet Slack, while thanking the contributors of the release in the announcement.
+1. Post a release announcement on Twitter.
+1, Close the original github issue/ticket for the release, and file a new issue for the following month and assign it to the DS project board (backlog).
 1. Now that the release is complete, check grommet dependencies and upgrade to the latest versions.
 
 This release process also works for the repositories of `grommet-icons` and `grommet-theme-hpe`.
