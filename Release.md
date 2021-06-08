@@ -70,7 +70,7 @@ Confirm the release was successful by the following:
     c. `git add yarn.lock`, `git commit` and `git push`
 1. Finally, post an announcement in #announcements on Grommet Slack, while thanking the contributors of the release in the announcement.
 1. Post a release announcement on Twitter.
-1, Close the original github issue/ticket for the release, and file a new issue for the following month and assign it to the DS project board (backlog).
+1. Close the original github issue/ticket for the release, and file a new issue for the following month and assign it to the DS project board (backlog).
 1. Now that the release is complete, check grommet dependencies and upgrade to the latest versions.
 
 This release process also works for the repositories of `grommet-icons` and `grommet-theme-hpe`.
