@@ -66,7 +66,7 @@ Confirm the release was successful by the following:
 1. Update Change Log by pasting the release notes in (https://github.com/grommet/grommet/wiki/Change-Log)
 1. Go to the grommet-site repo
     a. `git pull`
-    b. Remove `yarn.lock` and upgrade dependencies so that the docs on the site are up to date and aligned with the release.
+    b. Remove `yarn.lock` and upgrade dependencies by running `yarn` so that the docs on the site are up to date and aligned with the release.
     c. `git commit` and `git push`
 1. Finally, post an announcement in #announcements on Grommet Slack, while thanking the contributors of the release in the announcement.
 1. Post a release announcement on Twitter.
