@@ -29,6 +29,7 @@ This wiki page is documenting the Grommet release process:
 1. `git pull` - make sure you are up to date with the master branch.
 1. Deploy storybook locally to make sure things are compiling/working as expected - without any warnings and errors.
     * Interact with stories for each component. Pay particular attention to components which are included in the release notes.
+    * Test stories across Firefox, Safari, and Chrome browsers.
     * If you encounter an issue, identify the commit causing the behavior. Depending on the issue and commit, you may need to work with the contributor, another developer, etc. to resolve the issue prior to proceeding.
 1. In `package.json` update the version following Grommet's [Semantic Versioning](https://semver.org/) conventions.
 1. Add and commit directly to master with message Updated vX.Y.Z (i.e., Updated v2.17.0) - This is the only time we directly commit to the master branch (EVER 😉).
