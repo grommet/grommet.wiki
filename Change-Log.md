@@ -1,3 +1,46 @@
+# v2.17.3
+General:
+- Added `textAlign` prop to MaskedInput.
+- Enhanced Carousel so that it may be implemented as a controlled component.
+- Enhanced DateInput to create smarter masks for MaskedInput.
+- Enhanced Calendar `date` to accept an array of dates.
+- Enhanced Chart `opacity` to support boolean value.
+- Enhanced List to add `onOrder` allowing for list items to be re-ordered.
+- Enhanced DataTable to support pinning multiple columns.
+- Fixed AccordionPanel icon position when `label` contains truncated text.
+- Fixed bug in Collapsible where content would not render smoothly.
+- Fixed Layer component animation bug when at mobile width.
+- Fixed Pagination to update active page when `page` prop changes.
+- Fixed RangeSelector to respond to mobile touch gestures.
+- Fixed SkipLinks to support having just a single SkipLink.
+
+Accessibility:
+- Added `role=”radiogroup”` to RadioButtonGroup and `role=”group”` to CheckBoxGroup to improve screen reader interaction.
+- Fixed RadioButtonGroup keyboard interaction to align with WCAG standards.
+- Fixed focus behavior on Button-reliant components so focus outline only appears in response to keyboard interaction.
+
+CheckBox:
+- Fixed theme property for CheckBox’s toggle color.
+- Fixed CheckBox/CheckBoxGroup duplicate focus styling when contained within a FormField.
+
+Grid:
+- Added `height` and `width` to allow easier control of Grid dimensions.
+- Enhanced Grid’s `columns` capabilities to support a wider range of min-max width values.
+
+Grommet:
+- Added `options` prop to Grommet to provide a way to assign a unique id to a single DOM node.
+- Enhanced Grommet to support `full=”min”`.
+
+Meter:
+- Added `type=”pie”`.
+- Added `direction` to allow Meter of type bar to display in either horizontal or vertical direction.
+
+Select:
+- Enhanced Select event handling to support Preact.
+- Fixed issue where change event not called when `valueLabel` is used.
+- Fixed issue where `a11yTitle` was not being applied.
+- Fixed scroll behavior of Select’s drop options when using the keyboard.
+
 # v2.17.2
 General:
 * Enhanced Drop to account for `align` when assigning margin.
