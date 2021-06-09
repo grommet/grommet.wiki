@@ -1,5 +1,12 @@
 This wiki page is documenting the Grommet release process:
 
+## Contents
+* [Pre-requisites](https://github.com/grommet/grommet/wiki/Release#pre-requisites)
+* [Release preparation](https://github.com/grommet/grommet/wiki/Release#lets-get-started)
+* [Publishing release via Github](https://github.com/grommet/grommet/wiki/Release#on-github)
+* [Confirmation](https://github.com/grommet/grommet/wiki/Release#confirmation)
+* [Last steps](https://github.com/grommet/grommet/wiki/Release#last-steps)
+
 ## Pre-requisites
 1. Find yourself a buddy to share the release process with, another per of eyes on the process could be priceless, educating for you both, and much more fun :)
 1. Make sure you have GitHub write permissions on the grommet repository.
