@@ -1,5 +1,6 @@
 # v2.17.3
 General:
+- Specified Node engine >=12 in preparation for future project enhancements.
 - Added `textAlign` prop to MaskedInput.
 - Enhanced Carousel so that it may be implemented as a controlled component.
 - Enhanced DateInput to create smarter masks for MaskedInput.
