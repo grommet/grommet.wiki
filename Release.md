@@ -79,6 +79,6 @@ Confirm the release was successful by the following:
 1. Finally, post an announcement in #announcements on Grommet Slack, while thanking the contributors of the release in the announcement.
 1. Post a release announcement on Twitter.
 1. Close the original github issue/ticket for the release, and file a new issue for the following month and assign it to the DS project board (backlog).
-1. Now that the release is complete, check grommet dependencies and upgrade to the latest versions.
+1. Now that the release is complete, check grommet dependencies and upgrade to the latest versions on the `yarn.lock` file. It is best if dependencies will be upgraded right after the release to give it time to sit on stable and making sure the packages upgrade don't break any existing behavior for the next release. As we wait with upgrading dependencies the risk and efforts are usually higher. 
 
 This release process also works for the repositories of `grommet-icons` and `grommet-theme-hpe`.
