@@ -1,3 +1,59 @@
+# v2.17.4
+General:
+- Added `animation` prop to Diagram.
+- Added `onChange` to FileInput.
+- Added support for `textAlign=“justify”` to Heading.
+- Added selected styling to custom child in Select.
+- Enhanced support for `aria-label` in all components where `a11yTitle` is accepted.
+- Enhanced Grid `align` and `alignContent` to support any valid CSS `align-items` and `align-content` strings.
+- Enhanced MaskedInput `size` to accept additional t-shirt sizes.
+- Enhanced TextArea `size` to accept additional t-shirt sizes.
+- Enhanced TextInput `size` to accept additional t-shirt sizes.
+- Fixed styling for Button hover state.
+- Fixed initial image displayed in Carousel.
+- Fixed DataChart detail display when rendering large data sets.
+- Fixed values retained in uncontrolled Form when inputs are dynamically removed.
+- Fixed active style for List so that the style is retained when a user is interacting with other components on the page.
+- Fixed RadioButtonGroup to properly pass focus state to children.
+- Fixed TableCell rendering performance when theme background is changed.
+- Fixed theme to accept custom pixel values when specifying input font sizes.
+
+Box:
+- Enhanced `align` and `alignContent` to support any valid CSS `align-items` and `align-content` strings.
+- Fixed Box rendering performance when theme background is changed.
+
+Calendar:
+- Enhanced Calendar accessibility by announcing the selected date upon selection.
+- Fixed Calendar accessibility to properly read only the active date as a user tabs through calendar dates.
+- Fixed Enter key behavior for Calendar.
+
+DataTable:
+- Enhanced DataTable to apply case-insensitive sorting.
+- Enhanced DataTable `groupBy` to leverage InfiniteScroll.
+- Fixed DataTable cell styling to better support custom styling of grouped rows.
+- Fixed active style for DataTable so that the style is retained when a user is interacting with other components on the page.
+
+DateInput:
+- Added `size` prop to DateInput.
+- Fixed DateInput to set `value` properly when implemented as a controlled component.
+
+FormField:
+- Fixed FormField theme property to use `error.border.color`.
+- Fixed FormField validation when supplied an empty array as `value`.
+
+Grommet:
+- Added global `messages` prop to Grommet.
+- Added ability to pass dynamic values to messages.
+
+Paragraph:
+- Added support for `textAlign=“justify”` to Paragraph.
+- Fixed ability of `size` to accept a custom pixel value.
+
+Text:
+- Added `tip` and smart aria-label default to Text.
+- Added `truncate=“tip”` to display the entirety of truncated text within a Tip.
+- Added support for `textAlign=“justify”` to Text.
+
 # v2.17.3
 General:
 - Specified Node engine >=12 in preparation for future project enhancements.
