@@ -1,3 +1,29 @@
+# v2.17.5
+General:
+- Component documentation has moved to Grommet-Site. All `doc.js` files have been deprecated. Documentation pull requests can now be submitted to the Grommet-Site repository.
+- Enhanced CheckBox to accept children.
+- Enhanced CheckBoxGroup to accept children.
+- Enhanced Meter to accept `type=”semicircle”`.
+- Enhanced Select `emptySearchMessage` to accept JSX elements.
+- Fixed missing TypeScript type for Button `kind`.
+- Fixed missing TypeScript type for Markdown `options`.
+- Fixed Form validation to exclude `disabled` inputs from validation results.
+- Fixed Menu to exclude extraneous Button when drop direction is flipped vertically.
+
+Accessibility:
+- Fixed Calendar accessibility issue by properly traversing cells with populated dates.
+- Fixed Carousel accessibility issue by clearly labeling the currently displayed slide.
+- Fixed RangeInput accessibility issue by properly placing focus on the input’s thumb control. 
+- Fixed RangeSelector accessibility issue by properly specifying `role=”slider”`. 
+
+DateInput: 
+- Fixed ability to reset DateInput value with `” ”` or `[ ]`.
+- Fixed situation where DateInput calendar would not open properly.
+
+Layer: 
+- Fixed missing `extend` for ThemeType `layer.container.extend`.
+- Fixed bug where Layer could not be used outside of Grommet block.
+
 # v2.17.4
 General:
 - Added `animation` prop to Diagram.
