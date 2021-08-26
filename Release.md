@@ -43,7 +43,7 @@ This wiki page is documenting the Grommet release process:
 1. `git push` the commit of package.json - to play it safe, only continue to the next step after CircleCI finishes without any errors/warnings.
 1. Check that the push to master has passed in [CircleCI](https://app.circleci.com/pipelines/github/grommet/grommet). 
 1. Create GitHub tag `git tag vX.Y.Z` - One has to include the “v” on the tag, so cicrcleci/github will register it properly.
-1. After it passes, push tag using `git push origin vX.Y.Z`.
+1. After CircleCI passes, push tag using `git push origin vX.Y.Z`.
 1. Run locally `yarn build` to create the production files.
     * Not relevant to releasing grommet-theme-hpe. Skip this step.
     * Not relevant to releasing grommet-icons. Skip this step.
