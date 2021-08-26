@@ -10,7 +10,7 @@ This wiki page is documenting the Grommet release process:
 ## Pre-requisites
 1. Find yourself a buddy to share the release process with, another per of eyes on the process could be priceless, educating for you both, and much more fun :)
 1. Make sure you have GitHub write permissions on the grommet repository.
-1. Publishing to NPM is done via "Publish" from GitHub. Write permissions on the grommet repository are sufficient.
+1. Publishing to NPM is done via "Publish" from GitHub. You will need Admin permissions on the grommet repository to be able to push directly to master.
 1. Know the [Semantic Versioning](https://semver.org/) rules to determine whether the release is a major/minor/hotfix release. NOTE: Grommet follows an inspired flavor of Semantic Versioning where MAJOR.MINOR.PATCH are incremented:
     * MAJOR when API is significantly changed.
     * MINOR when adding new, notable, backwards compatible features. Communicates to users "you might be interested in checking out these new features."
@@ -41,13 +41,16 @@ This wiki page is documenting the Grommet release process:
 1. In `package.json` update the version following Grommet's [Semantic Versioning](https://semver.org/) conventions.
 1. Add and commit directly to master with message Updated vX.Y.Z (i.e., Updated v2.17.0) - This is the only time we directly commit to the master branch (EVER 😉).
 1. `git push` the commit of package.json - to play it safe, only continue to the next step after CircleCI finishes without any errors/warnings.
-1. Create GitHub tag `git tag vX.Y.Z` - One has to include the “v” on the tag, so cicrcleci/github will register it properly.
 1. Check that the push to master has passed in [CircleCI](https://app.circleci.com/pipelines/github/grommet/grommet). 
+1. Create GitHub tag `git tag vX.Y.Z` - One has to include the “v” on the tag, so cicrcleci/github will register it properly.
 1. After it passes, push tag using `git push origin vX.Y.Z`.
 1. Run locally `yarn build` to create the production files.
     * Not relevant to releasing grommet-theme-hpe. Skip this step.
+    * Not relevant to releasing grommet-icons. Skip this step.
+
 1. Run locally `npm run pack` to create the license files.
     * Not relevant to releasing grommet-theme-hpe. Skip this step.
+    * Not relevant to releasing grommet-icons. Skip this step.
     * By the end of this flow, there should be 2 files created on your local environment, a .json and .tgz files for the deployment and licensing. You will use these assets when publishing the release.
 
 ## On Github
