@@ -9,7 +9,7 @@ This wiki page is documenting the Grommet release process:
 
 ## Pre-requisites
 1. Find yourself a buddy to share the release process with, another per of eyes on the process could be priceless, educating for you both, and much more fun :)
-1. Make sure you have GitHub write permissions on the grommet repository.
+1. Make sure you have GitHub admin permissions on the grommet repository.
 1. Publishing to NPM is done via "Publish" from GitHub. You will need Admin permissions on the grommet repository to be able to push directly to master.
 1. Know the [Semantic Versioning](https://semver.org/) rules to determine whether the release is a major/minor/hotfix release. NOTE: Grommet follows an inspired flavor of Semantic Versioning where MAJOR.MINOR.PATCH are incremented:
     * MAJOR when API is significantly changed.
