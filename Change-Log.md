@@ -1,3 +1,46 @@
+# v2.19.0
+General:
+- NEW NameValueList component. (#5626)
+- Enhanced DataTable lazy loading with `onUpdate`. (#5716)
+- Enhanced Text to accept dropProps when `truncate=”tip”`. (#5637)
+- Enhanced WorldMap to improve placement of places. (#5712)
+- Added value types on Anchor `weight` propTypes. (#5484)
+- Added `theme.card.hover.container.elevation` to Card. (#5736)
+- Added `a11yTitle` Typescript support on MaskedInput. (#5751)
+- Fixed Calendar hover behavior and active day styling. (#5784)
+- Fixed Carousel transition bug. (#5678)
+- Fixed Pagination to account for changing data. (#5683)
+- Fixed Spinner to allow `color` prop to override theme. (#5631)
+- Fixed Video `volumeDown` Typescript definition. (#5760)
+- Fixed InfiniteScroll last page calculation. (#5806)
+
+Button:
+- Added `hasLabel` and `hasIcon` prop to Button. (#5628)
+- Fixed TypeScript support for Button. (#5651)
+
+CheckBox:
+- Fixed `theme.checkBox.label.align` to apply only when label is string. (#5800)
+- Fixed focus state to not apply when `disabled`. (#5658)
+
+DateInput:
+- Enhanced behavior to align with native HTML. (#5667)
+- Added `size` to TypeScript definitions. (#5687)
+- Added checks for leap year. (#5717)
+- Fixed `value` bug. (#5632)
+
+FileInput:
+- Added `confirmRemove` prop. (#5711)
+- Fixed `maxSize` conversion factor. (#5775)
+
+FormField:
+- Added option to remove required indicator for individual FormField. (#5713)
+- Fixed theme styling on required indicator. (#5709)
+
+RangeInput:
+- Added `theme.rangeInput.pad`. (#5666)
+- Added `disabled` prop. (#5660)
+- Enhanced RangeInput to be controlled by mouse wheel. (#5693)
+
 # v2.18.0
 General:
 - NEW Notification component. (#5450)
