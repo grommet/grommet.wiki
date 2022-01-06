@@ -1,3 +1,26 @@
+# v2.20.0
+General:
+- NEW Tag component. (#5778)
+- Enhanced Form to support an array of field values. (#5630)
+- Enhanced Carousel to have a smooth transition. (#5839)
+- Enhanced Video to be able to customize controls. (#5658)
+- Enhanced DateInput to open when Calendar icon is clicked. (#5838)
+- Fixed Anchor’s `as` prop type. (#5823)
+- Fixed Select to clear search content when drop closes. (#5866)
+- Fixed Text to show Tip when truncated and observe resize. (#5855)
+- Fixed Button icon alignment while using `small` icon size.  (#5856)
+- Fixed TextInput suggestions closing incorrectly. (#5860)
+- Fixed Clock to handle when the hour is not given. (#5850)
+
+Calendar:
+- Enhanced Calendar to handle changes with time zones.(#5837)
+- Enhanced Calendar accessibility for screen readers. (#5849)
+- Fixed Typescript definition for Calendar `messages` prop. (#5836)
+
+# v2.19.1
+General: 
+- Fixed DateTable `onSelect` bug.
+
 # v2.19.0
 General:
 - NEW NameValueList component. (#5626)
