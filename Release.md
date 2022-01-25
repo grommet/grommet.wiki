@@ -73,6 +73,8 @@ Confirm the release was successful by the following:
     * Confirmation may be done by testing functionality that is only relevant for this release on the code sandbox and see it works as expected.
 
 ## Last Steps
+1. Update the CodeSandbox template to use the latest version of Grommet. 
+   * Note: must have permission to login to the grommetux Github account to do this.
 1. Update Change Log by pasting the release notes in (https://github.com/grommet/grommet/wiki/Change-Log)
 1. Go to the [grommet-site repo](https://github.com/grommet/grommet-site)
     1. `git pull`
