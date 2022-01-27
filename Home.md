@@ -1,5 +1,3 @@
-# Grommet
-
 Welcome to the Grommet wiki page!
 
 Documentation for Grommet can be found at [grommet.io](https://v2.grommet.io/).
