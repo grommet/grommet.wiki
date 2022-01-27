@@ -8,11 +8,9 @@ Enhancement requests that are breaking changes.
 * Standardize font styling ([#2829](https://github.com/grommet/grommet/issues/2829))
 * Border radius inconsistency ([#3117](https://github.com/grommet/grommet/issues/3117))
 
-
 ## Deprecated
 Deprecated items that should be removed in v3.
 ### Components
-* Button (ButtonKind should become the default type of Button)
 * RoutedAnchor
 * RoutedButton
 
@@ -34,4 +32,9 @@ Deprecated items that should be removed in v3.
 * **Text - `tag`:** deprecated in favor of indicating the DOM tag via the `as` property.
 * **TextInput - `onSelect`:** use `onSuggestionSelect` instead.
 
+## Additional Items
+Anything else that should be removed or changed in v3.
 
+* Remove Button (ButtonKind should become the default type of Button).
+* Consolidate to use either `pad` or `padding` in the theme. Currently we have instances of both.
+* layerOptions should be removed from Layer.
