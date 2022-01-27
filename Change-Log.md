@@ -1,3 +1,10 @@
+# v2.20.1
+- Fixed double focus on FormField with Select and search. (#5895)
+- Fixed DateInput bug with "yyyy/mm/dd" format. (#5893)
+- Fixed Button icon alignment. (#5892 and #5885)
+- Fixed TextInput suggestions styling. (#5880)
+- Added Form validation onMount for controlled input forms. (#5881)
+
 # v2.20.0
 General:
 - NEW Tag component. (#5778)
