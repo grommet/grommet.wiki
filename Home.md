@@ -1,12 +1,7 @@
-
-<p align="center">
-  <img height="152" src="https://github.com/grommet/grommet/blob/master/src/img/mobile-app-icon.png">
-</p>
-<p align="center">
-  <b>Grommet</b>
-</p>
-
+# Grommet
 
 Welcome to the Grommet wiki page!
 
-Check out the [Building Grommet](https://github.com/HewlettPackard/grommet/wiki/Building-Grommet) page for instructions on building and contributing to Grommet.
+Documentation for Grommet can be found at [grommet.io](https://v2.grommet.io/).
+
+Check out the [Contributing Guide](https://github.com/grommet/grommet/blob/master/CONTRIBUTING.md) page for instructions on building and contributing to Grommet.
