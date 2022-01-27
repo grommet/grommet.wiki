@@ -12,6 +12,7 @@ Enhancement requests that are breaking changes.
 ## Deprecated
 Deprecated items that should be removed in v3.
 ### Components
+* Button (ButtonKind should become the default type of Button)
 * RoutedAnchor
 * RoutedButton
 
@@ -24,7 +25,6 @@ Deprecated items that should be removed in v3.
 ### Props
 * **Box - `tag`:** deprecated in favor of indicating the DOM tag via the `as` property.
 * **Button - `plain`:** when using the kind button (i.e. button.default on the theme), the usage of `plain` is deprecated.
-NOTE - should button kind be the default and the regular button removed?
 * **Chart - `color` opacity:** opacity is deprecated. Use top level opacity instead.
 * **Chart - `size=“full”`:** 'full' is deprecated as 'fill' is more consistent with how that term is used elsewhere.
 * **Grid - `tag`:** deprecated in favor of indicating the DOM tag via the `as` property.
