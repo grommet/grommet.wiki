@@ -1,3 +1,34 @@
+# v2.21.0
+General:
+* Added itemKey prop to List to allow users to specify a key for list items. (#5872)
+* Added size prop to Tag. (#5914)
+* Added the ability to change the gap between an icon and label in a Button through button.gap in the theme. (#5906)
+* Fixed TextInput jumping scroll behavior. (#5927)
+* Fixed Markdown options.wrapper so it is not overridden as a Fragment. (#5946)
+* Enhanced RangeInput to handle an undefined value. (#5931)
+* Enabled onClick prop in Tab. (#5937)
+* Added arrow key functionality to Menu. (#5944)
+
+DataChart:
+* Added ‘lines’ option to chart.type. (#5953)
+* Added ‘areas’ option to chart.type. (#5932)
+* Added offset prop. (#5941)
+* Fixed an issue when using areas and passing chart props per property. (#5951)
+* Fixed an issue with x-axis alignment. (#5959)
+* Enhanced DataChart to be more resilient to an empty property array. (#5957)
+
+DateInput:
+* Added icon prop. (#5911)
+* Fixed an issue with setting the icon through inputProps. (#5911)
+
+Notification:
+* Enhanced toast prop to allow a position object to be passed in. (#5926)
+* Enhanced toast prop to allow setting autoClose. (#5730)
+
+Select:
+* Fixed screenreader behavior to read out correct number of options. (#5924)
+* Improved the screenreader and keyboard navigation experience. (#5934)
+
 # v2.20.1
 - Fixed double focus on FormField with Select and search. (#5895)
 - Fixed DateInput bug with "yyyy/mm/dd" format. (#5893)
