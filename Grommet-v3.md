@@ -26,6 +26,7 @@ Deprecated items that should be removed in v3.
 * **Button - `plain`:** when using the kind button (i.e. button.default on the theme), the usage of `plain` is deprecated.
 * **Chart - `color` opacity:** opacity is deprecated. Use top level opacity instead.
 * **Chart - `size=“full”`:** 'full' is deprecated as 'fill' is more consistent with how that term is used elsewhere.
+* **DataTable - `columns=[{ verticalAlign: }]`:** verticalAlign should be set through the `verticalAlign` prop instead of columns.
 * **DateInput - `inputProps={{ icon: ... }}`:** drop support for changing the DateInput icon through `inputProps`. The `icon` prop should be used instead.
 * **Grid - `tag`:** deprecated in favor of indicating the DOM tag via the `as` property.
 * **Layer - `animate`:** use `animation` instead.
