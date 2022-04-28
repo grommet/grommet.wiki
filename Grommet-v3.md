@@ -8,6 +8,7 @@ Enhancement requests that are breaking changes.
 * Standardize font styling ([#2829](https://github.com/grommet/grommet/issues/2829))
 * Border radius inconsistency ([#3117](https://github.com/grommet/grommet/issues/3117))
 * Evaluate Web Components ([#4987](https://github.com/grommet/grommet/issues/4987)) - Note: currently we are not considering this, our reasons align with points made in [this article](https://blog.bitsrc.io/web-component-why-you-should-stick-to-react-c56d879a30e1). If there is interest we are happy to discuss and re-evaluate.
+* Roadmap suggestions from the community ([#3271](https://github.com/grommet/grommet/issues/3271))
 
 ## Deprecated
 Deprecated items that should be removed in v3.
