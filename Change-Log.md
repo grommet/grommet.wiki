@@ -1,3 +1,78 @@
+# v2.23.0
+General:
+
+* Added support for React 18. (#6066)
+* Dropped support for Node 12. (#6069)
+* Added ability to pass in a11yTitle or aria-label for List. (#6048)
+* Added ability to pass in a11yTitle in dropProps for Menu. (#6033)
+* Added sticky prop to Header. (#6024)
+* Fixed RTL support for CheckBox when toggle={true}. (#6074)
+* Fixed as prop on Box to accept any React element. (#6038)
+
+DataChart:
+
+* Added offset gap. (#6041)
+* Fixed an issue when there is only one datum. (#6082)
+
+DataTable:
+
+* Enhanced to allow both onClickRow and onSelect. (#6084)
+* Added verticalAlign prop. (#6076)
+* Added disabled prop. (#6070)
+* Changed sortable icon to appear after the column units. (#6063)
+* Fixed hover indicator to fill header cell. (#6086)
+
+Select:
+
+* Fixed clear button filling vertically on Firefox. (#6095)
+* Fixed search to handle fast typing. (#6030)
+* Fixed clear button to only show when Select has a value. (#6042)
+
+Video:
+
+* Enhanced to allow moving along Video timeline with keyboard. (#6035)
+* Fixed captions to correctly display. (#6072)
+* Fixed pause control to be disabled if Video is already paused or disable play if Video is already playing. (#6037)
+
+# v2.22.0
+General:
+
+* NEW! Page and PageContent components. (#5960)
+* Fixed DataTable placeholder to be visible. (#5987)
+* Fixed typescript typing for radioButton.check.color. (#6014)
+* Fixed issue where a RangeInput within a FormField received double focus. (#6004)
+* Changed Box to fix an issue with desired height using an object. (#5996)
+* Changed Tip to not crash without children. (#5969)
+* Changed Drop to add container inline. (#6034)
+* Allow for TableCell to receive an array of objects as border prop. (#5774)
+* Added restrictToOptions to mask object in MaskedInput to restrict continued invalid typing. (#5894)
+* Improved how Calendar handles daylight savings time. (#5997)
+* Improved Select accessibility by allowing keyboard access to clear button. (#5972)
+* Improved Menu accessibility through defining ARIA roles and attributes. (#5982)
+
+DateInput:
+
+* Changed DateInput to prevent it from scrolling down the page when opening with space. (#6022)
+* Improved logic for when to normalize the date in DateInput. (#5942)
+
+Select:
+
+* Fixed name prop in Select component when using valueLabel. (#6031)
+* Enhanced valueLabel in Select to accept a function. (#6020)
+* Fixed display of selected option when labelKey is a function. (#6020)
+
+Notification:
+
+* Changed Notification to include event in onClose. (#5975)
+* Enhanced Notification to support onClick, href, truncation, and directional layout of title/message. (#5958)
+* Fixed position of toast Notification when viewed on a small screen. (#6008)
+
+DataChart:
+
+* Changed DataChart to add placeholder prop. (#5977)
+* Changed DataChart to insure guide for the y-dimension encompasses thickness. (#5980)
+* Changed DataChart to align placeholder styling with DataTable. (#5981)
+
 # v2.21.0
 General:
 * Added itemKey prop to List to allow users to specify a key for list items. (#5872)
