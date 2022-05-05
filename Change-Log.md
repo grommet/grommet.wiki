@@ -65,6 +65,7 @@ Notification:
 
 * Changed Notification to include event in onClose. (#5975)
 * Enhanced Notification to support onClick, href, truncation, and directional layout of title/message. (#5958)
+* Added global prop. (#5958)
 * Fixed position of toast Notification when viewed on a small screen. (#6008)
 
 DataChart:
