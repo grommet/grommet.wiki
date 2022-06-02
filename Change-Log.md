@@ -1,3 +1,24 @@
+# v2.24.0
+
+General:
+* NEW PageHeader Component. [#6071](https://github.com/grommet/grommet/pull/6071)
+* Enhanced TextInput accessibility by adding combobox and listbox ARIA roles. [#6079](https://github.com/grommet/grommet/pull/6079)
+* Enhanced Anchor theme with anchor.gap. [6114](https://github.com/grommet/grommet/pull/6114)
+* Enhanced Video to support audio description track. [#6080](https://github.com/grommet/grommet/pull/6080)
+* Fixed Notifications to pass additional properties. [#6139](https://github.com/grommet/grommet/pull/6139)
+* Fixed Tip to respect onMouseEnter, onMouseLeave onFocus and onBlurfunctions from its child. [#6109](https://github.com/grommet/grommet/pull/6106)
+* Fixed DataTable layout in Firefox to not set the table-layout to fixed by default. [#6108](https://github.com/grommet/grommet/pull/6108)
+* Fixed Layer and Drop onClickOutside so that click location is properly registered in shadow DOM. [#6120](https://github.com/grommet/grommet/pull/6120)
+* Fixed onChange type for FileInput. [#6145](https://github.com/grommet/grommet/pull/6145)
+
+List:
+* Added onActive. [#6103](https://github.com/grommet/grommet/pull/6103)
+* Added disabled. [#6111](https://github.com/grommet/grommet/pull/6111)
+
+Select:
+* Fixed bug so search term persists after an option is selected when closeOnChange={false}. [#6147](https://github.com/grommet/grommet/pull/6147)
+* Fixed keyboard navigation in Select with search. [#6101](https://github.com/grommet/grommet/pull/6101)
+
 # v2.23.0
 General:
 
