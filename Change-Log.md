@@ -1,3 +1,20 @@
+# v2.25.0
+
+General:
+* Enhanced Menu items to allow for grouped items ([#6162](https://github.com/grommet/grommet/pull/6162)).
+* Enhanced FileInput to include event.target.files in onRemove ([#6136](https://github.com/grommet/grommet/pull/6136)).
+* Added reverse to DateInput to allow control of icon placement ([#6160](https://github.com/grommet/grommet/pull/6160)).
+* Added accordion.hover.background to theme ([#6177](https://github.com/grommet/grommet/pull/6177)).
+* Added new responsive behavior for Tabs ([#6137](https://github.com/grommet/grommet/pull/6137)).
+* Added maxLines prop to Paragraph ([#6207](https://github.com/grommet/grommet/pull/6201)).
+* Added info as status type on Notification ([#6211](https://github.com/grommet/grommet/pull/6201)).
+* Improved DataChart rendering of swatches for detail and legend ([#6173](https://github.com/grommet/grommet/pull/6173)).
+* Changed MaskedInput to restore to prior value when mask does not match ([#6174](https://github.com/grommet/grommet/pull/6174)).
+* Changed Meter to handle floating point precision issues better ([#6191](https://github.com/grommet/grommet/pull/6191)).
+* Fixed PageHeader typescript export ([#6180](https://github.com/grommet/grommet/pull/6180))
+* Fixed Button to allow as to accept elementType ([#6172](https://github.com/grommet/grommet/pull/6172)).
+* Fixed incorrect row highlight behavior in DataTable ([#6189](https://github.com/grommet/grommet/pull/6189)).
+
 # v2.24.0
 
 General:
