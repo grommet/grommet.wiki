@@ -10,21 +10,21 @@ General:
 * Fixed Calendar and DateInput timezone/daylight savings bugs. [#6214](https://github.com/grommet/grommet/pull/6214)
 
 Typescript:
-* Added digital Clock type. (https://github.com/grommet/grommet/pull/6220)
-* Added support for string to theme.focus.shadow. (https://github.com/grommet/grommet/pull/6234)
-* Fixed TypeScript definition on Menu items. (https://github.com/grommet/grommet/pull/6237)
-* Fixed TypeScript definition for Card. (https://github.com/grommet/grommet/pull/6203)
+* Added digital Clock type. [#6220](https://github.com/grommet/grommet/pull/6220)
+* Added support for string to theme.focus.shadow. [#6234](https://github.com/grommet/grommet/pull/6234)
+* Fixed TypeScript definition on Menu items. [#6237](https://github.com/grommet/grommet/pull/6237)
+* Fixed TypeScript definition for Card. [#6203](https://github.com/grommet/grommet/pull/6203)
 
 DataChart:
 
-* Fixed detail pad. (https://github.com/grommet/grommet/pull/6206)
-* Fixed support of negative values. (https://github.com/grommet/grommet/pull/6246)
-* Removed IE11 specific support.(https://github.com/grommet/grommet/pull/6240)
+* Fixed detail pad. [#6206](https://github.com/grommet/grommet/pull/6206)
+* Fixed support of negative values. [#6246](https://github.com/grommet/grommet/pull/6246)
+* Removed IE11 specific support.[#6240](https://github.com/grommet/grommet/pull/6240)
 
 FileInput:
 
-* Fixed cursor behavior. (https://github.com/grommet/grommet/pull/6154)
-* Fixed scroll behavior when pressing space. (https://github.com/grommet/grommet/pull/6194)
+* Fixed cursor behavior. [#6154](https://github.com/grommet/grommet/pull/6154)
+* Fixed scroll behavior when pressing space. [#6194](https://github.com/grommet/grommet/pull/6194)
 
 # v2.25.0
 
