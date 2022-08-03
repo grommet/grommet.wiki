@@ -1,3 +1,31 @@
+# v2.25.1
+
+General:
+* Added focus to the Video progress bar. [#6195](https://github.com/grommet/grommet/pull/6195)
+* Fixed CheckBox aria-label to be directly on input. [#6215](https://github.com/grommet/grommet/pull/6215)
+* Fixed Image onLoad. [#6217](https://github.com/grommet/grommet/pull/6217)
+* Fixed Form validation for added/removed inputs. [#6227](https://github.com/grommet/grommet/pull/6227)
+* Fixed FormField debounce function to not execute if the FormField is unmounted. [#6226](https://github.com/grommet/grommet/pull/6226)
+* Fixed rendering of Tab header in a fixed height container. [#6239](https://github.com/grommet/grommet/pull/6239)
+* Fixed Calendar and DateInput timezone/daylight savings bugs. [#6214](https://github.com/grommet/grommet/pull/6214)
+
+Typescript:
+* Added digital Clock type. (https://github.com/grommet/grommet/pull/6220)
+* Added support for string to theme.focus.shadow. (https://github.com/grommet/grommet/pull/6234)
+* Fixed TypeScript definition on Menu items. (https://github.com/grommet/grommet/pull/6237)
+* Fixed TypeScript definition for Card. (https://github.com/grommet/grommet/pull/6203)
+
+DataChart:
+
+* Fixed detail pad. (https://github.com/grommet/grommet/pull/6206)
+* Fixed support of negative values. (https://github.com/grommet/grommet/pull/6246)
+* Removed IE11 specific support.(https://github.com/grommet/grommet/pull/6240)
+
+FileInput:
+
+* Fixed cursor behavior. (https://github.com/grommet/grommet/pull/6154)
+* Fixed scroll behavior when pressing space. (https://github.com/grommet/grommet/pull/6194)
+
 # v2.25.0
 
 General:
