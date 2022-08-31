@@ -1,3 +1,31 @@
+# v2.25.2
+
+General:
+
+* Added formField.checkBox.pad as a theme option to add pad to CheckBox when wrapped in FormField. (https://github.com/grommet/grommet/pull/6300)
+* Added weight prop to Heading. (https://github.com/grommet/grommet/pull/6294)
+* Added size to PageHeader. (https://github.com/grommet/grommet/pull/6279)
+* Fixed Menu types and added menu.item prop for Menu theme. (https://github.com/grommet/grommet/pull/6241)
+* Fixed Spinner to obtain the correct size on different screen sizes. (https://github.com/grommet/grommet/pull/6277)
+* Fixed circle Meter angle calculation for larger values. (https://github.com/grommet/grommet/pull/6293)
+* Enhanced Tab to be resilient to not be contained in Tabs. (https://github.com/grommet/grommet/pull/6274)
+
+Button:
+
+* Enhanced Button to allow the user to specify icon for kind in theme. (https://github.com/grommet/grommet/pull/6297)
+* Fixed TypeScript theme type for Button. (https://github.com/grommet/grommet/pull/6298)
+
+DataTable:
+
+* Fixed TS error for border in DataTable. (https://github.com/grommet/grommet/pull/6253)
+* Fixed DataTable sort when some attributes are null. (https://github.com/grommet/grommet/pull/6282)
+* Fixed sort icon to update on re-render. (https://github.com/grommet/grommet/pull/6307)
+
+Select:
+
+* Fixed an issue when options are set to objects and no labelKey or valueKey is provided. (https://github.com/grommet/grommet/pull/6299)
+* Fixed an issue where all the options were not being loaded when clear={true}. (https://github.com/grommet/grommet/pull/6285)
+
 # v2.25.1
 
 General:
