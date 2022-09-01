@@ -1,3 +1,7 @@
+# v2.25.3
+
+* Moved TestCafe dependencies into devDependencies. (https://github.com/grommet/grommet/pull/3612)
+
 # v2.25.2
 
 General:
