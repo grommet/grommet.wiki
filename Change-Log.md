@@ -1,3 +1,17 @@
+# v2.26.0
+
+General:
+* NEW SelectMultiple component. (https://github.com/grommet/grommet/pull/6275)
+* Added global.backgrounds to the theme allowing theme-defined backgrounds. (https://github.com/grommet/grommet/pull/6310)
+* Added defaultValue prop to CheckBoxGroup. (https://github.com/grommet/grommet/pull/6331)
+* Added pinned prop to List allowing list items to be pinned in place when reordering. (https://github.com/grommet/grommet/pull/6249)
+* Fixed Heading text to wrap by default. (https://github.com/grommet/grommet/pull/6296)
+* Fixed Notification theme’s default to have proper background. (https://github.com/grommet/grommet/pull/6336)
+
+Select:
+* Fixed Select to trigger validation when value is an array. (https://github.com/grommet/grommet/pull/6316)
+* Fixed Select to allow initial value to be null. (https://github.com/grommet/grommet/pull/6324)
+
 # v2.25.3
 
 * Moved TestCafe dependencies into devDependencies. (https://github.com/grommet/grommet/pull/3612)
