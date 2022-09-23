@@ -79,6 +79,7 @@ Confirm the release was successful by the following:
 1. Update Change Log by pasting the release notes in (https://github.com/grommet/grommet/wiki/Change-Log)
 1. Go to the [grommet-site repo](https://github.com/grommet/grommet-site)
     1. `git pull`
+    1. Remove any 'stable' notifications from props or components.
     1. Remove `yarn.lock` and upgrade dependencies so that the docs on the site are up to date and aligned with the release. `rm yarn.lock && yarn cache clean && yarn install`
     1. `git add yarn.lock`, `git commit` and `git push`
     1. Verify grommet-site builds and deploys successfully.
