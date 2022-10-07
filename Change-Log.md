@@ -1,3 +1,27 @@
+# 2.27.0
+
+General:
+* Updated to Webpack 5. (https://github.com/grommet/grommet/pull/6329)
+* Added global.font.variant to theme. (https://github.com/grommet/grommet/pull/6327)
+* Added a11yTitle prop to Avatar. (https://github.com/grommet/grommet/pull/6353)
+* Enhanced Notification to accept a node type for message prop. (https://github.com/grommet/grommet/issues/6320)
+* Enhanced CheckBox to accept theme.checkBox.hover. (https://github.com/grommet/grommet/pull/6355)
+* Enhanced DateInput to accept theme.dateInput.container.round to control rounding. (https://github.com/grommet/grommet/pull/6385)
+* Fixed RadioButton to accept a custom theme icon. (https://github.com/grommet/grommet/issues/6263)
+* Fixed Select bug when valueKey is not specified. (https://github.com/grommet/grommet/pull/6392)
+* Fixed DataChart to not show detail for missing value. (https://github.com/grommet/grommet/pull/6404)
+
+SelectMultiple:
+* Fixed object comparison. (https://github.com/grommet/grommet/pull/6403)
+* Fixed behavior when providing array of objects to options. (https://github.com/grommet/grommet/pull/6359)
+
+List:
+* Fixed layout when action and onOrder are defined. (https://github.com/grommet/grommet/pull/6350)
+* Fixed onOrder dragging behavior bug. (https://github.com/grommet/grommet/pull/6386)
+
+TypeScript:
+* Fixed DataTable groupBy keys to optional. (https://github.com/grommet/grommet/pull/6400)
+
 # v2.26.0
 
 General:
