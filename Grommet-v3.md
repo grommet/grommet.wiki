@@ -45,3 +45,4 @@ Anything else that should be removed or changed in v3.
 * Consolidate to use either `pad` or `padding` in the theme. Currently we have instances of both.
 * layerOptions should be removed from Layer.
 * `global.drop` shouldn't be under global in the theme because it only affects the Drop component.
+* Remove `areNormalizedValuesEquals` and `areNormalizedBoundsEquals` from Chart utils.
