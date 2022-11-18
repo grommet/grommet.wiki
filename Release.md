@@ -31,6 +31,7 @@ This wiki page is documenting the Grommet release process:
 1. Write the names of all the contributors that had contributed to the release on a side list - you'll need it for the announcement.
     * Use contributor's Slack handle if available, otherwise use GitHub username.
 1. Check that documentation updates were added to grommet-site for commits that require documentation changes.
+1. For any new props or components check that they have been added to grommet-designer.
 
 ## Let's Get Started
 1. Open your local clone of grommet - make sure it is all cleaned up without any local changes on your master branch.
