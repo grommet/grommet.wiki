@@ -1,3 +1,43 @@
+# 2.28.0
+
+General:
+* NEW Skeleton component. ([#6318](https://github.com/grommet/grommet/pull/6318))
+* Added auto as option for Grommet’s themeMode prop. ([#6397](https://github.com/grommet/grommet/pull/6397))
+* Added baseline as an accepted value for the alignSelf prop. ([#6413](https://github.com/grommet/grommet/pull/6413))
+* Enhanced FileInput to recognize user operating system for maxSize calculation. ([#6427](https://github.com/grommet/grommet/pull/6427))
+* Changed DataChart to better align legend style with chart style. ([#6411](https://github.com/grommet/grommet/pull/6411))
+* Changed Table to accept a ref. ([#6416](https://github.com/grommet/grommet/pull/6416))
+* Changed SelectMultiple’s select all and clear all buttons to show when searching. ([#6456](https://github.com/grommet/grommet/pull/6456))
+* Changed Select to fix an issue with null value. ([#6479](https://github.com/grommet/grommet/pull/6479))
+* Fixed SkipLinks to filter out undefined children. ([#6402](https://github.com/grommet/grommet/pull/6402))
+* Fixed issues with itemKey being a function when ordering in List. ([#6478](https://github.com/grommet/grommet/pull/6478))
+* Fixed an issue with Layer when using a custom containerTarget. ([#6457](https://github.com/grommet/grommet/pull/6457))
+* Fixed issue where RangeInput within a FormField was off-center. ([#6494](https://github.com/grommet/grommet/pull/6494))
+* Fixed an issue when using border=‘between’ and gap size in pixels on Box. ([#6490](https://github.com/grommet/grommet/pull/6490))
+* Fixed an issue with Drop when using a custom containerTarget. ([#6450](https://github.com/grommet/grommet/pull/6450))
+* Fixed DataTable with pinned header and paginate. ([#6501](https://github.com/grommet/grommet/pull/6501))
+
+Calendar:
+* Fixed issue where the incorrect timezone offset was being applied. ([#6424](https://github.com/grommet/grommet/pull/6424))
+* Fixed on blur validation. ([#6436](https://github.com/grommet/grommet/pull/6436))
+* Fixed next/back arrows disabled when date is out of bounds. ([#6156](https://github.com/grommet/grommet/pull/6156))
+
+DateInput:
+* Fixed issue with range format and no value. ([#6408](https://github.com/grommet/grommet/pull/6408))
+* Fixed issue where bounds were not respected. ([#6438](https://github.com/grommet/grommet/pull/6438))
+* Fixed issue where the incorrect timezone offset was being applied. ([#6424](https://github.com/grommet/grommet/pull/6424))
+
+Notification:
+* Added time prop. ([#6462](https://github.com/grommet/grommet/pull/6462))
+* Added icon prop. ([#6389](https://github.com/grommet/grommet/pull/6389))
+
+Typescript:
+* Fixed typescript definition of zIndex theme property of Drop. ([#6472](https://github.com/grommet/grommet/pull/6472))
+* Fixed typescript definition for rowDetails in DataTable. ([#6486](https://github.com/grommet/grommet/pull/6486))
+* Fixed typescript definition for Tip’s dropProps. ([#6431](https://github.com/grommet/grommet/pull/6431))
+* Fixed typescript definition for FileInput’s onChange prop. ([#6418](https://github.com/grommet/grommet/pull/6418))
+* Fixed typescript definition of drop props in various components. ([#6463](https://github.com/grommet/grommet/pull/6463))
+
 # 2.27.0
 
 General:
