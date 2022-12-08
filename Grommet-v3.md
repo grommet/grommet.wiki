@@ -46,3 +46,4 @@ Anything else that should be removed or changed in v3.
 * layerOptions should be removed from Layer.
 * `global.drop` shouldn't be under global in the theme because it only affects the Drop component.
 * Remove `areNormalizedValuesEquals` and `areNormalizedBoundsEquals` from Chart utils.
+* Box should use css `gap` by default and we should no longer support inserting an element to handle `gap`. (See [#6181](https://github.com/grommet/grommet/pull/6181))
