@@ -1,3 +1,26 @@
+# 2.29.0
+
+General:
+* NEW StarRating component. (https://github.com/grommet/grommet/pull/6529)
+* NEW ThumbsRating component. (https://github.com/grommet/grommet/pull/6529)
+* Added kind prop to Form. (https://github.com/grommet/grommet/pull/6529)
+* Added option to use CSS gap with Box. (https://github.com/grommet/grommet/pull/6181)
+* Fixed issue in DataTable where search causes large horizontal shift in the header. (https://github.com/grommet/grommet/pull/6536)
+* Fixed issue with animation when Collapsible is initially set to open. (https://github.com/grommet/grommet/pull/6535)
+* Fixed an issue with useForwardedRef that was causing an unnecessary re-render. (https://github.com/grommet/grommet/pull/6564)
+* Enhanced DOM functions to fix shadow root bug in FormField. (https://github.com/grommet/grommet/pull/6562)
+* Enhanced accessibility for FormFields with requiredIndicator. (https://github.com/grommet/grommet/pull/6540)
+
+Typescript:
+
+* Fixed Select typing to omit readOnly. (https://github.com/grommet/grommet/pull/6538)
+* Fixed Select value type definition to include number. (https://github.com/grommet/grommet/pull/6537)
+
+Beta:
+
+This release includes some new components that are in Beta mode. These components are not yet documented as we are anticipating that we will be making adjustments to them. We reserve the right to change the API structure without following semantic versioning rules. Feel free to test out the components and provide any feedback through GitHub tickets or Slack.
+New Beta components: Cards, Data, DataFilter, DataFilters, DataSearch, DataSort, DataSummary, Toolbar. (https://github.com/grommet/grommet/pull/6343)
+
 # 2.28.0
 
 General:
