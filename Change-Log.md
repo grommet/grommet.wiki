@@ -1,3 +1,18 @@
+# 2.29.1
+
+General:
+* Fixed regression in FormField where autoFocus attribute causes TypeError. ([#6577](https://github.com/grommet/grommet/pull/6577))
+* Fixed an issue where Drop’s scroll position gets reset after a style change occurs in the drop. ([#6575](https://github.com/grommet/grommet/pull/6575))
+* Fixed an issue where onBlur validation was running prematurely on components with drops. ([#6566](https://github.com/grommet/grommet/pull/6566))
+* Fixed bug in SelectMultiple where ‘Clear All’ does not work with reduce: true in valueKey . ([#6557](https://github.com/grommet/grommet/pull/6557))
+* Removed unnecessary focus on List click. ([#6579](https://github.com/grommet/grommet/pull/6579))
+
+TypeScript:
+* Fixed DataTable onSearch argument to use object type. ([#6582](https://github.com/grommet/grommet/pull/6582))
+
+Beta:
+* New DataTableColumns component. ([#6558](https://github.com/grommet/grommet/pull/6558))
+
 # 2.29.0
 
 General:
