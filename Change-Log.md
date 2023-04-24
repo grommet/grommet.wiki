@@ -1,3 +1,69 @@
+# 2.32.0
+
+General:
+
+- Added support to Box for using `border` between in a `border` array. ([#6642](https://github.com/grommet/grommet/pull/6642))
+- Added `level` prop to Accordion to control what semantic heading should be rendered. ([#6754](https://github.com/grommet/grommet/pull/6754))
+- Added `busy`, `messages`, and `success` props to Button to support an animation while button is loading and when the button action succeeds. ([#6656](https://github.com/grommet/grommet/pull/6656))
+- Changed `status-error` color to meet accessibility contrast requirements. ([#6690](https://github.com/grommet/grommet/pull/6690))
+- Enhanced FormField to allow triggering validation at the FormField level. ([#5943](https://github.com/grommet/grommet/pull/5943))
+- Fixed issues using Grommet in a shadow root. ([#6698](https://github.com/grommet/grommet/pull/6698))
+- Fixed issue in DateInput when deselecting a date. ([#6693](https://github.com/grommet/grommet/pull/6693))
+- Fixed display of NameValueList with gird layout in Safari. ([#6691](https://github.com/grommet/grommet/pull/6691))
+- Fixed FileInput focus traversal. ([#6391](https://github.com/grommet/grommet/pull/6391))
+- Fixed issue where NameValueList’s align prop was ignored. ([#6722](https://github.com/grommet/grommet/pull/6722))
+
+DataTable:
+
+- Changed DataTable to use a primaryKey value as the row key. ([#6742](https://github.com/grommet/grommet/pull/6742))
+- Fixed an issue with disabled rows and lazy loading. ([#6706](https://github.com/grommet/grommet/pull/6706))
+- Fixed issue where `border` is not applied to CheckBox cells. ([#6718](https://github.com/grommet/grommet/pull/6718))
+- Fixes an issue where the second argument (‘datum’) passed to `onSelect` was always undefined. ([#6750](https://github.com/grommet/grommet/pull/6750))
+
+SelectMultiple:
+
+- Fixed a bug where the drop would scroll back to the top after selecting an option. ([#6735](https://github.com/grommet/grommet/pull/6735))
+- Fixed an issue when using object options and `showSelectedInline`. ([#6738](https://github.com/grommet/grommet/pull/6738))
+
+Typescript:
+
+- Fixed type error on List’s `children` prop. ([#6687](https://github.com/grommet/grommet/pull/6687))
+
+Data: (beta)
+
+- Changed DataFilters to use Tip. ([#6707](https://github.com/grommet/grommet/pull/6707))
+- New DataTableGroupBy component.  ([#6749](https://github.com/grommet/grommet/pull/6749))
+- Fixed an issue in Data with filtering when filter value is an object. ([#6725](https://github.com/grommet/grommet/pull/6725))
+- Added support to Data’s filtering for when a property is an array. ([#6704](https://github.com/grommet/grommet/pull/6704))
+- Added a default tooltip to DataTableColumns. ([#6746](https://github.com/grommet/grommet/pull/6746))
+
+# 2.31.0
+
+General:
+
+* Added theme.icon.matchSize to use a component’s size property as the size property value on its icon. (https://github.com/grommet/grommet/pull/6653)
+* Added theme.icon.disableScaleDown to theme Typescript definition. (https://github.com/grommet/grommet/pull/6668)
+* Added responsive behavior to PageHeader subtitle so it sizes down to medium at small breakpoint. (https://github.com/grommet/grommet/pull/6689)
+* Fixed Checkbox children Typescript definition. (https://github.com/grommet/grommet/pull/6648)
+* Fixed FormField to allow fields to flex. (https://github.com/grommet/grommet/issues/6669)
+
+Button:
+
+* Added pad property. (https://github.com/grommet/grommet/pull/6686)
+* Added theme.button.badge.align to allow a theme to specify if the badge should align to the button’s edge. (https://github.com/grommet/grommet/pull/6692)
+* Fixed a bug with calculation of badge dimensions. (https://github.com/grommet/grommet/pull/6692)
+* Fixed a bug with how Safari renders SVGs in icon-only buttons to ensure no additional vertical height is added. (https://github.com/grommet/grommet/pull/6666, https://github.com/grommet/grommet/pull/6702)
+
+SelectMultiple:
+
+* Fixed to use theme-defined icon in dropdown. (https://github.com/grommet/grommet/pull/6680)
+* Fixed styling of help text. (https://github.com/grommet/grommet/pull/6685)
+
+Beta features:
+
+* Updated DataView placeholder to ”Select view” to align with placeholder conventions. (https://github.com/grommet/grommet/pull/6673)
+* Fixed a bug with DataForm overflow. (https://github.com/grommet/grommet/pull/6672)
+
 # 2.30.0
 
 General: 
