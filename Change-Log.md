@@ -1,3 +1,12 @@
+# 2.32.2
+
+* Added theme.select.emptySearchMessage prop to allow styling of the empty search message container and text in Select and SelectMultiple. (https://github.com/grommet/grommet/pull/6815)
+* Added RTL support to Meter with the reverse prop. (https://github.com/grommet/grommet/pull/6398)
+* Fixed typescript type for Select searchPlaceholder. (https://github.com/grommet/grommet/pull/6811)
+* Fixed issue with displaying truncated text showing in a Tip in DataTable. (https://github.com/grommet/grommet/pull/6682)
+* Fixed issue introduced in v2.30.0 where the Layer would not restrict scroll when modal={true}. (https://github.com/grommet/grommet/pull/6801)
+* Fixed issue in CheckBox where check mark was exceeding parent bounds when padding applied with fill={true}. (https://github.com/grommet/grommet/pull/6819)
+
 # 2.32.1
 
 General:
