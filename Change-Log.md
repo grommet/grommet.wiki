@@ -1,3 +1,17 @@
+# 2.33.0
+
+General:
+* Added direction prop to DataChart to support displaying charts horizontally. (#6799)
+* Added menu.item.align property to the theme. (#6835)
+* Updated DataTable primaryKey behavior to align behavior for undefined and null. (#6865)
+* Fixed an issue in Select with the display of the valueLabel when value={0}. (#6833)
+* Fixed issue with Menu control displaying twice when align.bottom = 'top'. (#6844)
+* Fixed an issue in DateInput where the value is not reset in an uncontrolled Form. (#6834)
+
+Beta:
+* Changed DataFilter to automatically add search to SelectMultiple when more than 10 options. (#6802)
+* Fix issue in DataSort when data is empty. (#6866)
+
 # 2.32.2
 
 * Added theme.select.emptySearchMessage prop to allow styling of the empty search message container and text in Select and SelectMultiple. (https://github.com/grommet/grommet/pull/6815)
