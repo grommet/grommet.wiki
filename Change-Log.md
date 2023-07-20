@@ -1,3 +1,7 @@
+# 2.33.1
+* Fixed issue in SelectMultiple with empty options. (https://github.com/grommet/grommet/pull/6895)
+* Fixed issue with filtering DataTableColumns. (https://github.com/grommet/grommet/pull/6881)
+
 # 2.33.0
 
 General:
