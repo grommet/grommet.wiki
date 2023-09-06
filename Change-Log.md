@@ -1,3 +1,14 @@
+# 2.33.2
+General:
+- Fixed issue on Layer component when removing a Layer. (#6889)
+- Fixed an issue where the MaskedInput value shows as undefined when the value property isn’t supplied and a non-matching character is input. (#6900)
+- Fixed re-sizing issue in TextArea where the TextArea can be stretched horizontally beyond the parent container size. (#6924)
+- Fixed Drop positioning when scrolling. (#6933)
+- Fixed bug where Menu groups were collapsing when Menu had a scroll due to limited vertical space. (#6931)
+
+Beta:
+- Fixed Data’s flatten function to allow filtering on multiple sub properties of same parent property. (#6934)
+
 # 2.33.1
 * Fixed issue in SelectMultiple with empty options. (https://github.com/grommet/grommet/pull/6895)
 * Fixed issue with filtering DataTableColumns. (https://github.com/grommet/grommet/pull/6881)
