@@ -5,7 +5,6 @@ General:
 * Added radiobutton.check.background.color to RadioButton. (https://github.com/grommet/grommet/pull/5243)
 * Added level prop to PageHeader. (https://github.com/grommet/grommet/pull/6952)
 * Added tag.icon.remove to Tag to allow the remove icon to be provided from the theme. (https://github.com/grommet/grommet/pull/6960)
-* Enhanced Tip to stay open when hovered. (https://github.com/grommet/grommet/pull/6954)
 * Added allowSelectAll prop to DataTable to have the option to not have the select all CheckBox in the header cell. (https://github.com/grommet/grommet/issues/6843)
 * Fixed DataFilter to show all filter options. (https://github.com/grommet/grommet/pull/6943)
 * Fixed DropContainer position. (https://github.com/grommet/grommet/pull/6097)
