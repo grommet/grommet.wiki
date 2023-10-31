@@ -1,3 +1,22 @@
+# 2.34.0
+
+General:
+
+* Added radiobutton.check.background.color to RadioButton. (https://github.com/grommet/grommet/pull/5243)
+* Added level prop to PageHeader. (https://github.com/grommet/grommet/pull/6952)
+* Added tag.icon.remove to Tag to allow the remove icon to be provided from the theme. (https://github.com/grommet/grommet/pull/6960)
+* Enhanced Tip to stay open when hovered. (https://github.com/grommet/grommet/pull/6954)
+* Added allowSelectAll prop to DataTable to have the option to not have the select all CheckBox in the header cell. (https://github.com/grommet/grommet/issues/6843)
+* Fixed DataFilter to show all filter options. (https://github.com/grommet/grommet/pull/6943)
+* Fixed DropContainer position. (https://github.com/grommet/grommet/pull/6097)
+
+Typescript:
+
+* Fixed types for onChange RangeSelector. (https://github.com/grommet/grommet/pull/6970)
+* Fixed types for Grommet messages. (https://github.com/grommet/grommet/pull/6956)
+* Fixed types for Box onClick. (https://github.com/grommet/grommet/pull/6983)
+* Fixed types for Chart onClick and onHover. (https://github.com/grommet/grommet/pull/6984)
+
 # 2.33.2
 General:
 - Fixed issue on Layer component when removing a Layer. (#6889)
