@@ -1,3 +1,8 @@
+# 2.34.1
+
+* Fixed keyboard focus issue on RadioButtonGroup. (https://github.com/grommet/grommet/pull/7011)
+* Fixed Form submission bubbling issue when a portal containing a Form is the child of another Form. (https://github.com/grommet/grommet/pull/7005)
+
 # 2.34.0
 
 General:
