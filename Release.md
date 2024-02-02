@@ -86,6 +86,7 @@ Confirm the release was successful by the following:
     1. Verify grommet-site builds and deploys successfully.
 1. Finally, post an announcement in #announcements on Grommet Slack, while thanking the contributors of the release in the announcement.
 1. Post a release announcement on Twitter. - We no longer have access to the Grommet twitter account. Skip this step for now.
+1. Point to the newly release version of Grommet and generate a SBOM using Revenera and load it into VTN. 
 1. Close the original github issue/ticket for the release, and file a new issue for the following month.
 1. Now that the release is complete, check grommet dependencies and upgrade to the latest versions on the `yarn.lock` file. It is best if dependencies will be upgraded right after the release to give it time to sit on stable and making sure the packages upgrade don't break any existing behavior for the next release. As we wait with upgrading dependencies the risk and efforts are usually higher. 
 
