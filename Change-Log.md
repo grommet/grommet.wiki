@@ -1,3 +1,38 @@
+# 2.35.0
+
+NEW Data components for turn-key implementations of complex filtering, searching, and sorting data collections. 
+
+The following components have now been move out of “beta” and are available for production use:
+
+- Data
+- DataClearFilters
+- DataFilter
+- DataFilters
+- DataSearch
+- DataSort
+- DataSummary
+- DataTableColumns
+- DataTableGroupBy
+- DataView
+- Toolbar
+- Cards
+
+General:
+
+- Added Typescript types for Tag component. [(#7099](https://github.com/grommet/grommet/pull/7099))
+- Fixed `label` leaking as attribute in Checkbox. ([#7101](https://github.com/grommet/grommet/pull/7101))
+- Fixed groupHeader theming properties for DataTable. ([#6986](https://github.com/grommet/grommet/pull/6986))
+
+SelectMultiple:
+
+- Enhanced to enable more options to be added via `onSearch`. ([#7079](https://github.com/grommet/grommet/pull/7079))  
+- Added configurable i18n support. ([#7009](https://github.com/grommet/grommet/pull/7009))  
+
+StarRating:
+
+- Fixed the Typescript issue where not all RadioButtonGroup props were supported. ([#7073](https://github.com/grommet/grommet/pull/7073))
+- Fixed issue where value was not synced with Form. ([#7077](https://github.com/grommet/grommet/pull/7077))  
+
 # 2.34.2
 
 General: 
