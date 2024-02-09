@@ -15,7 +15,6 @@ Related link: https://circleci.com/blog/protect-secrets-with-restricted-contexts
 
 ## NPM
 
-* Login to NPM with the grommetux account.
 * From the command line list your tokens `npm token list`
 * Delete old tokens with `npm token delete <token-id>`
 * Create a new token from NPM’s site. Follow the instructions here: https://docs.npmjs.com/creating-and-viewing-access-tokens
