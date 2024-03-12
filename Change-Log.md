@@ -1,3 +1,23 @@
+# 2.36.0
+
+General:
+
+* Added rangeInput.wheel to theme to allow for opting out of the scroll wheel behavior on RangeInput. (https://github.com/grommet/grommet/pull/7130)
+* Added summary and stepOptions to Pagination. (https://github.com/grommet/grommet/pull/7133)
+* Added a readOnlyCopy boolean prop to TextInput and DateInput to support a copy to clipboard button within a readOnly input. (https://github.com/grommet/grommet/pull/7123)
+* Enhanced validation prop in FormField to allow easier implementation of a character counter by passing an object with max and threshold to the validate prop (https://github.com/grommet/grommet/pull/6550)
+* Enhanced Box gap to accept an object with row and column. (https://github.com/grommet/grommet/pull/7147)
+* Enhanced TextInput and DateInput to allow for readOnly styling through the theme property global.input.readOnly. (https://github.com/grommet/grommet/pull/7123)
+* Fixed Form submit validation to run when submit if fired directly on an input. (https://github.com/grommet/grommet/pull/7148)
+* Fixed an issue where Anchor with an icon contains extra space. (https://github.com/grommet/grommet/pull/6534)
+* Fixed dropHeight of SelectMultiple in DataFilter. (https://github.com/grommet/grommet/pull/7157)
+
+List:
+* Added list.primaryKey to theme to enable primaryKey styling. (https://github.com/grommet/grommet/pull/7136)
+* Enhanced to prevent scrolling when interacting with onOrder button via keyboard. (https://github.com/grommet/grommet/pull/7144)
+* Enhanced keyboard accessibility when using onOrder. (https://github.com/grommet/grommet/pull/7140)
+
+
 # 2.35.0
 
 NEW Data components for turn-key implementations of complex filtering, searching, and sorting data collections. 
