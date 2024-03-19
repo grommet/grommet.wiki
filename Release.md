@@ -84,7 +84,7 @@ Confirm the release was successful by the following:
     1. Remove `yarn.lock` and upgrade dependencies so that the docs on the site are up to date and aligned with the release. `rm yarn.lock && yarn cache clean && yarn install`
     1. `git add yarn.lock`, `git commit` and `git push`
     1. Verify grommet-site builds and deploys successfully.
-1. Finally, post an announcement in #announcements on Grommet Slack, while thanking the contributors of the release in the announcement.
+1. Post an announcement in #announcements on Grommet Slack, while thanking the contributors of the release in the announcement. In addition post release announcements in the hpe-design-system channel and the ccs-ui-dev channel. These announcements should not include the contributors.
 1. Post a release announcement on Twitter. - We no longer have access to the Grommet twitter account. Skip this step for now.
 1. Point to the newly released version of Grommet and generate a SBOM using Revenera and load it into VTN. 
 1. Close the original github issue/ticket for the release, and file a new issue for the following month.
