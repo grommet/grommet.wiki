@@ -1,3 +1,17 @@
+# 2.37.0
+
+* NEW ToggleGroup component. (https://github.com/grommet/grommet/pull/7172)
+* Added pinned to DataTableColumns options to allow pinning of specific columns in “Order columns”. (https://github.com/grommet/grommet/pull/7193)
+* Enhanced List pinned to accept object containing icon, background, color, and items. (https://github.com/grommet/grommet/pull/7213)
+* Added extend to Skeleton theme. (https://github.com/grommet/grommet/pull/7176)
+* Fixed FormField error when child is null. (https://github.com/grommet/grommet/pull/7181)
+* Fixed Regex for autofocusing tags. (https://github.com/grommet/grommet/pull/7174)
+* Fixed List TypeScript types. (https://github.com/grommet/grommet/pull/7164)
+* Fixed Box round not respecting responsive={false}. (https://github.com/grommet/grommet/pull/7187)
+* Fixed select all behavior across Data views. (https://github.com/grommet/grommet/pull/7200)
+* Fixed DataSearch to ensure search event returns to page 1 of matched search results. (https://github.com/grommet/grommet/pull/7208)
+* Fixed Pagination step to allow it to be controlled. (https://github.com/grommet/grommet/pull/7188)
+
 # 2.36.0
 
 General:
