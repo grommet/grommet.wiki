@@ -1,3 +1,10 @@
+# 2.39.0
+
+* Added theme option of anchor.icon.color. (https://github.com/grommet/grommet/pull/7236)
+* Added tip to options for ToggleGroup. (https://github.com/grommet/grommet/pull/7258)
+* Added support for React 18.3.0. (https://github.com/grommet/grommet/pull/7257)
+
+
 # 2.38.0
 
 - Added support for styled-components v6.
