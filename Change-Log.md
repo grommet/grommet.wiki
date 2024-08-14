@@ -1,3 +1,9 @@
+# 2.40.0
+
+* Added defaultVisible prop to Tip to control the initial visibility of the tooltip. (https://github.com/grommet/grommet/pull/7255)
+* Added showIndex boolean prop to List to control whether the index number for the list item is displayed when using onOrder. (https://github.com/grommet/grommet/pull/7271)
+* Added view.columns to Data to track the visibility of columns in DataTableColumns and DataTable. (https://github.com/grommet/grommet/pull/7281)
+
 # 2.39.0
 
 * Added theme option of anchor.icon.color. (https://github.com/grommet/grommet/pull/7236)
