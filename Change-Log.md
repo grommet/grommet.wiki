@@ -1,3 +1,9 @@
+# 2.40.1
+
+* Resolved a performance issue cause by the styled components attrs function. ([#7304](https://github.com/grommet/grommet/pull/7304))
+* Fixed an issue with Drop to prevent clicks on target from triggering onClickOutside. ([#7300](https://github.com/grommet/grommet/pull/7300))
+* Fixed an accessibility issue with Accordion so that the AccordionPanel region has an accessible name. ([#7295](https://github.com/grommet/grommet/pull/7295))
+
 # 2.40.0
 
 * Added defaultVisible prop to Tip to control the initial visibility of the tooltip. (https://github.com/grommet/grommet/pull/7255)
