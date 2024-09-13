@@ -16,10 +16,6 @@ Currently we have a CHROMATIC_PROJECT_TOKEN, GH_TOKEN, and an NPM_TOKEN stored a
 * Go to circle ci -> organization settings -> contexts -> grommet
 * Delete the old npm token environment variable and create a new one with the new value
 
-### Additional Notes:
-
-We created a legacy token with publish permissions. Next time we rotate his token it may be worth looking into using the new token style.
-
 ## Github
 
 * On Github login to the ‘grommetux’ account. Navigate to settings -> developer settings -> tokens
