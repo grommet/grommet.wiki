@@ -5,7 +5,7 @@ Currently we have a CHROMATIC_PROJECT_TOKEN, GH_TOKEN, and an NPM_TOKEN stored a
 ## Chromatic
 
 * Open the Chromatic app and go to project -> manage -> configure -> reset token
-* Once you reset the token copy this value into grommet’s `package.json` chromatic script
+* Once you reset the token copy the value then delete the chromatic token in the environment variable section of CircleCi and create a new chromatic environment variable with the new value.
 
 ### Additional notes:
 Having the token value directly in our `package.json` isn’t ideal. The reason we did this is because we need chromatic to be able to run from forked PR’s. If we use the Chromatic token stored in CircleCi’s environment variables  we wouldn’t have access to run Chromatic from forks. We have the options to allow access to environment variables from forks but it would make all of our environment variables accessible from forks. Only the Chromatic key should be accessible from forks.
