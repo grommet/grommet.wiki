@@ -14,7 +14,7 @@ Currently we have a CHROMATIC_PROJECT_TOKEN, GH_TOKEN, and an NPM_TOKEN stored a
 * Create a new granular access token from NPM’s site. Set the expiration time to 90 days. Follow the instructions here: https://docs.npmjs.com/creating-and-viewing-access-tokens#creating-granular-access-tokens-on-the-website
 * Copy the token value
 * Go to circle ci -> organization settings -> contexts -> grommet
-* delete the old npm token environment variable and create a new one with the new value
+* Delete the old npm token environment variable and create a new one with the new value
 
 ### Additional Notes:
 
