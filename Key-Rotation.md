@@ -1,4 +1,4 @@
-Grommet is using CircleCi to store secrets. We should rotate our secrets every 6 months to a year.
+Grommet is using CircleCi to store secrets. We should rotate our secrets every 90 days.
 
 Currently we have a CHROMATIC_PROJECT_TOKEN, GH_TOKEN, and an NPM_TOKEN stored as project level environment variables. We also have an SSH deploy key that connects to the Grommet GitHub repository. This guide will walk you through the steps for updating these keys.
 
