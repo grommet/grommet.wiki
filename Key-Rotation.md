@@ -7,12 +7,6 @@ Currently we have a CHROMATIC_PROJECT_TOKEN, GH_TOKEN, and an NPM_TOKEN stored a
 * Open the Chromatic app and go to project -> manage -> configure -> reset token
 * Once you reset the token copy the value then delete the chromatic token in the environment variable section of CircleCi and create a new chromatic environment variable with the new value.
 
-### Additional notes:
-Having the token value directly in our `package.json` isn’t ideal. The reason we did this is because we need chromatic to be able to run from forked PR’s. If we use the Chromatic token stored in CircleCi’s environment variables  we wouldn’t have access to run Chromatic from forks. We have the options to allow access to environment variables from forks but it would make all of our environment variables accessible from forks. Only the Chromatic key should be accessible from forks.
-
-In the future it may be worth looking into creating a context to store our NPM and GitHub tokens. We could restrict this context to our team and leave the Chromatic token in the environment variable section of CircleCi and make environment variables accessible from forks.
-Related link: https://circleci.com/blog/protect-secrets-with-restricted-contexts/
-
 ## NPM
 
 * From the command line list your tokens `npm token list`
