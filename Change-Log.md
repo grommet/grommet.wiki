@@ -1,3 +1,7 @@
+# 2.40.2
+
+* Removed the use of the useId hook, which is only available in React 18. (https://github.com/grommet/grommet/pull/7345)
+
 # 2.40.1
 
 * Resolved a performance issue cause by the styled components attrs function. ([#7304](https://github.com/grommet/grommet/pull/7304))
