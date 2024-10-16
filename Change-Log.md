@@ -1,3 +1,18 @@
+# 2.41.0
+
+General:
+
+- Added `theme.button.intelligentPad` to Button. (#7307)
+- Added announce feature to DataChart for `series` labels. (#7310)
+- Fixed order preservation for selection in Select and SelectMultiple. (#7291)
+- Fixed issue with `options` being passed as objects in SelectMultiple within DataFilter. (#7313)
+
+Drop:
+
+- Added a check to respect the `autoFocus` setting within Drop. (#7322)
+- Fixed `trapFocus` behavior to ensure focus remains within the container. (#7324)
+- Fixed Drop positioning. (#7320)
+
 # 2.40.2
 
 * Removed the use of the useId hook, which is only available in React 18. (https://github.com/grommet/grommet/pull/7345)
