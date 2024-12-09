@@ -4,7 +4,7 @@ General:
 * Added messages on Meter. (https://github.com/grommet/grommet/pull/7445)
 * Added an announcement for max character count in FormField. (https://github.com/grommet/grommet/pull/7446)
 * Fixed issue in typescript environments with Accordion useId. (https://github.com/grommet/grommet/pull/7444)
-* Fixed accessibility on Calendar. (https://github.com/grommet/grommet/pull/7437)
+* Fixed incorrect role usage on Calendar. (https://github.com/grommet/grommet/pull/7437)
 * Fixed TextInput text alignment with long options. (https://github.com/grommet/grommet/issues/7419)
 
 List:
