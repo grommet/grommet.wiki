@@ -1,3 +1,16 @@
+# 2.43.0
+
+General:
+* Added messages on Meter. (https://github.com/grommet/grommet/pull/7445)
+* Added an announcement for max character count in FormField. (https://github.com/grommet/grommet/pull/7446)
+* Fixed issue in typescript environments with Accordion useId. (https://github.com/grommet/grommet/pull/7444)
+* Fixed accessibility on Calendar. (https://github.com/grommet/grommet/pull/7437)
+* Fixed TextInput text alignment with long options. (https://github.com/grommet/grommet/issues/7419)
+
+List:
+* Fixed accessibility violations with onOrder on List. (https://github.com/grommet/grommet/pull/7433)
+* Fixed keyboard behavior so the active item is always in view. (https://github.com/grommet/grommet/pull/7448)
+
 # 2.42.0
 
 General:
