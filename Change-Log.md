@@ -1,15 +1,15 @@
 # 2.44.0
 General:
-Fixed console log warning with Layer. (https://github.com/grommet/grommet/pull/7460)
-Fixed StarRating to include a focus indicator when navigating with keyboard. (https://github.com/grommet/grommet/pull/7466)
-Fixed ThumbsRating to include a focus indicator when navigating with keyboard. (https://github.com/grommet/grommet/pull/7466)
-Fixed Notification status colors to meet WCAG contrast requirements. (https://github.com/grommet/grommet/pull/7472)
-Fixed FormField error text color to meet WCAG contrast requirements. (https://github.com/grommet/grommet/pull/7472)
+* Fixed console log warning with Layer. (https://github.com/grommet/grommet/pull/7460)
+* Fixed StarRating to include a focus indicator when navigating with keyboard. (https://github.com/grommet/grommet/pull/7466)
+* Fixed ThumbsRating to include a focus indicator when navigating with keyboard. (https://github.com/grommet/grommet/pull/7466)
+* Fixed Notification status colors to meet WCAG contrast requirements. (https://github.com/grommet/grommet/pull/7472)
+* Fixed FormField error text color to meet WCAG contrast requirements. (https://github.com/grommet/grommet/pull/7472)
 
 Calendar:
-Added level prop to control the size of Heading. (https://github.com/grommet/grommet/pull/7456)
-Added calendar.day.adjacent.color to theme to enable changing the color of the text for days displayed that are outside of the current month whenshowAdjacentDays is true. (https://github.com/grommet/grommet/pull/7473)
-Fixed colors to meet WCAG contrast requirements. (https://github.com/grommet/grommet/pull/7473)
+* Added level prop to control the size of Heading. (https://github.com/grommet/grommet/pull/7456)
+* Added calendar.day.adjacent.color to theme to enable changing the color of the text for days displayed that are outside of the current month whenshowAdjacentDays is true. (https://github.com/grommet/grommet/pull/7473)
+* Fixed colors to meet WCAG contrast requirements. (https://github.com/grommet/grommet/pull/7473)
 
 
 # 2.43.0
