@@ -1,3 +1,23 @@
+
+# 2.45.0
+General: 
+- Added `theme.toggleGroup.container.extend` to allow passing custom styles to the ToggleGroup container. (https://github.com/grommet/grommet/pull/7487)
+- Added `theme.dataTable.body.row.extend` to enable passing custom styles to DataTable `rows`. (https://github.com/grommet/grommet/pull/7489)
+- Added ability for a compound focus indicator approach. Opt in to this approach with `theme.global.focus.twoColor`. (https://github.com/grommet/grommet/pull/7479)
+- Added `theme.select.listbox.extend` and `theme.selectMultiple.listbox.extend` to allow styling of the listbox container around the `options` in Select and SelectMultiple. (https://github.com/grommet/grommet/pull/7496)
+- Added `theme.notification.message.fill` to allow opt-in of the notification message filling the container instead of having a `max-width` when `direction: column`. (https://github.com/grommet/grommet/pull/7488)
+- Added `theme.anchor.size[size].gap` to enable defining a `gap` for anchor based on the anchor `size`. (https://github.com/grommet/grommet/pull/7491)
+- Added `theme.menu.container` to enable passing any Box props to the container around the Menu `options`. (https://github.com/grommet/grommet/pull/7494)
+- Added `theme.global.radius and theme.global.breakpoint[size].radius` to allow for `radius` values to be styled independently from `edgeSize`. (https://github.com/grommet/grommet/pull/7499)
+- Fixed an issue with Select hover styles still being applied after `mouseOut` event. (https://github.com/grommet/grommet/pull/7469)
+
+FormField:
+- Added `theme.formField.disabled.help.color` and `theme.formField.disabled.info.color` to the theme to allow styling the text color of the `help` and `info` sections in FormField. (https://github.com/grommet/grommet/pull/7484)
+- Added `theme.formField[inputName].container.extend` to allow passing custom styles to the formField container based on the input type. (https://github.com/grommet/grommet/pull/7498)
+- Added `theme.formField.focus.containerFocus` to enable an opt-in where in some cases based on if it makes sense for the input type the `focus` is managed by the child component instead of the FormField. (https://github.com/grommet/grommet/pull/7490)
+
+
+
 # 2.44.0
 General:
 * Fixed console log warning with Layer. (https://github.com/grommet/grommet/pull/7460)
