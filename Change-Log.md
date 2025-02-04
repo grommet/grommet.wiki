@@ -1,3 +1,5 @@
+# 2.45.0
+- Bumped grommet-icons dependency to v4.12.4 to resolve a bug introduced in v4.12.2. https://github.com/grommet/grommet/pull/7502
 
 # 2.45.0
 General: 
