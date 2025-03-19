@@ -1,4 +1,13 @@
-# 2.45.0
+# 2.46.0
+- Improved how `column` widths are tracked in a DataTable and how they are used to pin columns. (#7503)
+- Added an option for `max` and `min` to pass through `width` of NameValueList. (#7509)
+- Added `responsive='container'` prop to Box which sets up the ResponsiveContext and any responsive descendants such that their breakpoints are based on the width of this container rather than the entire window. Note: this feature can only be used with styled components v6 or above.
+- Fixed the `remove` button in FileInput to be `disabled` when the input is `disabled`. (#7512)
+- Fixed the Pagination typescript types to include `BoxTypes`. (#7524)
+- Fixed the DateInput container to have `disabled` input styling when `disabled` and outside of a FormField. (#7523)
+- Fixed an issue where `gap` for Box is specified as an object it won’t be adjusted at the `small` breakpoint. (#7546)
+
+# 2.45.1
 - Bumped grommet-icons dependency to v4.12.4 to resolve a bug introduced in v4.12.2. https://github.com/grommet/grommet/pull/7502
 
 # 2.45.0
