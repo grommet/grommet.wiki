@@ -1,3 +1,7 @@
+# 2.46.1
+- Fixed Tip to close when escape key is pressed (https://github.com/grommet/grommet/pull/7566)
+- Fixed a responsive container issue for sized boxes (https://github.com/grommet/grommet/pull/7565)
+
 # 2.46.0
 - Improved how `column` widths are tracked in a DataTable and how they are used to pin columns. (#7503)
 - Added an option for `max` and `min` to pass through `width` of NameValueList. (#7509)
