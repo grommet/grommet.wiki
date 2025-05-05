@@ -1,3 +1,15 @@
+# 2.47.0
+
+* Added support for React 19.(https://github.com/grommet/grommet/pull/7532)
+* Added aria-label to Pagination controls.(https://github.com/grommet/grommet/pull/7590)
+* Added combobox props to MaskedInput with suggestions.(https://github.com/grommet/grommet/pull/7588)
+* Added aria-label to the remove Button in Tag.(https://github.com/grommet/grommet/pull/7571)
+* Added imageProps to Avatar.(https://github.com/grommet/grommet/pull/7570)
+* Enhanced TextInput suggestions to inform button if mouse or keyboard.(https://github.com/grommet/grommet/pull/7576)
+* Fixed Tip hover behavior to ensure that if additional content appears on pointer hover, users can move the pointer over the content without it disappearing. (WCAG 1.4.13 compliance).(https://github.com/grommet/grommet/pull/7596)
+* Fixed Calendar responsiveness in order to scale down correctly on smaller viewports.(https://github.com/grommet/grommet/pull/7583)
+* Fixed DataTable rowDetails expansion to be tracked by primary key.(https://github.com/grommet/grommet/pull/7547)
+
 # 2.46.1
 - Fixed Tip to close when escape key is pressed (https://github.com/grommet/grommet/pull/7566)
 - Fixed a responsive container issue for sized boxes (https://github.com/grommet/grommet/pull/7565)
