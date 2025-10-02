@@ -1,3 +1,15 @@
+# 2.50.0
+
+DataTable:
+
+* Fixed position offset bug in DataTable for columns with pin and resizeable. (https://github.com/grommet/grommet/pull/7801)
+* Fixed support for theme.dataTable.resize.border.side = 'end'. (https://github.com/grommet/grommet/pull/7804)
+* Fixed bug in DataTable where the resizer gets visually cut off. (https://github.com/grommet/grommet/pull/7804)
+
+Beta:
+
+* Added theme.dataTable.resize.padding.vertical to control the vertical padding on the DataTable resize control. (https://github.com/grommet/grommet/pull/7804)
+
 # 2.49.0
 General:
 - Added `theme.meter.gap` between meter segments to improve visual differentiation and accessibility. (#7712)
