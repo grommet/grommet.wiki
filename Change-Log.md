@@ -1,3 +1,10 @@
+# 2.51.0
+
+* Fixed a Pagination regression in the List component that was introduced in v2.48.0 where onClickItem was returning incorrect items and indices when paginate prop is set. (https://github.com/grommet/grommet/pull/7834)
+* Added an aria-label to the search input in Select. This label can be customized via the Grommet messages prop, messages.select.searchA11y. (https://github.com/grommet/grommet/pull/7836)
+* Added aria-labels to the listboxes in Select and SelectMultiple. These labels can be customized via the Grommet messages prop, messages.select.optionsA11y and messages.selectMultiple.optionsA11y. (https://github.com/grommet/grommet/pull/7836)
+* Added the Search icon to the search input in Select and SelectMultiple. This icon can be customized via the theme prop, select.icons.search. (https://github.com/grommet/grommet/pull/7836)
+
 # 2.50.0
 
 DataTable:
