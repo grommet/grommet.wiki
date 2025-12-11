@@ -1,3 +1,9 @@
+# 2.52.0
+
+* Added support for theme.meter.background. (https://github.com/grommet/grommet/pull/7842)
+* Added the ability to mark background, color, and Button kind as deprecated. (https://github.com/grommet/grommet/pull/7842)
+* Fixed read only behavior on Calendar with range when onSelect is not provided. (https://github.com/grommet/grommet/pull/7830)
+
 # 2.51.0
 
 * Fixed a Pagination regression in the List component that was introduced in v2.48.0 where onClickItem was returning incorrect items and indices when paginate prop is set. (https://github.com/grommet/grommet/pull/7834)
