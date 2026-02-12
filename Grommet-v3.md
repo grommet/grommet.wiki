@@ -23,6 +23,7 @@ Deprecated items that should be removed in v3.
 * `drop.shadowSize` (use `elevation` instead)
 * `formfield.border.error.color` (use `error.border.color` instead)
 * `global.input.weight` (use `global.input.font.weight` instead)
+* `global.graph.colors`(this was added in https://github.com/grommet/grommet/pull/3591 but never removed in https://github.com/grommet/grommet/pull/3608. global.colors should be used instead)
 
 ### Props
 * **Box - `tag`:** deprecated in favor of indicating the DOM tag via the `as` property.
