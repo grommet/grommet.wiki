@@ -1,3 +1,9 @@
+# 2.53.0
+
+* Added `activePanel` prop to DataTableColumns component to enable only showing either the order columns or select columns panel. (https://github.com/grommet/grommet/pull/7703)
+* Added `theme.dataChart.colors` to enable theme-based color specification for DataChart components. (https://github.com/grommet/grommet/pull/7864)
+* Fixed `gap` type to be optional in TypeScript definitions for List component. (https://github.com/grommet/grommet/pull/7857)
+
 # 2.52.0
 
 * Added support for theme.meter.background. (https://github.com/grommet/grommet/pull/7842)
