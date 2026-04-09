@@ -1,3 +1,10 @@
+# 2.54.0
+
+* Added theme.menu.disabled.icons.color to allow defining an icon color in a disabled Menu. (https://github.com/grommet/grommet/pull/7881)
+* Fixed an issue with the readOnlyCopy behavior in TextInput and DateInput. (https://github.com/grommet/grommet/pull/7911)
+* Fixed TextInput issue where icon was being hidden when readOnly is applied. (https://github.com/grommet/grommet/pull/7904)
+* Fixed issue with TextInput inside of Tabs where the cursor was jumping to the end of the input. (https://github.com/grommet/grommet/pull/7914)
+
 # 2.53.0
 
 * Added `activePanel` prop to DataTableColumns component to enable only showing either the order columns or select columns panel. (https://github.com/grommet/grommet/pull/7703)
