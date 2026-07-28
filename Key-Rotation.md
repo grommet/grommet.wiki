@@ -19,8 +19,7 @@ Currently we have a CHROMATIC_PROJECT_TOKEN, GH_TOKEN, and an NPM_TOKEN stored a
 ## Github
 
 * On Github login to the ‘grommetux’ account. Navigate to settings -> developer settings -> fine grained tokens
-* Delete the CircleCi release token
-* Create a new token named ‘CircleCi release’
+* Regenerate the CircleCi release token
 * Set the token to expire in 90 days
 * The token should have the ‘repo’ and ‘workflow’ scopes
 * Copy the token value
