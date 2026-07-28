@@ -29,6 +29,9 @@ Currently we have a CHROMATIC_PROJECT_TOKEN, GH_TOKEN, and an NPM_TOKEN stored a
 * Delete the GH_TOKEN
 * Create a new token with name GH_TOKEN and copy the token value over
 
+For grommet repo only
+* The GH_TOKEN is not in Environemnt Variables in CircleCI instead it is stored in Organization Settings -> Contexts.
+
 ### Additional Notes:
 Initially after reseting the key builds were failing on CircleCi. Then after a few days the release step starting working again.
 If you look at the CircleCi release step, under the global config section the user name is being set to “Grommet Community Bot”. This is a separate account than the grommet account we updated the key on. Next time we rotate keys it may be worth looking into this step a little more to understand why it took multiple days before the key started working and why a different account name is being used.
