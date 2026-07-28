@@ -30,6 +30,7 @@ Currently we have a CHROMATIC_PROJECT_TOKEN, GH_TOKEN, and an NPM_TOKEN stored a
 
 For grommet repo only
 * The GH_TOKEN is not in Environemnt Variables in CircleCI instead it is stored in Organization Settings -> Contexts.
+* This difference is necessary because the Grommet CircleCI environment variables are accessible to forks of the Grommet repo so that PRs made from forks can run chromatic.
 
 ### Additional Notes:
 Initially after reseting the key builds were failing on CircleCi. Then after a few days the release step starting working again.
