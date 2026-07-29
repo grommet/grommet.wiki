@@ -1,3 +1,17 @@
+# 2.56.0
+
+General:
+
+- Added options.button.childrenPlain to Grommet options prop to allow for control whether children automatically force plain styling on Button. (https://github.com/grommet/grommet/pull/7993)
+- Enhanced Tabs accessibility keyboard support. (https://github.com/grommet/grommet/pull/7967)
+- Fixed an issue in Tabs by removing state variables from useLayoutEffect dependencies to prevent infinite loops. (https://github.com/grommet/grommet/pull/7912)
+
+Beta - APIs are subject to change:
+
+- Added new Stepper component. (https://github.com/grommet/grommet/pull/7963)
+- Added a new TimeInput component. (https://github.com/grommet/grommet/pull/7976)
+
+
 # 2.55.0
 
 General:
