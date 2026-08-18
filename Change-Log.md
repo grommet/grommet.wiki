@@ -1,3 +1,22 @@
+# 2.56.1 
+
+General:
+
+* Fixed Cards rendering issue when no children prop is passed. (https://github.com/grommet/grommet/pull/8005)
+* Fixed an issue with global.input.readOnly.background leaking onto non-input children of FormField. (https://github.com/grommet/grommet/pull/7997)
+* Enhanced FormField so that screen readers automatically read error text when the invalid field is focused. (https://github.com/grommet/grommet/pull/7931)
+
+Beta - APIs are subject to change:
+
+* Added Wizard component (https://github.com/grommet/grommet/pull/7990).
+* Added DateTimeInput component (https://github.com/grommet/grommet/pull/7994).
+* Fixed a bug in TimeInput where a stale "pending first digit" overlay could get stuck and mask later updates to the same time section. (https://github.com/grommet/grommet/pull/8008)
+* Fixed Stepper from leaking direction prop onto DOM elements (https://github.com/grommet/grommet/pull/8017).
+
+
+
+
+
 # 2.56.0
 
 General:
